@@ -1553,8 +1553,7 @@ N  D  P  N  D  N  D  | P  | M  ,  ||
 D  P  M  D  P  D  P  | M  | G  ,  ||
 P  M  G  P  M  P  M  | G  | R  ,  ||
 M  G  R  M  G  M  G  | R  | S  ,  ||
-G  R  S  G  R  G  R  | S  | N  ,  ||
-N  D  P  M  G  R  S  | N  | D  ,  ||
+M  G  R  M  G  M  G  | R  | S  ,  ||
 ```
 
 ---
@@ -2545,8 +2544,7 @@ N  D  P  N  D  N  D  | P  | M  ,  ||
 D  P  M  D  P  D  P  | M  | G  ,  ||
 P  M  G  P  M  P  M  | G  | R  ,  ||
 M  G  R  M  G  M  G  | R  | S  ,  ||
-G  R  S  G  R  G  R  | S  | N  ,  ||
-N  D  P  M  G  R  S  | N  | D  ,  ||
+M  G  R  M  G  M  G  | R  | S  ,  ||
 ```
 
 ---
