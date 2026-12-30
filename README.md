@@ -50,6 +50,8 @@ These supplementary sets are generated for every raga the generator can run. Asc
 
 ## Playalong Features
 
+- **Auto-advance:** Each exercise page has an **Auto-advance to next exercise** checkbox. Unchecked, the current exercise loops. Checked, finishing an exercise waits one second, then starts the next one and keeps playing. After the last exercise in the list, playback stops. In Random order, auto-advance plays each exercise once, then stops. The checkbox stays reachable on phones and keeps its setting while you move between exercises.
+- **Level master list:** Every level, including Supplementary Practice, has a combined page with the notation of all of that level’s exercises in order, each under its title. Open it from the home level tile or from that level’s exercise list. Play runs through the exercises in sequence, highlighting and scrolling to the current notes, then loops back to the first exercise until stopped. You can start from any exercise. Each exercise keeps its own raga pitches, tala, and speed. Pace, swara audio, and tambura controls work on this page, with the same one-second pause between exercises.
 - **Continuous 4-String Tambura:** Synthesized in real time via the Web Audio API, defaulted to **Shruti E** (`3 Katta`), **Pa** string tuning, and **Volume 50**.
 - **Violin Bowing & Slur Visualization:** Renders curved slur arcs and alternating Down-bow (`⊓`) / Up-bow (`∨`) markings above the notation.
 - **Cross-Device Responsive UI:** Designed for laptop/desktop, iPad/tablet, and mobile browsers, with a collapsible control bar on small screens.
