@@ -7,7 +7,15 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <title>Project AccompAni — Carnatic Violin Practice Companion</title>
-    <link rel="stylesheet" href="static/styles.css?v=16" />
+    <link rel="stylesheet" href="static/styles.css?v=17" />
+    <script>
+        (function () {
+            var path = window.location.pathname || "/";
+            if (!path.endsWith("/") && !path.endsWith(".html")) {
+                window.location.replace(path + "/" + window.location.search + window.location.hash);
+            }
+        })();
+    </script>
 </head>
 
 <body>
@@ -41,9 +49,9 @@
             <div class="view-container">
                 <div class="view-hero">
                     <span class="kicker">CARNATIC VIOLIN · .S – .P – S – P</span>
-                    <h1 id="homeHeading">Graded Practice Curriculum</h1>
-                    <p>Sixty-two grammar-checked exercises in increasing complexity, plus the earlier generated drills as
-                        supplementary practice. Tuning is Mandra Sa, Mandra Pa, Madhya Sa, Madhya Pa.</p>
+                    <h1 id="homeHeading">Choose a Raga</h1>
+                    <p id="homeLead">Pick a raga to see its full graded progression. Empty levels stay hidden. Tuning is
+                        Mandra Sa, Mandra Pa, Madhya Sa, Madhya Pa.</p>
                 </div>
                 <div class="home-actions">
                     <button type="button" class="btn-secondary" id="openCatalogBtn">Browse &amp; Filter All Exercises</button>
@@ -60,7 +68,7 @@
                 <div class="view-hero">
                     <span class="kicker">FILTER BY LEVEL, RAGA, AND FOCUS</span>
                     <h1 id="catalogHeading">Exercise Catalog</h1>
-                    <p>Each exercise shows Bowing, Fingering, or Both, and whether it is a speed drill.</p>
+                    <p>Each exercise shows Bowing, Fingering, or Both, whether it is a speed drill, and whether it is traditional or newly composed.</p>
                 </div>
                 <div class="filter-bar" id="filterBar">
                     <label>Level
@@ -314,8 +322,8 @@
         </div>
     </div>
 
-    <script src="static/notation.js?v=14"></script>
-    <script src="static/app.js?v=15"></script>
+    <script src="static/notation.js?v=17"></script>
+    <script src="static/app.js?v=17"></script>
 </body>
 
 </html>

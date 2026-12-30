@@ -18,6 +18,11 @@ TALA_ANGAS = {
     "Chaturasra Rupaka Tala (2+4)": [2, 4],
     "Tisra Triputa Tala (3+2+2)": [3, 2, 2],
     "Chaturasra Matya Tala (4+2+4)": [4, 2, 4],
+    "Misra Jhampa Tala (7+1+2)": [7, 1, 2],
+    "Chaturasra Dhruva Tala (4+2+4+4)": [4, 2, 4, 4],
+    "Khanda Ata Tala (5+5+2+2)": [5, 5, 2, 2],
+    "Sankirna Eka Tala (9)": [9],
+    "Misra Chapu Tala (3+4)": [3, 4],
 }
 
 
@@ -117,24 +122,38 @@ def check_exercise(
     allowed = set(raga.get("allowedSwaras") or raga.get("allowed_swaras") or [])
     forbid = list(raga.get("forbidInAscent") or raga.get("forbid_in_ascent") or [])
     raga_id = raga.get("id") or raga.get("key") or ""
+    variable_beats = exercise.get("variableLineBeats") or exercise.get("variable_line_beats")
 
-    for idx, line in enumerate(notation, start=1):
-        got = beats_in_line(line)
-        if got != beats:
-            errors.append(f"[TALA] {ex_id} L{idx}: expected {beats}, got {got}")
-        if angas:
-            parts = split_angas(line)
-            if len(parts) != len(angas):
-                errors.append(
-                    f"[TALA] {ex_id} L{idx}: expected {len(angas)} angas, got {len(parts)}"
-                )
-            else:
-                for anga_idx, (part, expected) in enumerate(zip(parts, angas), start=1):
-                    count = len([tok for tok in part.split() if tok])
-                    if count != expected:
-                        errors.append(
-                            f"[TALA] {ex_id} L{idx} anga {anga_idx}: expected {expected}, got {count}"
-                        )
+    if variable_beats:
+        if len(variable_beats) != len(notation):
+            errors.append(
+                f"[TALA] {ex_id}: variableLineBeats has {len(variable_beats)} entries for {len(notation)} lines"
+            )
+        for idx, line in enumerate(notation, start=1):
+            if idx > len(variable_beats):
+                break
+            expected = int(variable_beats[idx - 1])
+            got = beats_in_line(line)
+            if got != expected:
+                errors.append(f"[TALA] {ex_id} L{idx}: expected {expected}, got {got}")
+    else:
+        for idx, line in enumerate(notation, start=1):
+            got = beats_in_line(line)
+            if got != beats:
+                errors.append(f"[TALA] {ex_id} L{idx}: expected {beats}, got {got}")
+            if angas:
+                parts = split_angas(line)
+                if len(parts) != len(angas):
+                    errors.append(
+                        f"[TALA] {ex_id} L{idx}: expected {len(angas)} angas, got {len(parts)}"
+                    )
+                else:
+                    for anga_idx, (part, expected) in enumerate(zip(parts, angas), start=1):
+                        count = len([tok for tok in part.split() if tok])
+                        if count != expected:
+                            errors.append(
+                                f"[TALA] {ex_id} L{idx} anga {anga_idx}: expected {expected}, got {count}"
+                            )
 
     for note, line_no in stream:
         if note.base not in allowed:

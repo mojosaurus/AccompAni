@@ -10,7 +10,7 @@
       "carnatic_name": "Level 0",
       "description": "Karvai, string crossing, and first-position placement.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 10,
       "levelNum": 0,
       "files": {
         "all": "output/level_0.md"
@@ -23,7 +23,7 @@
       "carnatic_name": "Level 1",
       "description": "The 14 standard Sarali Varisai in Mayamalavagowla.",
       "accent": "#2d89ef",
-      "exercise_count": 14,
+      "exercise_count": 28,
       "levelNum": 1,
       "files": {
         "all": "output/level_1.md"
@@ -36,7 +36,7 @@
       "carnatic_name": "Level 2",
       "description": "Doubled-note sphuritam drills, including the extended karvai set.",
       "accent": "#2d89ef",
-      "exercise_count": 12,
+      "exercise_count": 24,
       "levelNum": 2,
       "files": {
         "all": "output/level_2.md"
@@ -49,7 +49,7 @@
       "carnatic_name": "Level 3",
       "description": "Mandra and melsthayi work on the Sa–Pa–Sa–Pa violin.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 9,
       "levelNum": 3,
       "files": {
         "all": "output/level_3.md"
@@ -62,7 +62,7 @@
       "carnatic_name": "Level 4",
       "description": "Skips, zigzags, and string-crossing pivots.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 8,
       "levelNum": 4,
       "files": {
         "all": "output/level_4.md"
@@ -75,7 +75,7 @@
       "carnatic_name": "Level 5",
       "description": "Eka, Rupaka, Triputa, and Matya alankarams.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 18,
       "levelNum": 5,
       "files": {
         "all": "output/level_5.md"
@@ -101,7 +101,7 @@
       "carnatic_name": "Level 7",
       "description": "Jaru, kampita, and slurred sanchara.",
       "accent": "#2d89ef",
-      "exercise_count": 3,
+      "exercise_count": 8,
       "levelNum": 7,
       "files": {
         "all": "output/level_7.md"
@@ -114,7 +114,7 @@
       "carnatic_name": "Level 8",
       "description": "Tri-kala ladders and agility drills.",
       "accent": "#2d89ef",
-      "exercise_count": 5,
+      "exercise_count": 9,
       "levelNum": 8,
       "files": {
         "all": "output/level_8.md"
@@ -127,11 +127,10 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing stepwise motifs, kept as extra practice and labeled supplementary.",
       "accent": "#da532c",
-      "exercise_count": 14,
+      "exercise_count": 11,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/bounded_motifs_mayamalavagowla.md",
-        "shankarabharanam": "output/bounded_motifs_shankarabharanam.md",
         "mohanam": "output/bounded_motifs_mohanam.md",
         "hamsadhwani": "output/bounded_motifs_hamsadhwani.md",
         "malahari": "output/bounded_motifs_malahari.md",
@@ -145,11 +144,10 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing ceiling drills, regenerated with arohanam/avarohanam and kept as extra practice.",
       "accent": "#da532c",
-      "exercise_count": 32,
+      "exercise_count": 26,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/cumulative_ceilings_mayamalavagowla.md",
-        "shankarabharanam": "output/cumulative_ceilings_shankarabharanam.md",
         "mohanam": "output/cumulative_ceilings_mohanam.md",
         "hamsadhwani": "output/cumulative_ceilings_hamsadhwani.md",
         "malahari": "output/cumulative_ceilings_malahari.md",
@@ -163,11 +161,10 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing bowing and 2nd-speed drills, with compact 2nd-speed groups so playback stays in tala.",
       "accent": "#da532c",
-      "exercise_count": 26,
+      "exercise_count": 19,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/bowing_and_kala_mayamalavagowla.md",
-        "shankarabharanam": "output/bowing_and_kala_shankarabharanam.md",
         "mohanam": "output/bowing_and_kala_mohanam.md",
         "hamsadhwani": "output/bowing_and_kala_hamsadhwani.md",
         "malahari": "output/bowing_and_kala_malahari.md",
@@ -181,11 +178,10 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing leap-2 motifs, kept as extra practice rather than mixed into Sarali.",
       "accent": "#da532c",
-      "exercise_count": 82,
+      "exercise_count": 62,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/bounded_thirds_mayamalavagowla.md",
-        "shankarabharanam": "output/bounded_thirds_shankarabharanam.md",
         "mohanam": "output/bounded_thirds_mohanam.md",
         "hamsadhwani": "output/bounded_thirds_hamsadhwani.md",
         "malahari": "output/bounded_thirds_malahari.md",

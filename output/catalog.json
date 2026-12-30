@@ -24,7 +24,50 @@
       "sources": [
         "https://www.shivkumar.org/music/basics/sarali-varisai.htm",
         "https://carnatic-circle.com/carnatic-lessonsnotes/varisais/sarali-varisai/"
-      ]
+      ],
+      "levels": [
+        {
+          "levelNum": 0,
+          "title": "Open Strings & Bow Basics",
+          "description": "Karvai, string crossing, and first-position placement."
+        },
+        {
+          "levelNum": 1,
+          "title": "Standard Sarali Varisai",
+          "description": "The 14 standard Sarali Varisai in Mayamalavagowla."
+        },
+        {
+          "levelNum": 2,
+          "title": "Standard Janta Varisai",
+          "description": "Doubled-note sphuritam drills, including the extended karvai set."
+        },
+        {
+          "levelNum": 3,
+          "title": "Sthayi Extensions (Mandra & Melsthayi)",
+          "description": "Mandra and melsthayi work on the Sa–Pa–Sa–Pa violin."
+        },
+        {
+          "levelNum": 4,
+          "title": "Dhatu Varisai (Skips & Zigzags)",
+          "description": "Skips, zigzags, and string-crossing pivots."
+        },
+        {
+          "levelNum": 5,
+          "title": "Sapta Tala Alankarams",
+          "description": "Eka, Rupaka, Triputa, and Matya alankarams."
+        },
+        {
+          "levelNum": 7,
+          "title": "Early Gamaka & Raga Phrasing",
+          "description": "Jaru, kampita, and slurred sanchara."
+        },
+        {
+          "levelNum": 8,
+          "title": "Speed Building (Tri-Kala & Agility)",
+          "description": "Tri-kala ladders and agility drills."
+        }
+      ],
+      "dedicatedCurriculum": false
     },
     {
       "id": "shankarabharanam",
@@ -44,7 +87,78 @@
       "forbidInAscent": [],
       "violinFingeringSummary": "Sa string: S(0), R2(1st, whole step from nut), G3(2nd, whole step from R2), M1(3rd, half-step touching G3). Pa string: P(0), D2(1st), N3(2nd), Ṡ(3rd, touching N3). Identical major-tetrachord frame on both strings. There is no open Ṡ string.",
       "sources": [
-        "AccompAni helpers/swara_generator.py (RAGA_REGISTRY)"
+        "Purandara Dasa standard Carnatic Sarali, Janta, Dhatu, and Suladi Sapta Tala Alankaram corpus (verified via Vaidika Vignanam)",
+        "Subbarama Dikshitar, Sangita Sampradaya Pradarsini — Shankarabharanam Raga Lakshana (via sangeetham.com / shivkumar.org)",
+        "Veenai Kuppayyar — 'Sami Ninne' (Adi Tala Varnam in Shankarabharanam)",
+        "Maharaja Swati Tirunal — 'Chalamela' (Khanda Jati Ata Tala Varnam in Shankarabharanam)",
+        "Muthuswami Dikshitar — Shankarabharanam Nottuswara Sahityas",
+        "AccompAni main catalog (7 existing Shankarabharanam exercises retained and integrated)"
+      ],
+      "jivaSwaras": [
+        "G3",
+        "M1",
+        "P",
+        "N3"
+      ],
+      "nyasaSwaras": [
+        "S",
+        "G3",
+        "M1",
+        "P"
+      ],
+      "characteristicPrayogas": [
+        "Ṡ \\ D P",
+        "Ṡ N (d) P",
+        "M / P (g) R , S",
+        "S R , , S",
+        "P D , , P",
+        ".N R G M G R S",
+        "G M D N Ṡ"
+      ],
+      "avoidances": "Avoid wide Kalyani-style kampitam on G3 and N3 (keep G3 conspicuously plain with subtle nokku), avoid landing nyasa on R2/D2/N3, and avoid bare G–D, G–N, R–D leaps that suggest Kalyani.",
+      "curriculumFile": "data/curricula/shankarabharanam.json",
+      "dedicatedCurriculum": true,
+      "levels": [
+        {
+          "levelNum": 0,
+          "title": "Finger Placement & Intonation",
+          "description": "Open-string alignment and first-position hand frames."
+        },
+        {
+          "levelNum": 1,
+          "title": "Sarali Varisai",
+          "description": "The 14 standard Sarali Varisai in Shankarabharanam."
+        },
+        {
+          "levelNum": 2,
+          "title": "Janta Varisai",
+          "description": "Doubled-note sphuritam drills in Shankarabharanam."
+        },
+        {
+          "levelNum": 3,
+          "title": "Sthayi Extensions",
+          "description": "Mandra and melsthayi work on the Sa–Pa–Sa–Pa violin."
+        },
+        {
+          "levelNum": 4,
+          "title": "Dhatu Varisai",
+          "description": "Skips, zigzags, and string-crossing pivots."
+        },
+        {
+          "levelNum": 5,
+          "title": "Alankaram",
+          "description": "Sapta tala, yati, and elaborate alankarams."
+        },
+        {
+          "levelNum": 7,
+          "title": "Gamaka & Phrasing",
+          "description": "Plain G3/N3, svastana gamaka, and slurred sanchara."
+        },
+        {
+          "levelNum": 8,
+          "title": "Speed Building",
+          "description": "Tri-kala ladders and agility drills."
+        }
       ]
     },
     {
@@ -64,7 +178,20 @@
       "violinFingeringSummary": "Varja: M, N. Sa string: S(0), R2(1st), G3(2nd) — cross directly from G3(2nd) to open P(0) without touching M. Pa string: P(0), D2(1st) — then Ṡ as the 3rd finger on the Madhya Pa string.",
       "sources": [
         "https://artiumacademy.com/music-theory/carnatic-classical/ragas/mohanam"
-      ]
+      ],
+      "levels": [
+        {
+          "levelNum": 6,
+          "title": "Grammar-Strict Janya Ragas",
+          "description": "Grammar-strict Mohanam, Hamsadhwani, Malahari, and Bilahari."
+        },
+        {
+          "levelNum": 8,
+          "title": "Speed Building (Tri-Kala & Agility)",
+          "description": "Tri-kala ladders and agility drills."
+        }
+      ],
+      "dedicatedCurriculum": false
     },
     {
       "id": "hamsadhwani",
@@ -83,7 +210,15 @@
       "violinFingeringSummary": "Varja: M, D. Sa string: S(0), R2(1st), G3(2nd) -> cross to open P(0). Pa string: P(0) -> drop 2nd finger directly onto N3 (major 3rd leap from open P, no D!), then Ṡ as the 3rd finger on the Madhya Pa string.",
       "sources": [
         "https://sujamusic.wordpress.com/hamsadhwani/"
-      ]
+      ],
+      "levels": [
+        {
+          "levelNum": 6,
+          "title": "Grammar-Strict Janya Ragas",
+          "description": "Grammar-strict Mohanam, Hamsadhwani, Malahari, and Bilahari."
+        }
+      ],
+      "dedicatedCurriculum": false
     },
     {
       "id": "malahari",
@@ -112,7 +247,15 @@
         "M",
         "P",
         "D"
-      ]
+      ],
+      "levels": [
+        {
+          "levelNum": 6,
+          "title": "Grammar-Strict Janya Ragas",
+          "description": "Grammar-strict Mohanam, Hamsadhwani, Malahari, and Bilahari."
+        }
+      ],
+      "dedicatedCurriculum": false
     },
     {
       "id": "bilahari",
@@ -152,8 +295,19 @@
         "R",
         "P",
         "D"
-      ]
+      ],
+      "levels": [
+        {
+          "levelNum": 6,
+          "title": "Grammar-Strict Janya Ragas",
+          "description": "Grammar-strict Mohanam, Hamsadhwani, Malahari, and Bilahari."
+        }
+      ],
+      "dedicatedCurriculum": false
     }
+  ],
+  "dedicatedCurriculumRagas": [
+    "shankarabharanam"
   ],
   "speedBuildingMethod": [
     "Beginner Entry Steps (before any speed work): Pick one short exercise you already play cleanly, such as Sarali #01 (L1-01) or Janta #01 (L2-01). Play it at 1st speed with the metronome at 40–50 BPM, slowly enough that every note is in tune and the bow changes are silent. Only when it is clean 3 times in a row, play the same exercise at 2nd speed (2 swaras per beat) at that same slow pulse. Stay at 1st and 2nd speed for as long as needed; 3rd speed comes later, and 4th speed is an optional later goal, not a beginner target.",
@@ -171,7 +325,7 @@
       "carnatic_name": "Level 0",
       "description": "Karvai, string crossing, and first-position placement.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 10,
       "levelNum": 0,
       "files": {
         "all": "output/level_0.md"
@@ -184,7 +338,7 @@
       "carnatic_name": "Level 1",
       "description": "The 14 standard Sarali Varisai in Mayamalavagowla.",
       "accent": "#2d89ef",
-      "exercise_count": 14,
+      "exercise_count": 28,
       "levelNum": 1,
       "files": {
         "all": "output/level_1.md"
@@ -197,7 +351,7 @@
       "carnatic_name": "Level 2",
       "description": "Doubled-note sphuritam drills, including the extended karvai set.",
       "accent": "#2d89ef",
-      "exercise_count": 12,
+      "exercise_count": 24,
       "levelNum": 2,
       "files": {
         "all": "output/level_2.md"
@@ -210,7 +364,7 @@
       "carnatic_name": "Level 3",
       "description": "Mandra and melsthayi work on the Sa–Pa–Sa–Pa violin.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 9,
       "levelNum": 3,
       "files": {
         "all": "output/level_3.md"
@@ -223,7 +377,7 @@
       "carnatic_name": "Level 4",
       "description": "Skips, zigzags, and string-crossing pivots.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 8,
       "levelNum": 4,
       "files": {
         "all": "output/level_4.md"
@@ -236,7 +390,7 @@
       "carnatic_name": "Level 5",
       "description": "Eka, Rupaka, Triputa, and Matya alankarams.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 18,
       "levelNum": 5,
       "files": {
         "all": "output/level_5.md"
@@ -262,7 +416,7 @@
       "carnatic_name": "Level 7",
       "description": "Jaru, kampita, and slurred sanchara.",
       "accent": "#2d89ef",
-      "exercise_count": 3,
+      "exercise_count": 8,
       "levelNum": 7,
       "files": {
         "all": "output/level_7.md"
@@ -275,7 +429,7 @@
       "carnatic_name": "Level 8",
       "description": "Tri-kala ladders and agility drills.",
       "accent": "#2d89ef",
-      "exercise_count": 5,
+      "exercise_count": 9,
       "levelNum": 8,
       "files": {
         "all": "output/level_8.md"
@@ -288,11 +442,10 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing stepwise motifs, kept as extra practice and labeled supplementary.",
       "accent": "#da532c",
-      "exercise_count": 14,
+      "exercise_count": 11,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/bounded_motifs_mayamalavagowla.md",
-        "shankarabharanam": "output/bounded_motifs_shankarabharanam.md",
         "mohanam": "output/bounded_motifs_mohanam.md",
         "hamsadhwani": "output/bounded_motifs_hamsadhwani.md",
         "malahari": "output/bounded_motifs_malahari.md",
@@ -306,11 +459,10 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing ceiling drills, regenerated with arohanam/avarohanam and kept as extra practice.",
       "accent": "#da532c",
-      "exercise_count": 32,
+      "exercise_count": 26,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/cumulative_ceilings_mayamalavagowla.md",
-        "shankarabharanam": "output/cumulative_ceilings_shankarabharanam.md",
         "mohanam": "output/cumulative_ceilings_mohanam.md",
         "hamsadhwani": "output/cumulative_ceilings_hamsadhwani.md",
         "malahari": "output/cumulative_ceilings_malahari.md",
@@ -324,11 +476,10 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing bowing and 2nd-speed drills, with compact 2nd-speed groups so playback stays in tala.",
       "accent": "#da532c",
-      "exercise_count": 26,
+      "exercise_count": 19,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/bowing_and_kala_mayamalavagowla.md",
-        "shankarabharanam": "output/bowing_and_kala_shankarabharanam.md",
         "mohanam": "output/bowing_and_kala_mohanam.md",
         "hamsadhwani": "output/bowing_and_kala_hamsadhwani.md",
         "malahari": "output/bowing_and_kala_malahari.md",
@@ -342,11 +493,10 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing leap-2 motifs, kept as extra practice rather than mixed into Sarali.",
       "accent": "#da532c",
-      "exercise_count": 82,
+      "exercise_count": 62,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/bounded_thirds_mayamalavagowla.md",
-        "shankarabharanam": "output/bounded_thirds_shankarabharanam.md",
         "mohanam": "output/bounded_thirds_mohanam.md",
         "hamsadhwani": "output/bounded_thirds_hamsadhwani.md",
         "malahari": "output/bounded_thirds_malahari.md",
@@ -1547,37 +1697,6 @@
       "order": 33
     },
     {
-      "id": "L3-04",
-      "title": "L3-04. Shankarabharanam Sthayi Sweep (.P to Ṁ)",
-      "levelNum": 3,
-      "level": "Level 3: Sthayi Extensions (Mandra & Melsthayi)",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st-3rd",
-      "focus": "Both",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Mandra Pa string: .P(0) .D2(1) .N3(2). Madhya Sa string: S(0) R2(1) G3(2) M1(3). Madhya Pa string: P(0) D2(1) N3(2) Ṡ(3), then shift up the same Pa string for Ṙ2(1) Ġ3(2) Ṁ1(3). Lowest string .S is available for mandra Sa. There is no open Ṡ string.",
-        "bowDirection": "Separate ⊓ / ∨ first; then 4-note slurs across each tetrachord.",
-        "bowRegion": "Middle half; smoothly lower the right elbow as you climb from .P toward the high Pa-string positions.",
-        "articulation": "Match tone color across the Mandra Pa, Madhya Sa, and Madhya Pa strings."
-      },
-      "notation": [
-        ".P  .D  .N  S  | R  G  | M  P  ||",
-        "D  N  Ṡ  Ṙ  | Ġ  Ṁ  | Ġ  Ṙ  ||",
-        "Ṡ  N  D  P  | M  G  | R  S  ||",
-        ".N  .D  .P  .D  | .N  S  | S  ,  ||"
-      ],
-      "supplementary": false,
-      "order": 34
-    },
-    {
       "id": "L4-01",
       "title": "L4-01. Traditional Dhatu Varisai #01 (S M G M | R G | S R)",
       "levelNum": 4,
@@ -1660,68 +1779,6 @@
       ],
       "supplementary": false,
       "order": 36
-    },
-    {
-      "id": "L4-03",
-      "title": "L4-03. Shankarabharanam Broken Thirds (S G R M | G P | M D)",
-      "levelNum": 4,
-      "level": "Level 4: Dhatu Varisai (Skips & Zigzags)",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st-3rd",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Alternating thirds strictly inside [S..Ṡ]: S(0)-G(2), R(1)-M(3), G(2)-P(0), M(3)-D(1), P(0)-N(2), D(1)-Ṡ(3).",
-        "bowDirection": "Separate ⊓ / ∨ first; then slur each third (S G) ⊓ (R M) ∨.",
-        "bowRegion": "Middle half of bow.",
-        "articulation": "Keep the bow steady across G->P and M->D crossings."
-      },
-      "notation": [
-        "S  G  R  M  | G  P  | M  D  ||",
-        "P  N  D  Ṡ  | Ṡ  D  | N  P  ||",
-        "D  M  P  G  | M  R  | G  S  ||",
-        "S  G  P  Ṡ  | Ṡ  P  | G  S  ||"
-      ],
-      "supplementary": false,
-      "order": 37
-    },
-    {
-      "id": "L4-04",
-      "title": "L4-04. String-Crossing Pivot Drill (P–M–P–G / P–D–P–N)",
-      "levelNum": 4,
-      "level": "Level 4: Dhatu Varisai (Skips & Zigzags)",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st-3rd",
-      "focus": "Bowing",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Uses open P(0) as a pivot note against fingers on the Sa string (M3, G2, R1, S0) and Pa string (D1, N2, Ṡ3).",
-        "bowDirection": "Separate ⊓ / ∨, then 2-note slurs across the string boundary (P M) ⊓ (P G) ∨.",
-        "bowRegion": "Middle third of bow — minimal right-arm motion.",
-        "articulation": "Zero double-stop bleed; silent plane change between Sa and Pa strings."
-      },
-      "notation": [
-        "P  M  P  G  | P  R  | P  S  ||",
-        "P  S  P  R  | P  G  | P  M  ||",
-        "P  D  P  N  | P  Ṡ  | P  N  ||",
-        "P  D  P  M  | G  R  | S  ,  ||"
-      ],
-      "supplementary": false,
-      "order": 38
     },
     {
       "id": "L5-01",
@@ -1830,43 +1887,6 @@
       ],
       "supplementary": false,
       "order": 41
-    },
-    {
-      "id": "L5-04",
-      "title": "L5-04. Matya Tala Alankaram in Shankarabharanam (10 Aksharas: 4+2+4)",
-      "levelNum": 5,
-      "level": "Level 5: Sapta Tala Alankarams",
-      "ragaId": "shankarabharanam",
-      "tala": "Chaturasra Matya Tala (4+2+4)",
-      "angas": [
-        4,
-        2,
-        4
-      ],
-      "beatsPerCycle": 10,
-      "kala": "1st-3rd",
-      "focus": "Both",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Standard Matya Alankaram (S R G R | S R | S R G M ||) practiced in Shankarabharanam.",
-        "bowDirection": "Separate ⊓ / ∨; or anga slurs (S R G R) ⊓ (S R) ∨ (S R G M) ⊓.",
-        "bowRegion": "Middle half of bow.",
-        "articulation": "Clean turnaround on the first 4 beats (S R G R)."
-      },
-      "notation": [
-        "S  R  G  R  | S  R  | S  R  G  M  ||",
-        "R  G  M  G  | R  G  | R  G  M  P  ||",
-        "G  M  P  M  | G  M  | G  M  P  D  ||",
-        "M  P  D  P  | M  P  | M  P  D  N  ||",
-        "P  D  N  D  | P  D  | P  D  N  Ṡ  ||",
-        "Ṡ  N  D  N  | Ṡ  N  | Ṡ  N  D  P  ||",
-        "N  D  P  D  | N  D  | N  D  P  M  ||",
-        "D  P  M  P  | D  P  | D  P  M  G  ||",
-        "P  M  G  M  | P  M  | P  M  G  R  ||",
-        "M  G  R  G  | M  G  | M  G  R  S  ||"
-      ],
-      "supplementary": false,
-      "order": 42
     },
     {
       "id": "L6-01",
@@ -2322,37 +2342,6 @@
       "order": 56
     },
     {
-      "id": "L7-03",
-      "title": "L7-03. Shankarabharanam Sanchara & Slurred Phrasing",
-      "levelNum": 7,
-      "level": "Level 7: Early Gamaka & Raga Phrasing",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st-2nd",
-      "focus": "Bowing",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Connects musical phrases across barlines using vocal-style asymmetric slurs (3+3+2 and 4+4).",
-        "bowDirection": "Follow the slur parentheses; change bow silently between phrases.",
-        "bowRegion": "Whole bow on 4-note slurs; middle half on 2-note slurs.",
-        "articulation": "Subtle kampita on G3 and N3; clean plain S and P anchors."
-      },
-      "notation": [
-        "(S  R  G)  (M  | P  ,)  | (D  N)  ||",
-        "(Ṡ  ,  N  D)  | (P  M)  | (G  R)  ||",
-        "(G  M  P  D)  | (N  D  | P  M)  ||",
-        "(G  M  P  G)  | (M  G  | R  S)  ||"
-      ],
-      "supplementary": false,
-      "order": 57
-    },
-    {
       "id": "L8-01",
       "title": "L8-01. Speed Drill #01 — Continuous Tri-Kala & Chaturtha Kala Ladder",
       "levelNum": 8,
@@ -2383,67 +2372,6 @@
       ],
       "supplementary": false,
       "order": 58
-    },
-    {
-      "id": "L8-02",
-      "title": "L8-02. Speed Drill #02 — Left-Hand Finger-Independence Trill Bursts (Tritiya Kala)",
-      "levelNum": 8,
-      "level": "Level 8: Speed Building (Tri-Kala & Agility)",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "2nd, then 3rd",
-      "focus": "Fingering",
-      "isSpeed": true,
-      "violinGuidance": {
-        "stringsAndFingers": "Rapid 4-note neighbour bursts on every adjacent finger pair: (0-1) S-R-S-R, (1-2) R-G-R-G, (2-3) G-M-G-M on Sa string, then P-D, D-N, N-Ṡ on Pa string. Entry: play each burst first as 2nd-speed pairs (SR SR, RG RG) with separate bows, then as written at 3rd speed.",
-        "bowDirection": "One smooth bow per 4-note group (SRSR) ⊓ (RGRG) ∨, then separate crisp wrist bows.",
-        "bowRegion": "Middle third of bow.",
-        "articulation": "Drop fingers lightly like typing — squeezing the neck kills speed."
-      },
-      "notation": [
-        "SRSR  RGRG  GMGM  RGRG  | SRSR  GMGM  | RGRG  SRSR  ||",
-        "PDPD  DNDN  NṠNṠ  DNDN  | PDPD  NṠNṠ  | DNDN  PDPD  ||",
-        "SRGM  RGMG  GMGR  MGRS  | PDNṠ  DNṠN  | NṠND  ṠNDP  ||",
-        "ṠNDP  NDPM  DPMG  PMGR  | MGRS  SRGM  | PMGR  MGRS  ||"
-      ],
-      "supplementary": false,
-      "order": 59
-    },
-    {
-      "id": "L8-03",
-      "title": "L8-03. Speed Drill #03 — High-Speed M↔P String-Crossing Engine",
-      "levelNum": 8,
-      "level": "Level 8: Speed Building (Tri-Kala & Agility)",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "2nd, then 3rd",
-      "focus": "Bowing",
-      "isSpeed": true,
-      "violinGuidance": {
-        "stringsAndFingers": "Isolates a common speed bottleneck for beginner Carnatic violinists: rapid crossing between M1(3 on Sa) and open P(0) / D2(1 on Pa). Keep 3rd finger M1 hovering over Sa string. Entry: play the M-P-M-P crossings slowly at 1st speed, then at 2nd speed, before the 3rd-speed groups.",
-        "bowDirection": "Start with 4-note slurs (GMPM) ⊓ (PDPM) ∨; then separate compact middle-bow strokes.",
-        "bowRegion": "Balance point / middle third — small, fluid right-elbow + wrist figure-8 motion.",
-        "articulation": "Zero scratch on P; stay close to the string plane between Sa and Pa."
-      },
-      "notation": [
-        "GMPM  GMPM  PDPM  PDPM  | GMPD  PMGR  | GMPD  PMGR  ||",
-        "PMGM  PMGM  DPMD  DPMD  | PMGM  PMPD  | PMGR  S,S,  ||",
-        "SRGM  PDPM  GMGR  SRGM  | PDNṠ  NDPD  | PMGR  S,S,  ||"
-      ],
-      "supplementary": false,
-      "order": 60
     },
     {
       "id": "L8-04",
@@ -2505,6 +2433,2601 @@
       ],
       "supplementary": false,
       "order": 62
+    },
+    {
+      "id": "SH-L0-01",
+      "title": "Open-String Drone Alignment & Bow Distribution (.S, .P, S, P)",
+      "levelNum": 0,
+      "level": "Level 0: Finger Placement & Intonation",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Open strings only: Mandra Sa (.S), Mandra Pa (.P), Madhya Sa (S), Madhya Pa (P). Left hand rests lightly at the neck; no fingers pressed.",
+        "bowDirection": "One full Down-bow (⊓) for 4 beats, one full Up-bow (∨) for 4 beats; switch strings cleanly during the bow change.",
+        "bowRegion": "Whole bow (frog to tip), hair flat and parallel to the bridge. Raise the right elbow slightly for .S and .P; lower it smoothly for S and P.",
+        "articulation": "Pure, steady sustained tone (karvai) locked to the Tambura drone with zero swell or wobble."
+      },
+      "notation": [
+        ".S  ,  ,  ,  | .P  ,  | ,  ,  ||",
+        "S  ,  ,  ,  | P  ,  | ,  ,  ||",
+        "P  ,  ,  ,  | S  ,  | ,  ,  ||",
+        ".P  ,  ,  ,  | .S  ,  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 1,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L0-02",
+      "title": "Purvanga Hand Frame on Madhya Sa String (S–R2–G3–M1)",
+      "levelNum": 0,
+      "level": "Level 0: Finger Placement & Intonation",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Madhya Sa string: S(0), R2(1, whole step from nut), G3(2, whole step from R2), M1(3, close half-step touching G3). Keep lower fingers down as you ascend.",
+        "bowDirection": "Separate ⊓ / ∨ per beat; hold the 2-beat karvais with an even, unhurried stroke.",
+        "bowRegion": "Middle half of the bow; keep the bow strictly on the Sa string plane.",
+        "articulation": "Plain, un-oscillated swaras. Check that G3 rings bright and calm (not sharp) and M1 forms a pure fourth with open S."
+      },
+      "notation": [
+        "S  ,  R  ,  | G  ,  | M  ,  ||",
+        "M  ,  G  ,  | R  ,  | S  ,  ||",
+        "S  R  G  ,  | G  M  | G  ,  ||",
+        "M  G  R  G  | R  ,  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 2,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L0-03",
+      "title": "Uttaranga Hand Frame on Madhya Pa String (P–D2–N3–Ṡ)",
+      "levelNum": 0,
+      "level": "Level 0: Finger Placement & Intonation",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Madhya Pa string: P(0), D2(1, whole step), N3(2, whole step), Ṡ(3, close half-step touching N3). Notice the exact same 1–2–3 finger frame as the Sa string. No open Ṡ string.",
+        "bowDirection": "Separate ⊓ / ∨ per note; sustain each 2-beat rest note cleanly.",
+        "bowRegion": "Middle half of the bow on the lower elbow plane of the Pa string.",
+        "articulation": "Test Ṡ(3) against the Tambura Sa drone until beats disappear; keep N3 crisp and plain."
+      },
+      "notation": [
+        "P  ,  D  ,  | N  ,  | Ṡ  ,  ||",
+        "Ṡ  ,  N  ,  | D  ,  | P  ,  ||",
+        "P  D  N  ,  | N  Ṡ  | N  ,  ||",
+        "Ṡ  N  D  N  | D  ,  | P  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 3,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L0-04",
+      "title": "Symmetrical Tetrachords & M1↔P String Crossing",
+      "levelNum": 0,
+      "level": "Level 0: Finger Placement & Intonation",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Sa string: S(0) R2(1) G3(2) M1(3). Pa string: P(0) D2(1) N3(2) Ṡ(3). Lift M1 cleanly only after the bow settles on open P(0), and pre-place 3rd finger for M1 on the way back down.",
+        "bowDirection": "Separate ⊓ / ∨ at 1st speed; practice smooth wrist-led string crossings at M↔P without accenting open P.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Matched volume and timbre across the Sa and Pa strings."
+      },
+      "notation": [
+        "S  R  G  M  | P  ,  | M  ,  ||",
+        "G  M  P  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  P  | M  ,  | P  ,  ||",
+        "D  P  M  G  | R  G  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 4,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L0-05",
+      "title": "Samvadi (Pure Fifth) Intonation Pairs Across Strings",
+      "levelNum": 0,
+      "level": "Level 0: Finger Placement & Intonation",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Pair each finger across adjacent strings: S(0)–P(0), R2(1)–D2(1), G3(2)–N3(2), M1(3)–Ṡ(3). Hop the same finger squarely across to the Pa string without sliding.",
+        "bowDirection": "Separate ⊓ / ∨ per beat; let each fifth ring clearly before moving to the next finger pair.",
+        "bowRegion": "Middle half of the bow; small, economical elbow pivot between Sa and Pa strings.",
+        "articulation": "Pure, beatless fifths — Shankarabharanam's defining consonance (samvaditva)."
+      },
+      "notation": [
+        "S  ,  P  ,  | R  ,  | D  ,  ||",
+        "G  ,  N  ,  | M  ,  | Ṡ  ,  ||",
+        "Ṡ  ,  M  ,  | N  ,  | G  ,  ||",
+        "D  ,  R  ,  | P  ,  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 5,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L0-06",
+      "title": "Mandra Pa String Frame (.P–.D2–.N3–S) & Lower-Register Resonance",
+      "levelNum": 0,
+      "level": "Level 0: Finger Placement & Intonation",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Mandra Pa string: .P(0), .D2(1, whole step), .N3(2, whole step), resolving to open Madhya Sa S(0) (half-step above .N3). Same whole-step 1–2 spacing as the upper strings.",
+        "bowDirection": "Separate ⊓ / ∨; give the thicker .P string slightly slower bow speed and firmer index-finger weight.",
+        "bowRegion": "Lower-to-middle half of the bow; keep the right elbow elevated on the .P string plane.",
+        "articulation": "Warm, resonant mandra tone with a seamless crossing from .N3(2) to open S(0)."
+      },
+      "notation": [
+        "S  ,  .N  ,  | .D  ,  | .P  ,  ||",
+        ".P  ,  .D  ,  | .N  ,  | S  ,  ||",
+        "S  .N  .D  .P  | .D  .N  | S  R  ||",
+        "G  R  S  .N  | .D  .N  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 6,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L1-01",
+      "title": "Sarali Varisai #01 — Pure Ascent & Descent",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Sa string: S(0) R2(1) G3(2) M1(3, touching G3). Pa string: P(0) D2(1) N3(2) Ṡ(3, touching N3). Keep the 2–3 half-step tight on both strings.",
+        "bowDirection": "1st speed: 1 bow per swara (⊓ ∨). 2nd speed: 2 notes per bow or crisp detached strokes. 3rd speed: 4 notes per bow.",
+        "bowRegion": "Middle half at 1st speed; compact center third at 2nd–3rd speed.",
+        "articulation": "Even, plain swaras; clean crossing between M1(3) and open P(0)."
+      },
+      "notation": [
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 7,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-02",
+      "title": "Sarali Varisai #02 — R2 & N3 Neighbor Alternation",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Repeats S(0)–R2(1) on Sa string and Ṡ(3)–N3(2) on Pa string. Lift 3rd finger cleanly from Ṡ to N3 while keeping 2nd finger anchored on N3.",
+        "bowDirection": "Separate ⊓ / ∨ per beat in 1st speed; keep bow changes smooth during the repeated neighbor pairs.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Crisp finger articulation on R2(1) and Ṡ(3) without sliding."
+      },
+      "notation": [
+        "S  R  S  R  | S  R  | G  M  ||",
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  Ṡ  N  | Ṡ  N  | D  P  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 8,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-03",
+      "title": "Sarali Varisai #03 — Three-Note Grouping (S R G / Ṡ N D)",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "3-note cells across a 4-beat laghu: S(0)–R2(1)–G3(2) on Sa string and Ṡ(3)–N3(2)–D2(1) on Pa string. Watch the whole-step spacing between 1st and 2nd fingers.",
+        "bowDirection": "Separate ⊓ / ∨; avoid accidentally accenting the first note of the 3-note group against the 4-beat tala pulse.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Even finger weight; plain, luminous G3."
+      },
+      "notation": [
+        "S  R  G  S  | R  G  | S  R  ||",
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  Ṡ  | N  D  | Ṡ  N  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 9,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-04",
+      "title": "Sarali Varisai #04 — Full Tetrachord Repeat (S R G M / Ṡ N D P)",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Repeats the entire Sa-string tetrachord (0–1–2–3) and Pa-string tetrachord (3–2–1–0). Reinforces identical left-hand geometry on both strings.",
+        "bowDirection": "Separate ⊓ / ∨ in 1st speed; try 4-note slurs per tetrachord as a secondary bowing drill.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Clean release from M1(3) back to open S(0) and from P(0) back to Ṡ(3)."
+      },
+      "notation": [
+        "S  R  G  M  | S  R  | G  M  ||",
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  P  | Ṡ  N  | D  P  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 10,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-05",
+      "title": "Sarali Varisai #05 — Panchama & Madhyama Karvai",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Crosses M1(3) to sustained open P(0) in ascent, and P(0) to sustained M1(3) in descent, then resets cleanly to S(0) or Ṡ(3).",
+        "bowDirection": "Slow the bow down to half speed on the 2-beat karvais (P , and M ,) so you do not run out of bow before the next stroke.",
+        "bowRegion": "Middle half; budget bow length evenly across single notes and 2-beat holds.",
+        "articulation": "Steady, resonant karvai on P and M1 (both key nyasa swaras of Shankarabharanam)."
+      },
+      "notation": [
+        "S  R  G  M  | P  ,  | S  R  ||",
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  P  | M  ,  | Ṡ  N  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 11,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-06",
+      "title": "Sarali Varisai #06 — D2 & G3 Return Leap",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Climbs to D2(1 on Pa) then leaps back to open S(0); descends to G3(2 on Sa) then leaps up to Ṡ(3 on Pa). Prepare Ṡ(3) directly on the Pa string without fumbling.",
+        "bowDirection": "Separate ⊓ / ∨; anticipate the string crossing on the leaps D2→S and G3→Ṡ.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Clean, silent string crossings on the sixth leaps (D2→S and G3→Ṡ)."
+      },
+      "notation": [
+        "S  R  G  M  | P  D  | S  R  ||",
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  P  | M  G  | Ṡ  N  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 12,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-07",
+      "title": "Sarali Varisai #07 — N3 & R2 Karvai Ceiling",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Reaches N3(2 on Pa) and holds for 2 beats before resetting to S(0); descends to R2(1 on Sa) and holds before resetting to Ṡ(3).",
+        "bowDirection": "Control bow speed on the 2-beat N3 and R2 holds; avoid rushing the release.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Keep N3 pure and bright (leading-tone tension toward Ṡ) and R2 firmly centered."
+      },
+      "notation": [
+        "S  R  G  M  | P  D  | N  ,  ||",
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  P  | M  G  | R  ,  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 13,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-08",
+      "title": "Sarali Varisai #08 — Arch Turnaround (P M G R / M P D N)",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Reverses direction smoothly at open P(0) on the way up and at M1(3) on the way down. Keep 3rd finger hovered over M1 when playing open P.",
+        "bowDirection": "Separate ⊓ / ∨; keep the bow changes seamless across the M↔P turnaround.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Even legato flow through both direction changes."
+      },
+      "notation": [
+        "S  R  G  M  | P  M  | G  R  ||",
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  P  | M  P  | D  N  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 14,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-09",
+      "title": "Sarali Varisai #09 — Vakra Turnaround (P M D P / M P G M)",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Introduces M1(3 on Sa)→D2(1 on Pa) and P(0)→G3(2 on Sa) cross-string skips. Place D2(1) on Pa cleanly while releasing M1(3) on Sa.",
+        "bowDirection": "Separate ⊓ / ∨; smooth wrist pivot on M→D and P→G.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Accurate intonation on the M–D and P–G turns without touching open strings unintentionally."
+      },
+      "notation": [
+        "S  R  G  M  | P  M  | D  P  ||",
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  P  | M  P  | G  M  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 15,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-10",
+      "title": "Sarali Varisai #10 — Long Panchama Karvai & Cadential Descent",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Centers on open P(0) with a full 8-beat sustained hold in line 2, followed by the classic Shankarabharanam phrase G M P D N D P M | G M P G M G R S.",
+        "bowDirection": "Use a single slow full-bow Down-bow for P , , , (4 beats) and a matching Up-bow for P , , , (4 beats).",
+        "bowRegion": "Whole bow on the 4-beat karvais; middle half on the moving lines.",
+        "articulation": "Even, singing bow sustain on P; gentle plain G3 in the closing cadence."
+      },
+      "notation": [
+        "S  R  G  M  | P  ,  | G  M  ||",
+        "P  ,  ,  ,  | P  ,  | ,  ,  ||",
+        "G  M  P  D  | N  D  | P  M  ||",
+        "G  M  P  G  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 16,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-11",
+      "title": "Sarali Varisai #11 — Descending Karvais from Tara Sa",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Starts directly on Ṡ(3 on Pa) — place 1st, 2nd, and 3rd fingers together on the Pa string before drawing the first bow so Ṡ speaks in tune immediately.",
+        "bowDirection": "Allocate slightly slower bow speed to each 2-beat karvai (Ṡ , | N , | D , | P ,) and brisker strokes to the single beats.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Calm, stately descent; match the karvai tone across Ṡ, N3, D2, and open P."
+      },
+      "notation": [
+        "Ṡ  ,  N  D  | N  ,  | D  P  ||",
+        "D  ,  P  M  | P  ,  | P  ,  ||",
+        "G  M  P  D  | N  D  | P  M  ||",
+        "G  M  P  G  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 17,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-12",
+      "title": "Sarali Varisai #12 — Janta Preview (ṠṠ N D / N N D P / D D P M)",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Introduces repeated notes (ṠṠ, NN, DD) on the Pa string before Level 2 Janta Varisai. Keep the finger firmly planted while articulating the second note cleanly.",
+        "bowDirection": "Separate ⊓ / ∨ on the repeated notes so each attack is crisp and equal.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Clear detached articulation on the doubled notes, flowing smoothly into the closing phrase."
+      },
+      "notation": [
+        "Ṡ  Ṡ  N  D  | N  N  | D  P  ||",
+        "D  D  P  M  | P  ,  | P  ,  ||",
+        "G  M  P  D  | N  D  | P  M  ||",
+        "G  M  P  G  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 18,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-13",
+      "title": "Sarali Varisai #13 — Zigzag Ornamented Phrasing (G, P, D Focus)",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Hovers around G3(2), open P(0), and D2(1) with neighbor turns (G R G, P M P, D P D). Keep the 2–3 half-step G3–M1 and N3–Ṡ clean.",
+        "bowDirection": "Separate ⊓ / ∨ at 1st speed; try slurring each 3-note turn (P M P) once intonation is secure.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Balanced bow weight on the karvais on G3 and D2."
+      },
+      "notation": [
+        "S  R  G  R  | G  ,  | G  M  ||",
+        "P  M  P  ,  | D  P  | D  ,  ||",
+        "M  P  D  P  | D  N  | D  P  ||",
+        "M  P  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 19,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L1-14",
+      "title": "Sarali Varisai #14 — Sarali Capstone (P/Ṡ Karvai & D/M Janta)",
+      "levelNum": 1,
+      "level": "Level 1: Sarali Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Combines sustained P(0) and Ṡ(3) with repeated D2(1) and M1(3) pairs, closing with a full descending Shankarabharanam scale.",
+        "bowDirection": "Separate ⊓ / ∨; pace the 2-beat holds on P and Ṡ so the doubled D D and M M feel crisp and unhurried.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Full, confident tone across the entire octave [S..Ṡ]."
+      },
+      "notation": [
+        "S  R  G  M  | P  ,  | P  ,  ||",
+        "D  D  P  ,  | M  M  | P  ,  ||",
+        "D  N  Ṡ  ,  | Ṡ  N  | D  P  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 20,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Sarali Varisai corpus"
+    },
+    {
+      "id": "SH-L2-01",
+      "title": "Janta Varisai #01 — Basic Doubled Scale (Sphuritam Foundation)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Sa string: S(0) R2(1) G3(2) M1(3). Pa string: P(0) D2(1) N3(2) Ṡ(3). On the second note of each pair, give a light sphuritam tap from the swara below (for open S and P, use clean bow re-articulation).",
+        "bowDirection": "Separate ⊓ / ∨ per beat in 1st speed; in 2nd speed, practice both detached strokes and 2-note slurs with left-hand sphuritam.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Crisp, clear separation between the two notes of every janta pair."
+      },
+      "notation": [
+        "S  S  R  R  | G  G  | M  M  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 21,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-02",
+      "title": "Janta Varisai #02 — Shifting 4-Pair Windows",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Steps the 4-pair janta window up one swara per line from S–M to P–Ṡ, then back down. Watch the shifting M1(3)↔P(0) crossing inside lines 2–4 and 7–9.",
+        "bowDirection": "Separate ⊓ / ∨; keep the bow speed identical on open strings (S, P) and fingered notes.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Uniform janta attack across all 10 avartanams."
+      },
+      "notation": [
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 22,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-03",
+      "title": "Janta Varisai #03 — Zigzag Turnaround (SS RR GG RR)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Reverses on the 3rd pair before completing the 4-pair step. Trains quick finger release on G3→R2, M1→G3, P→M1, and N3→D2.",
+        "bowDirection": "Separate ⊓ / ∨; maintain steady pulse across the turnaround bar.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Clean finger lift on every descending pair so no unintended slide bleeds in."
+      },
+      "notation": [
+        "S  S  R  R  | G  G  | R  R  ||",
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  R  G  G  | M  M  | G  G  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  G  M  M  | P  P  | M  M  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  M  P  P  | D  D  | P  P  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  P  D  D  | N  N  | D  D  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | N  N  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  N  D  D  | P  P  | D  D  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  D  P  P  | M  M  | P  P  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  P  M  M  | G  G  | M  M  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  M  G  G  | R  R  | G  G  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 23,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-04",
+      "title": "Janta Varisai #04 — Mixed Janta & Single Notes (SS R SS R S R)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Alternates doubled and single strokes on adjacent fingers (0–1, 1–2, 2–3, 3–0). Great preparation for Shankarabharanam janta prayogas.",
+        "bowDirection": "Separate ⊓ / ∨; notice how the bow direction flips between the first and second SS R group — keep both attacks equally crisp.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Sharp rhythmic contrast between the doubled swara and single neighbor."
+      },
+      "notation": [
+        "S  S  R  S  | S  R  | S  R  ||",
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  R  G  R  | R  G  | R  G  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  G  M  G  | G  M  | G  M  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  M  P  M  | M  P  | M  P  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  P  D  P  | P  D  | P  D  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  Ṡ  N  Ṡ  | Ṡ  N  | Ṡ  N  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  N  D  N  | N  D  | N  D  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  D  P  D  | D  P  | D  P  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  P  M  P  | P  M  | P  M  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  M  G  M  | M  G  | M  G  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 24,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-05",
+      "title": "Janta Varisai #05 — Five-Plus-Three Grouping (SS RR G – S R G)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Pairs two janta strokes with a 3-note stepwise run (S R G). Keeps the 1–2–3 finger frame nimble on both Sa and Pa strings.",
+        "bowDirection": "Separate ⊓ / ∨; feel the cross-rhythm where the single G lands on beat 5 (first beat of the first drutam).",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Firm janta pairs followed by lighter, flowing single notes."
+      },
+      "notation": [
+        "S  S  R  R  | G  S  | R  G  ||",
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  R  G  G  | M  R  | G  M  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  G  M  M  | P  G  | M  P  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  M  P  P  | D  M  | P  D  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  P  D  D  | N  P  | D  N  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  Ṡ  N  N  | D  Ṡ  | N  D  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  N  D  D  | P  N  | D  P  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  D  P  P  | M  D  | P  M  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  P  M  M  | G  P  | M  G  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  M  G  G  | R  M  | G  R  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 25,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-06",
+      "title": "Janta Varisai #06 — Janta with Trailing Karvai (SS , R | R , | G G)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Adds a 1-beat sustain after the second note of the first two pairs. Keep the finger firmly in tune through the karvai.",
+        "bowDirection": "Use a longer, slower stroke on the sustained second note of each pair, then recover bow length on the single strokes.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Unbroken tone on the trailing karvai; avoid letting the bow drift off the sounding point."
+      },
+      "notation": [
+        "S  S  ,  R  | R  ,  | G  G  ||",
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  R  ,  G  | G  ,  | M  M  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  G  ,  M  | M  ,  | P  P  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  M  ,  P  | P  ,  | D  D  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  P  ,  D  | D  ,  | N  N  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  Ṡ  ,  N  | N  ,  | D  D  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  N  ,  D  | D  ,  | P  P  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  D  ,  P  | P  ,  | M  M  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  P  ,  M  | M  ,  | G  G  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  M  ,  G  | G  ,  | R  R  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 26,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-07",
+      "title": "Janta Varisai #07 — Janta with Leading Karvai (S , S R | , R | G G)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Sustains the first note of each pair before the crisp re-articulation on the off-beat. Builds syncopated bow-hand coordination.",
+        "bowDirection": "Hold the bow steady on the 2-beat opening swara, then use a compact, quick stroke for the re-struck note.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Clear off-beat re-attack without jerking the bow."
+      },
+      "notation": [
+        "S  ,  S  R  | ,  R  | G  G  ||",
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  ,  R  G  | ,  G  | M  M  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  ,  G  M  | ,  M  | P  P  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  ,  M  P  | ,  P  | D  D  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  ,  P  D  | ,  D  | N  N  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  ,  Ṡ  N  | ,  N  | D  D  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  ,  N  D  | ,  D  | P  P  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  ,  D  P  | ,  P  | M  M  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  ,  P  M  | ,  M  | G  G  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  ,  M  G  | ,  G  | R  R  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 27,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-08",
+      "title": "Janta Varisai #08 — Triple Janta / Pratyaghata (SSS RRR GG)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Three consecutive attacks per swara (pratyaghata). Keep the finger seated cleanly while articulating three equal impulses.",
+        "bowDirection": "Compact, springy ⊓ ∨ ⊓ / ∨ ⊓ ∨ strokes; avoid tensing the right forearm.",
+        "bowRegion": "Center quarter of the bow.",
+        "articulation": "Three even, bell-like strokes per note — a key texture in concert Shankarabharanam."
+      },
+      "notation": [
+        "S  S  S  R  | R  R  | G  G  ||",
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  R  R  G  | G  G  | M  M  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  G  G  M  | M  M  | P  P  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  M  M  P  | P  P  | D  D  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  P  P  D  | D  D  | N  N  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  Ṡ  Ṡ  N  | N  N  | D  D  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  N  N  D  | D  D  | P  P  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  D  D  P  | P  P  | M  M  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  P  P  M  | M  M  | G  G  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  M  M  G  | G  G  | R  R  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 28,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-09",
+      "title": "Janta Varisai #09 — Karvai on 1st & 3rd Notes (S , R G , S R G)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Alternates sustained 1st and 3rd swaras with brisk stepwise motion. Keep G3 and N3 plain and centered on the holds.",
+        "bowDirection": "Match bow length to note duration: twice the bow speed on single beats, half speed on 2-beat holds.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Smooth vocal-style karvais transitioning cleanly into the standard janta line."
+      },
+      "notation": [
+        "S  ,  R  G  | ,  S  | R  G  ||",
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  ,  G  M  | ,  R  | G  M  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  ,  M  P  | ,  G  | M  P  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  ,  P  D  | ,  M  | P  D  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  ,  D  N  | ,  P  | D  N  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  ,  N  D  | ,  Ṡ  | N  D  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  ,  D  P  | ,  N  | D  P  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  ,  P  M  | ,  D  | P  M  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  ,  M  G  | ,  P  | M  G  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  ,  G  R  | ,  M  | G  R  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 29,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-10",
+      "title": "Janta Varisai #10 — Karvai on 2nd & 3rd Notes (S R , G , S R G)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Places the sustained beats on the middle swaras (R2, G3, M1, D2, N3). Great test of steady left-hand intonation on fingered notes.",
+        "bowDirection": "Separate ⊓ / ∨; avoid rushing the quick opening swara before the 2-beat hold.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Even tone weight between the short pickup note and the sustained middle notes."
+      },
+      "notation": [
+        "S  R  ,  G  | ,  S  | R  G  ||",
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  G  ,  M  | ,  R  | G  M  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  M  ,  P  | ,  G  | M  P  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  P  ,  D  | ,  M  | P  D  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  D  ,  N  | ,  P  | D  N  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  N  ,  D  | ,  Ṡ  | N  D  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  D  ,  P  | ,  N  | D  P  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  P  ,  M  | ,  D  | P  M  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  M  ,  G  | ,  P  | M  G  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  G  ,  R  | ,  M  | G  R  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 30,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-11",
+      "title": "Janta Varisai #11 — Karvai on 1st & 2nd Notes (S , R , | G S | R G)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Two stately 2-beat holds followed by a brisk 4-note cell. Keeps the 1–2–3 hand frame relaxed during long tones and nimble on the return.",
+        "bowDirection": "Long, calm strokes on beats 1–4, then compact detached strokes on beats 5–8.",
+        "bowRegion": "Middle half for the holds; center third for beats 5–8.",
+        "articulation": "Clean contrast between sustained karvai and crisp rhythmic closure."
+      },
+      "notation": [
+        "S  ,  R  ,  | G  S  | R  G  ||",
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  ,  G  ,  | M  R  | G  M  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  ,  M  ,  | P  G  | M  P  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  ,  P  ,  | D  M  | P  D  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  ,  D  ,  | N  P  | D  N  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  ,  N  ,  | D  Ṡ  | N  D  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  ,  D  ,  | P  N  | D  P  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  ,  P  ,  | M  D  | P  M  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  ,  M  ,  | G  P  | M  G  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  ,  G  ,  | R  M  | G  R  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 31,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L2-12",
+      "title": "Janta Varisai #12 — Dhatu-Janta Leap (SS MM GG RR)",
+      "levelNum": 2,
+      "level": "Level 2: Janta Varisai",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Leaps a fourth in doubled notes (S→M, R→P, G→D, M→N, P→Ṡ) then steps back down. Directly builds the skip-janta agility heard in Swati Tirunal's Chalamela.",
+        "bowDirection": "Separate ⊓ / ∨; prepare the string crossing cleanly on R→P, G→D, and M→N.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Exact intonation on every fourth leap without sliding into the upper note."
+      },
+      "notation": [
+        "S  S  M  M  | G  G  | R  R  ||",
+        "S  S  R  R  | G  G  | M  M  ||",
+        "R  R  P  P  | M  M  | G  G  ||",
+        "R  R  G  G  | M  M  | P  P  ||",
+        "G  G  D  D  | P  P  | M  M  ||",
+        "G  G  M  M  | P  P  | D  D  ||",
+        "M  M  N  N  | D  D  | P  P  ||",
+        "M  M  P  P  | D  D  | N  N  ||",
+        "P  P  Ṡ  Ṡ  | N  N  | D  D  ||",
+        "P  P  D  D  | N  N  | Ṡ  Ṡ  ||",
+        "Ṡ  Ṡ  P  P  | D  D  | N  N  ||",
+        "Ṡ  Ṡ  N  N  | D  D  | P  P  ||",
+        "N  N  M  M  | P  P  | D  D  ||",
+        "N  N  D  D  | P  P  | M  M  ||",
+        "D  D  G  G  | M  M  | P  P  ||",
+        "D  D  P  P  | M  M  | G  G  ||",
+        "P  P  R  R  | G  G  | M  M  ||",
+        "P  P  M  M  | G  G  | R  R  ||",
+        "M  M  S  S  | R  R  | G  G  ||",
+        "M  M  G  G  | R  R  | S  S  ||"
+      ],
+      "supplementary": false,
+      "order": 32,
+      "origin": "Traditional",
+      "source": "Purandara Dasa standard Carnatic Janta Varisai corpus"
+    },
+    {
+      "id": "SH-L3-01",
+      "title": "Mandra Sthayi Anchoring (.P .D2 .N3 S R2 G3)",
+      "levelNum": 3,
+      "level": "Level 3: Sthayi Extensions (Mandra & Melsthayi)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Mandra Pa string: .P(0) .D2(1) .N3(2). Madhya Sa string: S(0) R2(1) G3(2) M1(3). Notice .N3(2) leads cleanly by a half-step into open S(0).",
+        "bowDirection": "Separate ⊓ / ∨ first; then slur 2 notes per bow across the .N3→S string crossing.",
+        "bowRegion": "Middle half; keep right elbow slightly raised for the .P string and drop smoothly for S.",
+        "articulation": "Deep, grounded mandra tone matching the brightness of Madhya Sa."
+      },
+      "notation": [
+        "S  .N  .D  .P  | .D  .N  | S  ,  ||",
+        "S  R  G  R  | S  .N  | .D  .P  ||",
+        ".P  .D  .N  S  | R  G  | M  G  ||",
+        "R  S  .N  .D  | .N  S  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 33,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L3-02",
+      "title": "Deep Mandra Sthayi to .S (.S to Madhya P)",
+      "levelNum": 3,
+      "level": "Level 3: Sthayi Extensions (Mandra & Melsthayi)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Mandra Sa string: .S(0) .R2(1) .G3(2) .M1(3, touching .G3). Mandra Pa string: .P(0) .D2(1) .N3(2). Madhya Sa string: S(0) R2(1) G3(2) M1(3). Full lower-octave symmetry.",
+        "bowDirection": "Separate ⊓ / ∨; use slightly slower bow speed and firmer index-finger weight on the thickest .S string.",
+        "bowRegion": "Lower-to-middle half on .S and .P strings; middle half on Madhya S.",
+        "articulation": "Rich, unforced low-register sound; check .S(0) against the Tambura drone."
+      },
+      "notation": [
+        "S  .N  .D  .P  | .M  .G  | .R  .S  ||",
+        ".S  .R  .G  .M  | .P  .D  | .N  S  ||",
+        "S  R  G  M  | P  M  | G  R  ||",
+        "S  .N  .D  .P  | .D  .N  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 34,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L3-03",
+      "title": "First Shift to Melsthayi Ṙ2 (P D2 N3 Ṡ Ṙ2)",
+      "levelNum": 3,
+      "level": "Level 3: Sthayi Extensions (Mandra & Melsthayi)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Madhya Pa string: P(0) D2(1) N3(2) Ṡ(3), then glide the whole left hand (thumb included) up so 1st finger lands cleanly on Ṙ2(1). Release back to Ṡ(3) in first position on the way down.",
+        "bowDirection": "Separate ⊓ / ∨ first; lighten bow pressure slightly during the shift so the hand glides without squeaking.",
+        "bowRegion": "Middle half of the bow, slightly closer to the bridge on Ṙ2 for a clear ringing tone.",
+        "articulation": "Silent, confident shift to Ṙ2; verify Ṙ2 against Madhya R2 an octave below."
+      },
+      "notation": [
+        "P  D  N  Ṡ  | Ṙ  ,  | Ṡ  ,  ||",
+        "N  D  P  D  | N  Ṡ  | Ṙ  Ṡ  ||",
+        "Ṡ  Ṙ  Ṡ  N  | D  P  | M  G  ||",
+        "R  G  M  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 35,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L3-04",
+      "title": "Melsthayi Tetrachord Ceiling (Hechchu Sthayi: Ṡ Ṙ2 Ġ3 Ṁ1)",
+      "levelNum": 3,
+      "level": "Level 3: Sthayi Extensions (Mandra & Melsthayi)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Climb Pa string P(0) D2(1) N3(2) Ṡ(3), shift 1st finger to Ṙ2(1), then place Ġ3(2, whole step, narrower physically in higher position) and Ṁ1(3, tight half-step touching Ġ3). Return to first position on Ṡ(3).",
+        "bowDirection": "Separate ⊓ / ∨ at 1st speed; then 2-note slurs across Ṙ–Ġ–Ṁ–Ġ.",
+        "bowRegion": "Middle third, slightly nearer the bridge as pitch rises above Ṡ.",
+        "articulation": "Watch the tighter physical finger spacing in the upper register so Ġ3 and Ṁ1 do not go sharp."
+      },
+      "notation": [
+        "P  D  N  Ṡ  | Ṙ  Ṡ  | N  D  ||",
+        "P  D  N  Ṡ  | Ṙ  Ġ  | Ṙ  Ṡ  ||",
+        "P  D  N  Ṡ  | Ṙ  Ġ  | Ṁ  Ġ  ||",
+        "Ṙ  Ṡ  N  D  | P  M  | G  R  ||",
+        "G  M  P  M  | G  R  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 36,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L3-05",
+      "title": "Shankarabharanam Sthayi Sweep (.P to Ṁ1)",
+      "levelNum": 3,
+      "level": "Level 3: Sthayi Extensions (Mandra & Melsthayi)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Mandra Pa string: .P(0) .D2(1) .N3(2). Madhya Sa string: S(0) R2(1) G3(2) M1(3). Madhya Pa string: P(0) D2(1) N3(2) Ṡ(3), then shift up the same Pa string for Ṙ2(1) Ġ3(2) Ṁ1(3). No open Ṡ string.",
+        "bowDirection": "Separate ⊓ / ∨ first; then 4-note slurs across each tetrachord.",
+        "bowRegion": "Middle half; smoothly lower the right elbow as you climb from .P toward the high Pa-string positions.",
+        "articulation": "Match tone color across the Mandra Pa, Madhya Sa, and Madhya Pa strings."
+      },
+      "notation": [
+        ".P  .D  .N  S  | R  G  | M  P  ||",
+        "D  N  Ṡ  Ṙ  | Ġ  Ṁ  | Ġ  Ṙ  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||",
+        ".N  .D  .P  .D  | .N  S  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 37,
+      "origin": "Newly Composed",
+      "source": "Retained from AccompAni main catalog (L3-04)"
+    },
+    {
+      "id": "SH-L3-06",
+      "title": "Full Concert-Range Arc (.P to Ṗ and Return)",
+      "levelNum": 3,
+      "level": "Level 3: Sthayi Extensions (Mandra & Melsthayi)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Climbs from .P(0) across S and P strings, shifts to Ṙ2(1) Ġ3(2) Ṁ1(3) on the Pa string, and extends 4th finger (or slides 3rd finger) to Ṗ (pure octave above open P). Check Ṗ against the Tambura Pa.",
+        "bowDirection": "Slur 2 or 4 notes per bow once comfortable; increase bow speed slightly near the bridge on Ṁ–Ṗ.",
+        "bowRegion": "Middle half, gradually moving closer to the bridge on the melsthayi climax.",
+        "articulation": "Singing, vocal-style arch across two full octaves without straining the left thumb."
+      },
+      "notation": [
+        ".P  .D  .N  S  | R  G  | M  P  ||",
+        "D  N  Ṡ  Ṙ  | Ġ  Ṁ  | Ṗ  ,  ||",
+        "Ṗ  Ṁ  Ġ  Ṙ  | Ṡ  N  | D  P  ||",
+        "M  G  R  G  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 38,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L4-01",
+      "title": "Traditional Dhatu Varisai #1 (Stepping Fourth-Zigzag: S M G M R G S R)",
+      "levelNum": 4,
+      "level": "Level 4: Dhatu Varisai (Skips & Zigzags)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Opens each 4-note window with a clean fourth skip (S→M1, R2→P, G3→D2, M1→N3, P→Ṡ), then zigzags down and completes the stepwise climb. Keep the 1–2–3 frame intact across strings.",
+        "bowDirection": "Separate ⊓ / ∨ at 1st and 2nd speed; keep bow changes quiet on cross-string leaps.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Crisp, detached plain swaras; zero portamento on the fourth skips."
+      },
+      "notation": [
+        "S  M  G  M  | R  G  | S  R  ||",
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "R  P  M  P  | G  M  | R  G  ||",
+        "G  D  P  D  | M  P  | G  M  ||",
+        "M  N  D  N  | P  D  | M  P  ||",
+        "P  Ṡ  N  Ṡ  | D  N  | P  D  ||",
+        "Ṡ  P  D  P  | N  D  | Ṡ  N  ||",
+        "N  M  P  M  | D  P  | N  D  ||",
+        "D  G  M  G  | P  M  | D  P  ||",
+        "P  R  G  R  | M  G  | P  M  ||",
+        "M  S  R  S  | G  R  | M  G  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 39,
+      "origin": "Traditional",
+      "source": "Standard Carnatic Dhatu Varisai corpus"
+    },
+    {
+      "id": "SH-L4-02",
+      "title": "Shankarabharanam Broken Thirds (S G R M | G P | M D)",
+      "levelNum": 4,
+      "level": "Level 4: Dhatu Varisai (Skips & Zigzags)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Alternating thirds strictly inside [S..Ṡ]: S(0)–G3(2), R2(1)–M1(3), G3(2)–P(0), M1(3)–D2(1), P(0)–N3(2), D2(1)–Ṡ(3).",
+        "bowDirection": "Separate ⊓ / ∨; anticipate the string crossing on G3→P and M1→D2.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Crisp, centered thirds; notice how S–G–P–Ṡ outlines Shankarabharanam's bright major triad."
+      },
+      "notation": [
+        "S  G  R  M  | G  P  | M  D  ||",
+        "P  N  D  Ṡ  | Ṡ  D  | N  P  ||",
+        "D  M  P  G  | M  R  | G  S  ||",
+        "S  G  P  Ṡ  | Ṡ  P  | G  S  ||"
+      ],
+      "supplementary": false,
+      "order": 40,
+      "origin": "Newly Composed",
+      "source": "Retained from AccompAni main catalog (L4-03)"
+    },
+    {
+      "id": "SH-L4-03",
+      "title": "String-Crossing Pivot Drill (P–M–P–G / P–D–P–N)",
+      "levelNum": 4,
+      "level": "Level 4: Dhatu Varisai (Skips & Zigzags)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Uses open P(0) as a pivot note against fingers on the Sa string (M1(3), G3(2), R2(1), S(0)) and Pa string (D2(1), N3(2), Ṡ(3)).",
+        "bowDirection": "Separate ⊓ / ∨; pivot smoothly from the right wrist between Sa and Pa strings without flapping the upper arm.",
+        "bowRegion": "Center third of the bow.",
+        "articulation": "Equal volume on open P and every fingered note."
+      },
+      "notation": [
+        "P  M  P  G  | P  R  | P  S  ||",
+        "P  S  P  R  | P  G  | P  M  ||",
+        "P  D  P  N  | P  Ṡ  | P  N  ||",
+        "P  D  P  M  | G  R  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 41,
+      "origin": "Newly Composed",
+      "source": "Retained from AccompAni main catalog (L4-04)"
+    },
+    {
+      "id": "SH-L4-04",
+      "title": "Madhya Sa & Tara Sa Pivot Skips (S–G–S–M / Ṡ–D–Ṡ–P)",
+      "levelNum": 4,
+      "level": "Level 4: Dhatu Varisai (Skips & Zigzags)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Anchors purvanga leaps to open S(0) and uttaranga leaps to Ṡ(3 on Pa). Includes the iconic Shankarabharanam Ṡ–D–P leap; avoids bare G–D/R–D leaps that suggest Kalyani.",
+        "bowDirection": "Separate ⊓ / ∨; keep the bow close to the string during the S↔P and Ṡ↔P skips.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Clean, resonant octave and fifth anchors on S, P, and Ṡ."
+      },
+      "notation": [
+        "S  G  S  M  | S  P  | M  G  ||",
+        "M  P  M  D  | P  Ṡ  | N  D  ||",
+        "Ṡ  N  Ṡ  D  | Ṡ  P  | D  P  ||",
+        "M  P  G  M  | R  G  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 42,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L4-05",
+      "title": "Nottuswara-Style Plain-Swara Triads & Skips (Dikshitar Idiom)",
+      "levelNum": 4,
+      "level": "Level 4: Dhatu Varisai (Skips & Zigzags)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Crisp, un-oscillated skips across S(0)–G3(2)–P(0)–Ṡ(3) and M1(3)–R2(1)–G3(2)–S(0). Keep fingers hovering close over their exact spots for nimble landings.",
+        "bowDirection": "Light, bouncy detached ⊓ / ∨ strokes; avoid heavy pressure on the open strings.",
+        "bowRegion": "Upper-middle third of the bow for crisp agility.",
+        "articulation": "Sprightly, joyful plain-note clarity characteristic of Shankarabharanam nottuswaras."
+      },
+      "notation": [
+        "S  G  P  G  | M  R  | G  S  ||",
+        "G  P  Ṡ  P  | D  N  | Ṡ  ,  ||",
+        "Ṡ  P  D  M  | P  G  | M  R  ||",
+        "G  M  P  G  | R  ,  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 43,
+      "origin": "Newly Composed",
+      "source": "Modeled on Muthuswami Dikshitar's Shankarabharanam Nottuswara Sahityas"
+    },
+    {
+      "id": "SH-L4-06",
+      "title": "Concert Dhatu Cascade (Cross-String 4-Note Cells)",
+      "levelNum": 4,
+      "level": "Level 4: Dhatu Varisai (Skips & Zigzags)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Links four-note dhatu cells across both strings (S G M R | G P M G | M D P M | P Ṡ N D), then descends in mirrored cells back to S. Requires independent 2nd and 3rd fingers.",
+        "bowDirection": "Separate ⊓ / ∨ first; then 2-note slurs to highlight the inner melodic line.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Every skip lands dead-center in pitch without creeping sharp."
+      },
+      "notation": [
+        "S  G  M  R  | G  P  | M  G  ||",
+        "M  D  P  M  | P  Ṡ  | N  D  ||",
+        "Ṡ  D  P  N  | D  M  | P  D  ||",
+        "P  G  M  R  | G  S  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 44,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L5-01",
+      "title": "Chaturasra Jati Eka Tala Alankaram (4 Aksharas: |4)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Chaturasra Eka Tala (4)",
+      "angas": [
+        4
+      ],
+      "beatsPerCycle": 4,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "4-note stepping windows across Sa string (S R2 G3 M1) and Pa string (P D2 N3 Ṡ). Clean M1(3)↔P(0) crossing in lines 2–4 and 7–9.",
+        "bowDirection": "1st speed: 1 bow per swara. 2nd speed: 2 notes per bow. 3rd speed: all 4 notes in 1 smooth bow.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Even 4-beat pulse; keep the 2–3 half-steps (G3–M1, N3–Ṡ) tight."
+      },
+      "notation": [
+        "S  R  G  M  ||",
+        "R  G  M  P  ||",
+        "G  M  P  D  ||",
+        "M  P  D  N  ||",
+        "P  D  N  Ṡ  ||",
+        "Ṡ  N  D  P  ||",
+        "N  D  P  M  ||",
+        "D  P  M  G  ||",
+        "P  M  G  R  ||",
+        "M  G  R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 45,
+      "origin": "Traditional",
+      "source": "Suladi Sapta Tala Alankaram corpus (Purandara Dasa / Vaidika Vignanam)"
+    },
+    {
+      "id": "SH-L5-02",
+      "title": "Chaturasra Jati Rupaka Tala Alankaram (6 Aksharas: 2+4)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Chaturasra Rupaka Tala (2+4)",
+      "angas": [
+        2,
+        4
+      ],
+      "beatsPerCycle": 6,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Opens each cycle with a 2-note drutam pickup (S R) followed by the 4-note laghu (S R G M). Reinforces finger resets on every step.",
+        "bowDirection": "Separate ⊓ / ∨ at 1st speed; in 2nd speed, slur 2 notes on the drutam and 4 notes on the laghu.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Feel the crisp 2+4 asymmetry without rushing the 2-beat drutam."
+      },
+      "notation": [
+        "S  R  | S  R  G  M  ||",
+        "R  G  | R  G  M  P  ||",
+        "G  M  | G  M  P  D  ||",
+        "M  P  | M  P  D  N  ||",
+        "P  D  | P  D  N  Ṡ  ||",
+        "Ṡ  N  | Ṡ  N  D  P  ||",
+        "N  D  | N  D  P  M  ||",
+        "D  P  | D  P  M  G  ||",
+        "P  M  | P  M  G  R  ||",
+        "M  G  | M  G  R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 46,
+      "origin": "Traditional",
+      "source": "Suladi Sapta Tala Alankaram corpus (Purandara Dasa / Vaidika Vignanam)"
+    },
+    {
+      "id": "SH-L5-03",
+      "title": "Tisra Jati Triputa Tala Alankaram (7 Aksharas: 3+2+2)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Tisra Triputa Tala (3+2+2)",
+      "angas": [
+        3,
+        2,
+        2
+      ],
+      "beatsPerCycle": 7,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "3-beat laghu followed by two 2-beat drutams. Notice how the bow direction flips on every alternate avartanam because 7 is odd!",
+        "bowDirection": "Separate ⊓ / ∨ at 1st speed — embrace the alternating Down/Up start on each line.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Steady 3+2+2 cycle; do not linger on beat 3 or beat 7."
+      },
+      "notation": [
+        "S  R  G  | S  R  | G  M  ||",
+        "R  G  M  | R  G  | M  P  ||",
+        "G  M  P  | G  M  | P  D  ||",
+        "M  P  D  | M  P  | D  N  ||",
+        "P  D  N  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  | Ṡ  N  | D  P  ||",
+        "N  D  P  | N  D  | P  M  ||",
+        "D  P  M  | D  P  | M  G  ||",
+        "P  M  G  | P  M  | G  R  ||",
+        "M  G  R  | M  G  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 47,
+      "origin": "Traditional",
+      "source": "Suladi Sapta Tala Alankaram corpus (Purandara Dasa / Vaidika Vignanam)"
+    },
+    {
+      "id": "SH-L5-04",
+      "title": "Chaturasra Jati Matya Tala Alankaram (10 Aksharas: 4+2+4)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Chaturasra Matya Tala (4+2+4)",
+      "angas": [
+        4,
+        2,
+        4
+      ],
+      "beatsPerCycle": 10,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Turnaround in the first laghu (S R G R), short drutam reset (S R), and full 4-note laghu (S R G M). Trains clean finger reversals across both strings.",
+        "bowDirection": "Separate ⊓ / ∨ at 1st speed; in 2nd speed, try bowing by anga (4-note slur | 2-note slur | 4-note slur).",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Symmetrical 4+2+4 phrasing with crisp turnarounds on G3→R2, M1→G3, D2→P, and N3→D2."
+      },
+      "notation": [
+        "S  R  G  R  | S  R  | S  R  G  M  ||",
+        "R  G  M  G  | R  G  | R  G  M  P  ||",
+        "G  M  P  M  | G  M  | G  M  P  D  ||",
+        "M  P  D  P  | M  P  | M  P  D  N  ||",
+        "P  D  N  D  | P  D  | P  D  N  Ṡ  ||",
+        "Ṡ  N  D  N  | Ṡ  N  | Ṡ  N  D  P  ||",
+        "N  D  P  D  | N  D  | N  D  P  M  ||",
+        "D  P  M  P  | D  P  | D  P  M  G  ||",
+        "P  M  G  M  | P  M  | P  M  G  R  ||",
+        "M  G  R  G  | M  G  | M  G  R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 48,
+      "origin": "Traditional",
+      "source": "Suladi Sapta Tala Alankaram corpus (Purandara Dasa / Vaidika Vignanam); retained from AccompAni main catalog (L5-04)"
+    },
+    {
+      "id": "SH-L5-05",
+      "title": "Misra Jati Jhampa Tala Alankaram (10 Aksharas: 7+1+2)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Misra Jhampa Tala (7+1+2)",
+      "angas": [
+        7,
+        1,
+        2
+      ],
+      "beatsPerCycle": 10,
+      "kala": "1st-3rd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "7-beat Misra laghu (S R G S R S R), 1-beat anudrutam (G), and 2-beat drutam karvai (M ,). Keep fingers hovering closely during the rapid S–R–S–R neighbor oscillations.",
+        "bowDirection": "Separate ⊓ / ∨; save bow length for the 2-beat ending karvai so it rings cleanly without fading.",
+        "bowRegion": "Center third during the 7-beat laghu; slower half-bow stroke on the closing karvai.",
+        "articulation": "Crisp neighbor alternation in the laghu resolving into a calm, steady 2-beat hold."
+      },
+      "notation": [
+        "S  R  G  S  R  S  R  | G  | M  ,  ||",
+        "R  G  M  R  G  R  G  | M  | P  ,  ||",
+        "G  M  P  G  M  G  M  | P  | D  ,  ||",
+        "M  P  D  M  P  M  P  | D  | N  ,  ||",
+        "P  D  N  P  D  P  D  | N  | Ṡ  ,  ||",
+        "Ṡ  N  D  Ṡ  N  Ṡ  N  | D  | P  ,  ||",
+        "N  D  P  N  D  N  D  | P  | M  ,  ||",
+        "D  P  M  D  P  D  P  | M  | G  ,  ||",
+        "P  M  G  P  M  P  M  | G  | R  ,  ||",
+        "M  G  R  M  G  M  G  | R  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 49,
+      "origin": "Traditional",
+      "source": "Suladi Sapta Tala Alankaram corpus (Purandara Dasa / Vaidika Vignanam)"
+    },
+    {
+      "id": "SH-L5-06",
+      "title": "Chaturasra Jati Dhruva Tala Alankaram (14 Aksharas: 4+2+4+4)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Chaturasra Dhruva Tala (4+2+4+4)",
+      "angas": [
+        4,
+        2,
+        4,
+        4
+      ],
+      "beatsPerCycle": 14,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Longest chaturasra cycle: full 4-note step (S R G M), descending 2-note drutam (G R), neighbor-turn laghu (S R G R), and closing 4-note laghu (S R G M).",
+        "bowDirection": "Separate ⊓ / ∨ at 1st speed; in 2nd speed, slur by anga (4 | 2 | 4 | 4) for long-line breath control.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Unrushed 14-beat phrasing; keep all four angas evenly proportioned."
+      },
+      "notation": [
+        "S  R  G  M  | G  R  | S  R  G  R  | S  R  G  M  ||",
+        "R  G  M  P  | M  G  | R  G  M  G  | R  G  M  P  ||",
+        "G  M  P  D  | P  M  | G  M  P  M  | G  M  P  D  ||",
+        "M  P  D  N  | D  P  | M  P  D  P  | M  P  D  N  ||",
+        "P  D  N  Ṡ  | N  D  | P  D  N  D  | P  D  N  Ṡ  ||",
+        "Ṡ  N  D  P  | D  N  | Ṡ  N  D  N  | Ṡ  N  D  P  ||",
+        "N  D  P  M  | P  D  | N  D  P  D  | N  D  P  M  ||",
+        "D  P  M  G  | M  P  | D  P  M  P  | D  P  M  G  ||",
+        "P  M  G  R  | G  M  | P  M  G  M  | P  M  G  R  ||",
+        "M  G  R  S  | R  G  | M  G  R  G  | M  G  R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 50,
+      "origin": "Traditional",
+      "source": "Suladi Sapta Tala Alankaram corpus (Purandara Dasa / Vaidika Vignanam)"
+    },
+    {
+      "id": "SH-L5-07",
+      "title": "Khanda Jati Ata Tala Alankaram (14 Aksharas: 5+5+2+2)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Khanda Ata Tala (5+5+2+2)",
+      "angas": [
+        5,
+        5,
+        2,
+        2
+      ],
+      "beatsPerCycle": 14,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Syncopated 5-beat khanda laghus with internal karvais (S R , G , | S , R G ,) followed by two 2-beat holds (M , | M ,). Direct foundation for Ata Tala varnams like Chalamela.",
+        "bowDirection": "Budget bow speed carefully: 1-beat strokes move twice as fast as the 2-beat karvais so you stay centered in the middle half.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Steady, poised karvais; feel the subtle shift of the karvai from R in anga 1 to S in anga 2."
+      },
+      "notation": [
+        "S  R  ,  G  ,  | S  ,  R  G  ,  | M  ,  | M  ,  ||",
+        "R  G  ,  M  ,  | R  ,  G  M  ,  | P  ,  | P  ,  ||",
+        "G  M  ,  P  ,  | G  ,  M  P  ,  | D  ,  | D  ,  ||",
+        "M  P  ,  D  ,  | M  ,  P  D  ,  | N  ,  | N  ,  ||",
+        "P  D  ,  N  ,  | P  ,  D  N  ,  | Ṡ  ,  | Ṡ  ,  ||",
+        "Ṡ  N  ,  D  ,  | Ṡ  ,  N  D  ,  | P  ,  | P  ,  ||",
+        "N  D  ,  P  ,  | N  ,  D  P  ,  | M  ,  | M  ,  ||",
+        "D  P  ,  M  ,  | D  ,  P  M  ,  | G  ,  | G  ,  ||",
+        "P  M  ,  G  ,  | P  ,  M  G  ,  | R  ,  | R  ,  ||",
+        "M  G  ,  R  ,  | M  ,  G  R  ,  | S  ,  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 51,
+      "origin": "Traditional",
+      "source": "Suladi Sapta Tala Alankaram corpus (Purandara Dasa / Vaidika Vignanam)"
+    },
+    {
+      "id": "SH-L5-08",
+      "title": "Sankirna Jati Eka Tala Alankaram (9 Aksharas: |9)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Sankirna Eka Tala (9)",
+      "angas": [
+        9
+      ],
+      "beatsPerCycle": 9,
+      "kala": "1st-2nd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Spans 6 swaras per line (S to D, R to N, G to Ṡ), combining three 2-beat karvais with three crisp single beats. Crosses M1(3)↔P(0) inside every single line.",
+        "bowDirection": "Slow, sustained strokes on the first three pairs (S , R , G ,), then compact, brisk strokes on the final three beats (M P D).",
+        "bowRegion": "Whole-to-middle bow on the holds; center third on the final 3-note flourish.",
+        "articulation": "Smooth transition from broad karvai tone to crisp moving swaras."
+      },
+      "notation": [
+        "S  ,  R  ,  G  ,  M  P  D  ||",
+        "R  ,  G  ,  M  ,  P  D  N  ||",
+        "G  ,  M  ,  P  ,  D  N  Ṡ  ||",
+        "Ṡ  ,  N  ,  D  ,  P  M  G  ||",
+        "N  ,  D  ,  P  ,  M  G  R  ||",
+        "D  ,  P  ,  M  ,  G  R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 52,
+      "origin": "Traditional",
+      "source": "Traditional Suladi Alankaram supplement (Vaidika Vignanam)"
+    },
+    {
+      "id": "SH-L5-09",
+      "title": "Srotovaha Yati Alankaram (Expanding River Phrases, 3→8 Aksharas)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Variable-Length Yati Cycles (3→8 Aksharas)",
+      "angas": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "River-shaped (Srotovaha) yati: each line grows by one swara from a 3-note cell up to the full 8-note Shankarabharanam octave, then mirrors in descent from Ṡ down to S. Zero padding.",
+        "bowDirection": "Separate ⊓ / ∨ at 1st speed; in 2nd speed, slur each entire expanding line in one smooth bow to feel the phrase lengthen.",
+        "bowRegion": "Middle third on short lines, expanding smoothly to whole bow on the 7- and 8-note lines.",
+        "articulation": "Even, unhurried pulse as the phrase expands; listen to the symmetrical tetrachord unfolding."
+      },
+      "notation": [
+        "S  R  G  ||",
+        "S  R  G  M  ||",
+        "S  R  G  M  P  ||",
+        "S  R  G  M  P  D  ||",
+        "S  R  G  M  P  D  N  ||",
+        "S  R  G  M  P  D  N  Ṡ  ||",
+        "Ṡ  N  D  ||",
+        "Ṡ  N  D  P  ||",
+        "Ṡ  N  D  P  M  ||",
+        "Ṡ  N  D  P  M  G  ||",
+        "Ṡ  N  D  P  M  G  R  ||",
+        "Ṡ  N  D  P  M  G  R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 53,
+      "origin": "Newly Composed",
+      "variableLineBeats": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ]
+    },
+    {
+      "id": "SH-L5-10",
+      "title": "Gopuccha Yati Alankaram (Contracting Cow's-Tail Phrases, 8→3 Aksharas)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Variable-Length Yati Cycles (8→3 Aksharas)",
+      "angas": [
+        8,
+        7,
+        6,
+        5,
+        4,
+        3
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Cow's-tail (Gopuccha) yati: starts from the full descending Shankarabharanam phrase (Ṡ to S) and trims one swara from the top of each line, converging on the core nyasa swara G3 and home S.",
+        "bowDirection": "Start with broad, singing whole-bow phrasing on the 8-note line and taper smoothly into compact, focused strokes as the lines contract.",
+        "bowRegion": "Whole bow tapering gradually to the center third.",
+        "articulation": "Let each line settle calmly onto S without chopping the final note."
+      },
+      "notation": [
+        "Ṡ  N  D  P  M  G  R  S  ||",
+        "N  D  P  M  G  R  S  ||",
+        "D  P  M  G  R  S  ||",
+        "P  M  G  R  S  ||",
+        "M  G  R  S  ||",
+        "G  R  S  ||",
+        "G  ,  S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 54,
+      "origin": "Newly Composed",
+      "variableLineBeats": [
+        8,
+        7,
+        6,
+        5,
+        4,
+        3,
+        4
+      ]
+    },
+    {
+      "id": "SH-L5-11",
+      "title": "Misra Chapu (3+4) Idiomatic Shankarabharanam Alankaram",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Misra Chapu Tala (3+4)",
+      "angas": [
+        3,
+        4
+      ],
+      "beatsPerCycle": 7,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Weaves authentic Shankarabharanam sancharas (including the Ṡ–D–P leap and M–P–G–R cadence) into the lilting 3+4 gait of Misra Chapu, spanning .P to Ṙ2.",
+        "bowDirection": "Slur the 3-beat pickup group and use detached or 2+2 strokes in the 4-beat answer to highlight the Chapu lilt.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Gentle weight on beat 1 and beat 4 (the two Chapu claps); keep G3 and P pure and resonant."
+      },
+      "notation": [
+        "S  R  G  | M  P  D  P  ||",
+        "G  M  P  | D  N  Ṡ  ,  ||",
+        "P  D  N  | Ṡ  Ṙ  Ṡ  N  ||",
+        "Ṡ  ,  D  | P  M  G  R  ||",
+        "G  M  P  | G  M  R  S  ||",
+        ".N  .D  .P  | .D  .N  S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 55,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L5-12",
+      "title": "Elaborate Alankaram I — Purvanga–Uttaranga & Samvadi Architecture (1st & 2nd Speed)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Three-section concert study: (1) lines 1–2 establish G3 and P nyasa swaras in 1st speed; (2) lines 3–5 dip to Mandra .P and climb via samvadi leaps (S–P, M–Ṡ) to Melsthayi Ṙ2–Ġ3; (3) lines 6–8 accelerate into 2nd speed and close with a 3-fold korvai cadence on S.",
+        "bowDirection": "Lines 1–5: singing 2- and 4-note slurs. Lines 6–8: crisp detached 2nd-speed strokes (2 notes per beat) with clear accents on the 3-fold closing motif.",
+        "bowRegion": "Middle half in 1st speed; compact center third in 2nd speed.",
+        "articulation": "Shift cleanly to Ṙ2(1) Ġ3(2) in line 4; lock the final samam S squarely on beat 1."
+      },
+      "notation": [
+        "S  R  G  ,  | M  G  | R  S  ||",
+        "G  M  P  ,  | D  P  | M  G  ||",
+        "R  S  .N  .D  | .P  .D  | .N  S  ||",
+        "S  ,  P  ,  | M  ,  | Ṡ  ,  ||",
+        "D  N  Ṡ  Ṙ  | Ġ  Ṙ  | Ṡ  N  ||",
+        "ṠN  DP  MG  RS  | .N.D  .P.D  | .NS  RG  ||",
+        "MP  DN  ṠṘ  ṠN  | DP  MG  | PM  GR  ||",
+        "PM  GR  S,  PM  | GR  S,  | PM  GR  ||",
+        "S  ,  ,  ,  | ,  ,  | ,  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 56,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L5-13",
+      "title": "Elaborate Alankaram II — Sami Ninne Varnam-Style Development (Adi Tala)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Opens with the iconic descending Shankarabharanam varnam signature (Ṡ , N D | P M | G R), expands through G M P D N Ṡ Ṙ Ġ Ṁ Ġ Ṙ Ṡ, weaves Subbarama Dikshitar's Ṡ–D–P and M–P–G–R prayogas, and shifts to 2nd-speed ettugada-style swaras in lines 6–9.",
+        "bowDirection": "Broad, vocal slurs in lines 1–5 (matching varnam pallavi/anupallavi phrasing); nimble 2-note slurs and detached strokes in lines 6–9.",
+        "bowRegion": "Whole-to-middle bow in 1st speed; center third in 2nd speed.",
+        "articulation": "Plain, serene G3; controlled irakka jaru slide on Ṡ–D–P; energetic, clean landing on S."
+      },
+      "notation": [
+        "Ṡ  ,  N  D  | P  M  | G  R  ||",
+        "S  R  G  M  | P  ,  | G  M  ||",
+        "P  D  N  Ṡ  | Ṙ  Ġ  | Ṁ  Ġ  ||",
+        "Ṙ  Ṡ  N  D  | Ṡ  ,  | D  P  ||",
+        "M  P  G  M  | R  G  | S  ,  ||",
+        ".N.D  .P.D  .NS  RG  | MP  DP  | MG  RS  ||",
+        "GM  PD  NṠ  ṘĠ  | ṀĠ  ṘṠ  | ND  PM  ||",
+        "GP  MD  NP  DM  | PG  MR  | GM  PD  ||",
+        "NṠ  ND  PM  GR  | S  ,  | ,  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 57,
+      "origin": "Newly Composed",
+      "source": "Inspired by Veenai Kuppayyar's Shankarabharanam Adi Tala varnam 'Sami Ninne' & Subbarama Dikshitar's lakshana"
+    },
+    {
+      "id": "SH-L5-14",
+      "title": "Elaborate Alankaram III — Khanda Jati Ata Tala Concert Study (14 Aksharas, Chalamela-Inspired)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Khanda Ata Tala (5+5+2+2)",
+      "angas": [
+        5,
+        5,
+        2,
+        2
+      ],
+      "beatsPerCycle": 14,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Full 14-beat Khanda Ata Tala concert alankaram spanning .P to Ṁ1. Contrasts stately 5-beat phrases with Chalamela-style plain-swara janta bursts (GG MM DD NN) and wide dhatu turns before resolving cleanly to S.",
+        "bowDirection": "Keep the 5+5+2+2 architecture audible through bow changes at each anga boundary; use crisp detached strokes in the 2nd-speed janta/dhatu lines (lines 5–6).",
+        "bowRegion": "Middle half in 1st speed; compact center third in 2nd speed.",
+        "articulation": "Majestic gambhira gait; crisp, un-slurred janta bursts in line 5."
+      },
+      "notation": [
+        "S  R  G  ,  M  | P  ,  D  N  Ṡ  | N  D  | P  ,  ||",
+        "G  M  P  D  N  | Ṡ  Ṙ  Ġ  Ṁ  Ġ  | Ṙ  Ṡ  | N  D  ||",
+        "Ṡ  ,  D  P  ,  | M  P  G  M  ,  | R  G  | S  ,  ||",
+        ".P  .D  .N  S  R  | G  M  P  D  P  | M  G  | R  S  ||",
+        "GG  MM  PP  DD  NN  | ṠṠ  NN  DD  PP  MM  | GG  RR  | SS  ,  ||",
+        "SR  GM  PD  NṠ  ṘṠ  | ND  PM  GR  GM  PD  | NṠ  ND  | PM  GR  ||",
+        "S  ,  ,  ,  ,  | .P  ,  .D  .N  ,  | S  ,  | S  ,  ||"
+      ],
+      "supplementary": false,
+      "order": 58,
+      "origin": "Newly Composed",
+      "source": "Inspired by Swati Tirunal's Shankarabharanam Ata Tala varnam 'Chalamela'"
+    },
+    {
+      "id": "SH-L5-15",
+      "title": "Elaborate Alankaram IV — Mridanga Yati Grand Trikala Capstone (1st → 2nd → 3rd Speed)",
+      "levelNum": 5,
+      "level": "Level 5: Alankaram (Sapta Tala, Yati & Elaborate)",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Grand multi-section capstone: (1) Srotovaha expansion from .P up to Ṁ1 in 1st speed; (2) Melsthayi pivot on Ṡ–Ṙ2–Ġ3–Ṁ1; (3) Gopuccha-like 2nd-speed contraction through Shankarabharanam sancharas; (4) brief 3rd-speed trikala briga cascade and 3-fold resolution onto S.",
+        "bowDirection": "1st speed: broad singing strokes; 2nd speed: agile 2-note slurs; 3rd speed: compact 4-note slurs per beat in the center quarter of the bow.",
+        "bowRegion": "Whole bow -> middle half -> center quarter as kala doubles.",
+        "articulation": "Shift cleanly into Ṙ2(1) Ġ3(2) Ṁ1(3) in line 3 and release smoothly back to first position before the 3rd-speed flourish."
+      },
+      "notation": [
+        "S  ,  .N  .D  | .P  .D  | .N  S  ||",
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "P  D  N  Ṡ  | Ṙ  Ġ  | Ṁ  Ġ  ||",
+        "Ṙ  Ṡ  N  D  | P  M  | G  R  ||",
+        "GM  PD  NṠ  ND  | PM  GR  | GM  PG  ||",
+        "MP  DN  ṠṘ  ṠN  | DP  MG  | RS  .N.D  ||",
+        ".P.D  .NS  RG  MP  | DN  ṠN  | DP  MG  ||",
+        "SRGM  PDNṠ  ṠNDP  MGRS  | GMPD  PMGR  | GMGR  S,,,  ||"
+      ],
+      "supplementary": false,
+      "order": 59,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L7-01",
+      "title": "Plain Antara Gandhara (G3) & Kakali Nishada (N3) with Subtle Nokku",
+      "levelNum": 7,
+      "level": "Level 7: Gamaka & Phrasing",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "The heart of Shankarabharanam: hold G3(2 on Sa) and N3(2 on Pa) completely plain and steady (no wide Kalyani-style kampita!). Approach G3 and N3 in ascent with a crisp finger-stress (nokku) from above/below, then let the pure pitch bloom.",
+        "bowDirection": "Slur each 2- or 3-note approach into the sustained plain G3 or N3 with a calm, unforced bow.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Serene, radiant stillness on G3 and bright poise on N3."
+      },
+      "notation": [
+        "(S  R)  G  ,  | (M  G)  | G  ,  ||",
+        "(R  G  M)  G  | R  ,  | S  ,  ||",
+        "(P  D)  N  ,  | (Ṡ  N)  | D  P  ||",
+        "(G  M  P)  G  | (M  G)  | R  S  ||"
+      ],
+      "supplementary": false,
+      "order": 60,
+      "origin": "Newly Composed",
+      "source": "Subbarama Dikshitar (Sangita Sampradaya Pradarsini) Shankarabharanam lakshana"
+    },
+    {
+      "id": "SH-L7-02",
+      "title": "Svastana Gamaka on R2 & D2 (S R,, S & P D,, P)",
+      "levelNum": 7,
+      "level": "Level 7: Gamaka & Phrasing",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st",
+      "focus": "Fingering",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Creates Shankarabharanam's regal gambhiratva: oscillate R2(1 on Sa) gently upward toward G3 and back to R2 before resolving to open S(0); mirror identically on D2(1 on Pa) oscillating gently toward N3 before resolving to open P(0).",
+        "bowDirection": "Single smooth slur across each 4-beat or 2-beat gamaka unit so the left hand drives the oscillation.",
+        "bowRegion": "Middle half; keep bow pressure completely steady while the 1st finger rocks.",
+        "articulation": "Controlled, dignified oscillation (never shaky vibrato); R2 and D2 always resolve cleanly rather than acting as final nyasa swaras."
+      },
+      "notation": [
+        "(S  R  ,  ,)  | (S  ,  | R  S)  ||",
+        "(S  R  G  R)  | (S  R)  | S  ,  ||",
+        "(P  D  ,  ,)  | (P  ,  | D  P)  ||",
+        "(P  D  N  D)  | (P  M)  | (G  R)  ||",
+        "(G  M  P  G)  | (R  ,)  | (S  ,)  ||"
+      ],
+      "supplementary": false,
+      "order": 61,
+      "origin": "Newly Composed",
+      "source": "Subbarama Dikshitar Shankarabharanam lakshana (svastana kampita on R2 & D2)"
+    },
+    {
+      "id": "SH-L7-03",
+      "title": "Variable Madhyama (M1) — Plain, Ardha Kampita & M–P Glide",
+      "levelNum": 7,
+      "level": "Level 7: Gamaka & Phrasing",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Contrasts all three renderings of M1(3 on Sa): (1) gentle ardha kampita in S R G M,,; (2) expressive glide from M1 toward P in G M,, P,; (3) crisp plain M1 in descending P G M R G S.",
+        "bowDirection": "Slur the kampita and glide phrases under one singing bow; use lighter detached strokes on the plain descending M1.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Hear how M1 bridges the bright purvanga and uttaranga — never let kampita M1 drift up to prati madhyama (M2)!"
+      },
+      "notation": [
+        "(S  R  G  M)  | (M  ,  | G  ,)  ||",
+        "(G  M  ,  P)  | (P  ,  | M  ,)  ||",
+        "(S  ,  P  M)  | (G  ,  | R  S)  ||",
+        "(P  G  M  R)  | (G  ,  | S  ,)  ||"
+      ],
+      "supplementary": false,
+      "order": 62,
+      "origin": "Newly Composed",
+      "source": "Shankarabharanam lakshana (plain M1 vs. ardha/dirgha kampita M1)"
+    },
+    {
+      "id": "SH-L7-04",
+      "title": "Signature Irakka Jaru (Descending Slides): Ṡ\\DP & M/P(g)R,S",
+      "levelNum": 7,
+      "level": "Level 7: Gamaka & Phrasing",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Practices Shankarabharanam's most beloved slides: glide 3rd finger smoothly down the Pa string from Ṡ through D2 to open P (Ṡ\\DP), touch D2 lightly inside Ṡ N D P, and slide cleanly into R2–S in M P G R S.",
+        "bowDirection": "One unified bow per slurred prayoga; lighten bow weight slightly mid-slide so the jaru sounds vocal rather than heavy.",
+        "bowRegion": "Middle half of the bow.",
+        "articulation": "Fluid, vocal descending slides (irakka jaru) landing cleanly on P and S."
+      },
+      "notation": [
+        "(P  D  N  Ṡ)  | (Ṡ  D  | P  ,)  ||",
+        "(Ṡ  N  D  P)  | (Ṡ  D  | P  M)  ||",
+        "(G  M  P  G)  | (R  ,  | S  ,)  ||",
+        "(M  P  G  R)  | (S  ,  | .N  S)  ||"
+      ],
+      "supplementary": false,
+      "order": 63,
+      "origin": "Newly Composed",
+      "source": "Subbarama Dikshitar Shankarabharanam ranjaka prayogas (Ṡ\\DP, ṠN(d)P, M/P(g)R,S)"
+    },
+    {
+      "id": "SH-L7-05",
+      "title": "Shankarabharanam Sanchara & Asymmetric Slurred Phrasing",
+      "levelNum": 7,
+      "level": "Level 7: Gamaka & Phrasing",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Bowing",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Standard first-position Shankarabharanam frame across Sa and Pa strings; keep transitions across M1(3)↔P(0) completely hidden inside the slurs.",
+        "bowDirection": "Connect musical phrases across barlines using vocal-style asymmetric slurs (3+3+2 and 4+4).",
+        "bowRegion": "Middle half to whole bow.",
+        "articulation": "Vocal continuity across barlines — the bow breathes with the raga phrase, not mechanically on every beat."
+      },
+      "notation": [
+        "(S  R  G)  (M  | P  ,)  | (D  N)  ||",
+        "(Ṡ  ,  N  D)  | (P  M)  | (G  R)  ||",
+        "(G  M  P  D)  | (N  D  | P  M)  ||",
+        "(G  M  P  G)  | (M  G  | R  S)  ||"
+      ],
+      "supplementary": false,
+      "order": 64,
+      "origin": "Newly Composed",
+      "source": "Retained from AccompAni main catalog (L7-03)"
+    },
+    {
+      "id": "SH-L7-06",
+      "title": "Kriti & Varnam Sanchara Study (Ascent-Only Varjya & Nyasa Phrasing)",
+      "levelNum": 7,
+      "level": "Level 7: Gamaka & Phrasing",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-2nd",
+      "focus": "Both",
+      "isSpeed": false,
+      "violinGuidance": {
+        "stringsAndFingers": "Introduces Shankarabharanam's graceful ascent-only varjya phrases (.N R G M and G M D N Ṡ — skipping S or P only on the way up, never in descent) plus nyasa rests on G3, M1, and P. Shifts cleanly to Ṙ2(1) in line 3.",
+        "bowDirection": "Long, vocal slurs matched to each phrase; breathe gently between phrases.",
+        "bowRegion": "Middle half to whole bow.",
+        "articulation": "Balances plain G3, gentle M1 kampita, and poised Ṡ–D–P descents into a complete mini-alapana."
+      },
+      "notation": [
+        "(.N  R  G  M)  | (G  ,  | R  S)  ||",
+        "(S  P  ,  M)  | (G  ,  | M  P)  ||",
+        "(G  M  D  N)  | (Ṡ  Ṙ  | Ṡ  ,)  ||",
+        "(Ṡ  N  D  P)  | (M  G  | R  S)  ||"
+      ],
+      "supplementary": false,
+      "order": 65,
+      "origin": "Newly Composed",
+      "source": "Shankarabharanam lakshana & classic repertoire (Sami Ninne, Swararagasudha, Sarojadala Netri)"
+    },
+    {
+      "id": "SH-L8-01",
+      "title": "Speed Drill #01 — Trikala Scale Ladder (1st → 2nd → 3rd Speed)",
+      "levelNum": 8,
+      "level": "Level 8: Speed Building",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "1st-3rd",
+      "focus": "Both",
+      "isSpeed": true,
+      "violinGuidance": {
+        "stringsAndFingers": "Pure Shankarabharanam scale across Sa and Pa strings. Keep fingers hovering 2–3 mm above the strings so zero time is wasted lifting high as speed doubles.",
+        "bowDirection": "Line 1–2 (1st speed): 1 bow/note. Line 3 (2nd speed): detached or 2-note slurs. Line 4 (3rd speed): 4 notes per bow or crisp wrist-led detached strokes.",
+        "bowRegion": "Halve the bow length each time the speed doubles: middle half -> center third -> compact 4-inch center.",
+        "articulation": "Metronomic precision; never let the 3rd-speed M1↔P crossing rush."
+      },
+      "notation": [
+        "S  R  G  M  | P  D  | N  Ṡ  ||",
+        "Ṡ  N  D  P  | M  G  | R  S  ||",
+        "SR  GM  PD  NṠ  | ṠN  DP  | MG  RS  ||",
+        "SRGM  PDNṠ  ṠNDP  MGRS  | SRGM  PDNṠ  | ṠNDP  MGRS  ||"
+      ],
+      "supplementary": false,
+      "order": 66,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L8-02",
+      "title": "Speed Drill #02 — Left-Hand Finger-Independence Trill Bursts (Tritiya Kala)",
+      "levelNum": 8,
+      "level": "Level 8: Speed Building",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "3rd",
+      "focus": "Fingering",
+      "isSpeed": true,
+      "violinGuidance": {
+        "stringsAndFingers": "Rapid 4-note neighbor bursts on every adjacent finger pair: (0–1) S–R2–S–R2, (1–2) R2–G3–R2–G3, (2–3) G3–M1–G3–M1 on Sa string, then P–D2, D2–N3, N3–Ṡ on Pa string. Entry: play as 2nd-speed pairs first before 3rd speed.",
+        "bowDirection": "One compact bow per 4-note burst (slurred) first, then crisp detached strokes.",
+        "bowRegion": "Compact center quarter of the bow.",
+        "articulation": "Light, springy finger action from the base knuckle; keep the left thumb completely relaxed."
+      },
+      "notation": [
+        "SRSR  RGRG  GMGM  RGRG  | SRSR  GMGM  | RGRG  SRSR  ||",
+        "PDPD  DNDN  NṠNṠ  DNDN  | PDPD  NṠNṠ  | DNDN  PDPD  ||",
+        "SRGM  RGMG  GMGR  MGRS  | PDNṠ  DNṠN  | NṠND  ṠNDP  ||",
+        "ṠNDP  NDPM  DPMG  PMGR  | MGRS  SRGM  | PMGR  MGRS  ||"
+      ],
+      "supplementary": false,
+      "order": 67,
+      "origin": "Newly Composed",
+      "source": "Retained from AccompAni main catalog (L8-02)"
+    },
+    {
+      "id": "SH-L8-03",
+      "title": "Speed Drill #03 — High-Speed M1↔P String-Crossing Engine",
+      "levelNum": 8,
+      "level": "Level 8: Speed Building",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "3rd",
+      "focus": "Bowing",
+      "isSpeed": true,
+      "violinGuidance": {
+        "stringsAndFingers": "Isolates a common speed bottleneck for beginner Carnatic violinists: rapid crossing between M1(3 on Sa) and open P(0) / D2(1 on Pa). Keep 3rd finger M1 hovering over the Sa string. Entry: drill slowly at 1st and 2nd speed before 3rd speed.",
+        "bowDirection": "Compact wrist-led string crossings (4 notes per bow, then detached); keep the right upper arm quiet.",
+        "bowRegion": "Center quarter of the bow.",
+        "articulation": "Zero scratch or double-stop bleed across the Sa–Pa string plane."
+      },
+      "notation": [
+        "GMPM  GMPM  PDPM  PDPM  | GMPD  PMGR  | GMPD  PMGR  ||",
+        "PMGM  PMGM  DPMD  DPMD  | PMGM  PMPD  | PMGR  S,S,  ||",
+        "SRGM  PDPM  GMGR  SRGM  | PDNṠ  NDPD  | PMGR  S,S,  ||"
+      ],
+      "supplementary": false,
+      "order": 68,
+      "origin": "Newly Composed",
+      "source": "Retained from AccompAni main catalog (L8-03)"
+    },
+    {
+      "id": "SH-L8-04",
+      "title": "Speed Drill #04 — Rapid Janta & Sphuritam Acceleration (2nd & 3rd Speed)",
+      "levelNum": 8,
+      "level": "Level 8: Speed Building",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "2nd-3rd",
+      "focus": "Both",
+      "isSpeed": true,
+      "violinGuidance": {
+        "stringsAndFingers": "Doubles the classic janta scale into 2nd speed (lines 1–2) and 3rd speed (lines 3–4). Keep the 1–2–3 finger frame light so sphuritam taps stay crisp without dragging the tempo.",
+        "bowDirection": "2nd speed: crisp detached strokes (⊓ ∨). 3rd speed: practice both tiny detached strokes in the center and 2-pair slurs (SSRR per bow) with left-hand sphuritam.",
+        "bowRegion": "Center quarter of the bow, right at the balance point.",
+        "articulation": "Every doubled note must speak clearly — if pairs blur into a karvai, drop the metronome 10 BPM."
+      },
+      "notation": [
+        "SS  RR  GG  MM  | PP  DD  | NN  ṠṠ  ||",
+        "ṠṠ  NN  DD  PP  | MM  GG  | RR  SS  ||",
+        "SSRR  GGMM  PPDD  NNṠṠ  | ṠṠNN  DDPP  | MMGG  RRSS  ||",
+        "SSRR  GGMM  RRGG  MMPP  | GGMM  PPDD  | MMPP  DDNN  ||",
+        "PPDD  NNṠṠ  ṠṠNN  DDPP  | NNDD  PPMM  | DDPP  MMGG  ||",
+        "PPMM  GGRR  MMGG  RRSS  | SRGM  PDNṠ  | ṠNDP  MGRS  ||"
+      ],
+      "supplementary": false,
+      "order": 69,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L8-05",
+      "title": "Speed Drill #05 — Rapid Melsthayi Shift & Release (P–D–N–Ṡ–Ṙ2–Ġ3–Ṁ1)",
+      "levelNum": 8,
+      "level": "Level 8: Speed Building",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "2nd-3rd",
+      "focus": "Fingering",
+      "isSpeed": true,
+      "violinGuidance": {
+        "stringsAndFingers": "Drills fast, accurate 1st-finger shifts from Ṡ(3) up to Ṙ2(1) Ġ3(2) Ṁ1(3) on the Pa string and clean release back to first position. Keep the left thumb gliding with the hand, never gripping the neck.",
+        "bowDirection": "Slur each 4-note group (PDNṠ | ṘĠṀĠ | ṘṠND | PMGR) so bow changes never collide with the shift.",
+        "bowRegion": "Middle third of the bow.",
+        "articulation": "Clean, centered high notes even at brisk tempo; check Ṙ2 and Ġ3 slowly before accelerating."
+      },
+      "notation": [
+        "PD  NṠ  ṘṠ  ND  | PD  NṠ  | ṘĠ  ṘṠ  ||",
+        "PD  NṠ  ṘĠ  ṀĠ  | ṘṠ  ND  | PM  GR  ||",
+        "PDNṠ  ṘṠND  PDNṠ  ṘĠṘṠ  | PDNṠ  ṘĠṀĠ  | ṘṠND  PMGR  ||",
+        "SRGM  PDNṠ  ṘĠṀĠ  ṘṠND  | PMGR  GMGR  | SRGR  S,,,  ||"
+      ],
+      "supplementary": false,
+      "order": 70,
+      "origin": "Newly Composed"
+    },
+    {
+      "id": "SH-L8-06",
+      "title": "Speed Drill #06 — Concert Briga Cascade (Full-Range 3rd-Speed Study)",
+      "levelNum": 8,
+      "level": "Level 8: Speed Building",
+      "ragaId": "shankarabharanam",
+      "tala": "Adi Tala (4+2+2)",
+      "angas": [
+        4,
+        2,
+        2
+      ],
+      "beatsPerCycle": 8,
+      "kala": "3rd",
+      "focus": "Both",
+      "isSpeed": true,
+      "violinGuidance": {
+        "stringsAndFingers": "Full-range Shankarabharanam briga study spanning .P to Ṙ2. Combines stepwise runs, turning cells (GMPD NDPD), and clean string crossings into a concert-ready closing cascade.",
+        "bowDirection": "4-note slurs per beat (one bow per beat) for vocal briga flow; practice detached at half tempo first to lock in finger timing.",
+        "bowRegion": "Center third of the bow; smooth elbow tracking from .P across S and P strings.",
+        "articulation": "Silky, effortless speed with every swara clearly audible and zero rushing on the final landing."
+      },
+      "notation": [
+        ".P.D.NS  RGMP  DNṠṘ  ṠNDP  | MGRS  .N.D.P.D  | .NSR  GMPD  ||",
+        "NṠṘṠ  NDPM  GMPD  NṠND  | PMGR  GMPD  | PMGR  MGRS  ||",
+        "SRGM  PDNṠ  ṘṠND  PMGR  | GMPD  PMGR  | MGRS  S,,,  ||"
+      ],
+      "supplementary": false,
+      "order": 71,
+      "origin": "Newly Composed"
     },
     {
       "id": "SUP-MOTIF-mayamalavagowla-01",
@@ -2590,122 +5113,6 @@
       "levelNum": 9,
       "level": "Supplementary Practice",
       "ragaId": "mayamalavagowla",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Even bow distribution across the Sa and Pa strings within one octave."
-      },
-      "notation": [
-        "S  R  G  M  | R  G  | M  P  ||",
-        "G  M  P  D  | M  P  | D  N  ||",
-        "P  D  N  Ṡ  | P  D  | N  Ṡ  ||",
-        "Ṡ  N  D  P  | N  D  | P  M  ||",
-        "D  P  M  G  | P  M  | G  R  ||",
-        "M  G  R  S  | M  G  | R  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_motifs",
-      "motifSwaras": "S – R – G – M",
-      "patternType": "Stepwise Linear Ascent & Descent (U–U–U)",
-      "carnaticTerm": "Supplementary Stepwise Motifs",
-      "practiceFocus": "Even bow distribution across the Sa and Pa strings within one octave.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-MOTIF-shankarabharanam-01",
-      "title": "Supplementary Motif #01: S – R – S – R",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Rapid 1st-finger alternation without tension; strengthens left-hand agility."
-      },
-      "notation": [
-        "S  R  S  R  | R  G  | R  G  ||",
-        "G  M  G  M  | M  P  | M  P  ||",
-        "P  D  P  D  | D  N  | D  N  ||",
-        "N  Ṡ  N  Ṡ  | N  Ṡ  | N  Ṡ  ||",
-        "Ṡ  N  Ṡ  N  | N  D  | N  D  ||",
-        "D  P  D  P  | P  M  | P  M  ||",
-        "M  G  M  G  | G  R  | G  R  ||",
-        "R  S  R  S  | R  S  | R  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_motifs",
-      "motifSwaras": "S – R – S – R",
-      "patternType": "Adjacent Neighbor Oscillation (U–D–U)",
-      "carnaticTerm": "Supplementary Stepwise Motifs",
-      "practiceFocus": "Rapid 1st-finger alternation without tension; strengthens left-hand agility.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-MOTIF-shankarabharanam-02",
-      "title": "Supplementary Motif #02: S – R – G – R",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Classic reversal motif; builds clean finger lift and bow-change control."
-      },
-      "notation": [
-        "S  R  G  R  | R  G  | M  G  ||",
-        "G  M  P  M  | M  P  | D  P  ||",
-        "P  D  N  D  | D  N  | Ṡ  N  ||",
-        "Ṡ  N  D  N  | N  D  | P  D  ||",
-        "D  P  M  P  | P  M  | G  M  ||",
-        "M  G  R  G  | G  R  | S  R  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_motifs",
-      "motifSwaras": "S – R – G – R",
-      "patternType": "Step-Up & Turnaround Motif (U–U–D)",
-      "carnaticTerm": "Supplementary Stepwise Motifs",
-      "practiceFocus": "Classic reversal motif; builds clean finger lift and bow-change control.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-MOTIF-shankarabharanam-03",
-      "title": "Supplementary Motif #03: S – R – G – M",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
       "tala": "Adi Tala (4+2+2)",
       "angas": [
         4,
@@ -3211,222 +5618,6 @@
       "levelNum": 9,
       "level": "Supplementary Practice",
       "ragaId": "mayamalavagowla",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Both",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down."
-      },
-      "notation": [
-        "Ṡ  N  D  P  | M  ,  | M  ,  ||",
-        "Ṡ  N  D  P  | M  G  | M  P  ||",
-        "Ṡ  N  D  P  | M  G  | R  G  ||",
-        "Ṡ  N  D  P  | M  G  | R  S  ||",
-        "S  R  G  M  | P  D  | N  Ṡ  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "cumulative_ceilings",
-      "motifSwaras": "Ṡ → M → G → R → S",
-      "patternType": "Progressive Range Expansion",
-      "carnaticTerm": "Supplementary Sthayi Extensions",
-      "practiceFocus": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-CEIL-shankarabharanam-01",
-      "title": "Supplementary Ceiling #01: Madhyama Frame (S → M → S)",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Both",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down."
-      },
-      "notation": [
-        "S  R  G  M  | G  R  | S  ,  ||",
-        "S  R  G  M  | M  G  | R  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "cumulative_ceilings",
-      "motifSwaras": "S – R – G – M",
-      "patternType": "Progressive Range Expansion",
-      "carnaticTerm": "Supplementary Sthayi Extensions",
-      "practiceFocus": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-CEIL-shankarabharanam-02",
-      "title": "Supplementary Ceiling #02: Panchama Anchor (S → P → S)",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Both",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down."
-      },
-      "notation": [
-        "S  R  G  M  | P  ,  | P  ,  ||",
-        "S  R  G  M  | P  M  | G  R  ||",
-        "P  M  G  R  | S  R  | G  M  ||",
-        "P  M  G  R  | S  ,  | S  ,  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "cumulative_ceilings",
-      "motifSwaras": "S – R – G – M – P",
-      "patternType": "Progressive Range Expansion",
-      "carnaticTerm": "Supplementary Sthayi Extensions",
-      "practiceFocus": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-CEIL-shankarabharanam-03",
-      "title": "Supplementary Ceiling #03: Dhaivata Extension (S → D → S)",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Both",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down."
-      },
-      "notation": [
-        "S  R  G  M  | P  D  | P  M  ||",
-        "G  R  S  R  | G  M  | P  D  ||",
-        "D  P  M  G  | R  S  | R  G  ||",
-        "D  P  M  G  | R  ,  | S  ,  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "cumulative_ceilings",
-      "motifSwaras": "S – R – G – M – P – D",
-      "patternType": "Progressive Range Expansion",
-      "carnaticTerm": "Supplementary Sthayi Extensions",
-      "practiceFocus": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-CEIL-shankarabharanam-04",
-      "title": "Supplementary Ceiling #04: Nishada Extension (S → N → S)",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Both",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down."
-      },
-      "notation": [
-        "S  R  G  M  | P  D  | N  D  ||",
-        "P  M  G  R  | S  R  | G  M  ||",
-        "S  R  G  M  | P  D  | N  D  ||",
-        "N  D  P  M  | G  R  | S  ,  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "cumulative_ceilings",
-      "motifSwaras": "S – R – G – M – P – D – N",
-      "patternType": "Progressive Range Expansion",
-      "carnaticTerm": "Supplementary Sthayi Extensions",
-      "practiceFocus": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-CEIL-shankarabharanam-05",
-      "title": "Supplementary Ceiling #05: Full Cumulative Climb",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Both",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down."
-      },
-      "notation": [
-        "S  R  G  M  | P  ,  | P  ,  ||",
-        "S  R  G  M  | P  D  | P  M  ||",
-        "S  R  G  M  | P  D  | N  D  ||",
-        "S  R  G  M  | P  D  | N  Ṡ  ||",
-        "Ṡ  N  D  P  | M  G  | R  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "cumulative_ceilings",
-      "motifSwaras": "S → P → D → N → Ṡ → S",
-      "patternType": "Progressive Range Expansion",
-      "carnaticTerm": "Supplementary Sthayi Extensions",
-      "practiceFocus": "Progressive range expansion anchored back to Shadjam, using arohanam up and avarohanam down.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-CEIL-shankarabharanam-06",
-      "title": "Supplementary Ceiling #06: Descending Tara Anchor",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
       "tala": "Adi Tala (4+2+2)",
       "angas": [
         4,
@@ -4350,246 +6541,6 @@
       "levelNum": 9,
       "level": "Supplementary Practice",
       "ragaId": "mayamalavagowla",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "2nd",
-      "focus": "Bowing",
-      "isSpeed": true,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Plays the entire Arohanam in 2 bows and Avarohanam in 2 bows."
-      },
-      "notation": [
-        "(SR  GM)  (PD  NṠ)  | (ṠN  DP)  | (MG  RS)  ||",
-        "(SR  GM)  (PD  NṠ)  | (ṠN  DP)  | (MG  RS)  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bowing_and_kala",
-      "motifSwaras": "(SRGM) (PDNṠ)",
-      "patternType": "Dvitiya Kala with 4-Note Slurs",
-      "carnaticTerm": "Dvitiya Kala — 4-Swara Slurs",
-      "practiceFocus": "Plays the entire Arohanam in 2 bows and Avarohanam in 2 bows.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-BOW-shankarabharanam-01",
-      "title": "Supplementary Bowing #01: Separate Bows (Prathama Kala)",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Bowing",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Use full, even bow strokes (Down ⊓, Up ∨) from frog to tip with steady tone."
-      },
-      "notation": [
-        "S  R  G  M  | P  D  | N  Ṡ  ||",
-        "Ṡ  N  D  P  | M  G  | R  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bowing_and_kala",
-      "motifSwaras": "S R G M | P D | N Ṡ",
-      "patternType": "1 Full Bow Per Swara (⊓ / ∨)",
-      "carnaticTerm": "Prathama Kala — Separate Bowing",
-      "practiceFocus": "Use full, even bow strokes (Down ⊓, Up ∨) from frog to tip with steady tone.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-BOW-shankarabharanam-02",
-      "title": "Supplementary Bowing #02: 2-Note Slurs (Jodi Bowing)",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Bowing",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Connect each pair of swaras smoothly in one bow without breaking tone during finger drops."
-      },
-      "notation": [
-        "(S  R)  (G  M)  | (P  D)  | (N  Ṡ)  ||",
-        "(Ṡ  N)  (D  P)  | (M  G)  | (R  S)  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bowing_and_kala",
-      "motifSwaras": "(S R) (G M) | (P D) | (N Ṡ)",
-      "patternType": "2 Swaras Per Bow Stroke",
-      "carnaticTerm": "Jodi Bowing — Paired Legato Slurs",
-      "practiceFocus": "Connect each pair of swaras smoothly in one bow without breaking tone during finger drops.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-BOW-shankarabharanam-03",
-      "title": "Supplementary Bowing #03: Cumulative 2-Note & 4-Note Slurs",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Bowing",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Combines 2-note slurs with 4-note slurs spanning across tala bar lines (P D | N Ṡ)."
-      },
-      "notation": [
-        "(S  R)  (G  M)  | (P  M)  | (G  R)  ||",
-        "(S  R  G  M)  | (P  D  | N  Ṡ)  ||",
-        "(Ṡ  N)  (D  P)  | (M  P)  | (D  N)  ||",
-        "(Ṡ  N  D  P)  | (M  G  | R  S)  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bowing_and_kala",
-      "motifSwaras": "(S R) (G M) | (P M) | (G R)",
-      "patternType": "Mixed 2-Note & 4-Note Slurs Across Bars",
-      "carnaticTerm": "Sanchara Slur Control",
-      "practiceFocus": "Combines 2-note slurs with 4-note slurs spanning across tala bar lines (P D | N Ṡ).",
-      "order": 1000
-    },
-    {
-      "id": "SUP-BOW-shankarabharanam-04",
-      "title": "Supplementary Bowing #04: 4-Note Anga Slurs",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Bowing",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Divide bow speed evenly across 4 notes per stroke, including string crossing from M to P."
-      },
-      "notation": [
-        "(S  R  G  M)  | (P  D  | N  Ṡ)  ||",
-        "(Ṡ  N  D  P)  | (M  G  | R  S)  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bowing_and_kala",
-      "motifSwaras": "(S R G M) | (P D | N Ṡ)",
-      "patternType": "4 Swaras Per Bow Stroke",
-      "carnaticTerm": "Anga Bowing — Half-Cycle Slurs",
-      "practiceFocus": "Divide bow speed evenly across 4 notes per stroke, including string crossing from M to P.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-BOW-shankarabharanam-05",
-      "title": "Supplementary Bowing #05: 2nd Speed Separate Bows (Dvitiya Kala)",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "2nd",
-      "focus": "Bowing",
-      "isSpeed": true,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Completes full Arohanam and Avarohanam in one 8-beat cycle using compact 2nd-speed groups."
-      },
-      "notation": [
-        "SR  GM  PD  NṠ  | ṠN  DP  | MG  RS  ||",
-        "SR  GM  PD  NṠ  | ṠN  DP  | MG  RS  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bowing_and_kala",
-      "motifSwaras": "SR GM PD NṠ | ṠN DP | MG RS",
-      "patternType": "2 Swaras Per Akshara (Half-Bow Strokes)",
-      "carnaticTerm": "Dvitiya Kala — Separate Bows",
-      "practiceFocus": "Completes full Arohanam and Avarohanam in one 8-beat cycle using compact 2nd-speed groups.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-BOW-shankarabharanam-06",
-      "title": "Supplementary Bowing #06: 2nd Speed 2-Note Slurs",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "2nd",
-      "focus": "Bowing",
-      "isSpeed": true,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "One bow stroke per akshara beat; builds fluidity for fast-tempo kriti passages."
-      },
-      "notation": [
-        "(SR)  (GM)  (PD)  (NṠ)  | (ṠN)  (DP)  | (MG)  (RS)  ||",
-        "(SR)  (GM)  (PD)  (NṠ)  | (ṠN)  (DP)  | (MG)  (RS)  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bowing_and_kala",
-      "motifSwaras": "(SR) (GM) (PD) (NṠ)",
-      "patternType": "Dvitiya Kala with Jodi Slurs",
-      "carnaticTerm": "Dvitiya Kala — Paired Slurs",
-      "practiceFocus": "One bow stroke per akshara beat; builds fluidity for fast-tempo kriti passages.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-BOW-shankarabharanam-07",
-      "title": "Supplementary Bowing #07: 2nd Speed 4-Note Slurs",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
       "tala": "Adi Tala (4+2+2)",
       "angas": [
         4,
@@ -5738,746 +7689,6 @@
       "levelNum": 9,
       "level": "Supplementary Practice",
       "ragaId": "mayamalavagowla",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Trains clean skip spacing without sliding out of tune on upward string crossings."
-      },
-      "notation": [
-        "S  G  P  N  | R  M  | D  Ṡ  ||",
-        "Ṡ  D  M  R  | N  P  | G  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – P – N",
-      "patternType": "Ascending Single-Skip Scale (3 Thirds)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Trains clean skip spacing without sliding out of tune on upward string crossings.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-01",
-      "title": "Supplementary Skip #01: S – R – S – G",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Interleaves ascending skips and steps across adjacent strings; builds bow-crossing agility."
-      },
-      "notation": [
-        "S  R  S  G  | R  G  | R  M  ||",
-        "G  M  G  P  | M  P  | M  D  ||",
-        "P  D  P  N  | D  N  | D  Ṡ  ||",
-        "Ṡ  N  Ṡ  D  | N  D  | N  P  ||",
-        "D  P  D  M  | P  M  | P  G  ||",
-        "M  G  M  R  | G  R  | G  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – R – S – G",
-      "patternType": "Alternating Skip Zig-Zag (Up–Down–Up)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Interleaves ascending skips and steps across adjacent strings; builds bow-crossing agility.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-02",
-      "title": "Supplementary Skip #02: S – R – G – S",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops."
-      },
-      "notation": [
-        "S  R  G  S  | R  G  | M  R  ||",
-        "G  M  P  G  | M  P  | D  M  ||",
-        "P  D  N  P  | D  N  | Ṡ  D  ||",
-        "Ṡ  N  D  Ṡ  | N  D  | P  N  ||",
-        "D  P  M  D  | P  M  | G  P  ||",
-        "M  G  R  M  | G  R  | S  G  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – R – G – S",
-      "patternType": "Rise-and-Turn Vakra Skip (Up–Up–Down)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-03",
-      "title": "Supplementary Skip #03: S – G – R – S",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Leaps up a skip and steps down cleanly back toward the anchor finger."
-      },
-      "notation": [
-        "S  G  R  S  | R  M  | G  R  ||",
-        "G  P  M  G  | M  D  | P  M  ||",
-        "P  N  D  P  | D  Ṡ  | N  D  ||",
-        "Ṡ  D  N  Ṡ  | N  P  | D  N  ||",
-        "D  M  P  D  | P  G  | M  P  ||",
-        "M  R  G  M  | G  S  | R  G  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – R – S",
-      "patternType": "Skip-and-Cascade Vakra (Up–Down–Down)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Leaps up a skip and steps down cleanly back toward the anchor finger.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-04",
-      "title": "Supplementary Skip #04: S – G – R – G",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Interleaves ascending skips and steps across adjacent strings; builds bow-crossing agility."
-      },
-      "notation": [
-        "S  G  R  G  | R  M  | G  M  ||",
-        "G  P  M  P  | M  D  | P  D  ||",
-        "P  N  D  N  | D  Ṡ  | N  Ṡ  ||",
-        "Ṡ  D  N  D  | N  P  | D  P  ||",
-        "D  M  P  M  | P  G  | M  G  ||",
-        "M  R  G  R  | G  S  | R  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – R – G",
-      "patternType": "Alternating Skip Zig-Zag (Up–Down–Up)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Interleaves ascending skips and steps across adjacent strings; builds bow-crossing agility.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-05",
-      "title": "Supplementary Skip #05: S – R – M – G",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops."
-      },
-      "notation": [
-        "S  R  M  G  | R  G  | P  M  ||",
-        "G  M  D  P  | M  P  | N  D  ||",
-        "P  D  Ṡ  N  | P  D  | Ṡ  N  ||",
-        "Ṡ  N  P  D  | N  D  | M  P  ||",
-        "D  P  G  M  | P  M  | R  G  ||",
-        "M  G  S  R  | M  G  | S  R  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – R – M – G",
-      "patternType": "Rise-and-Turn Vakra Skip (Up–Up–Down)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-06",
-      "title": "Supplementary Skip #06: S – G – M – G",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops."
-      },
-      "notation": [
-        "S  G  M  G  | R  M  | P  M  ||",
-        "G  P  D  P  | M  D  | N  D  ||",
-        "P  N  Ṡ  N  | P  N  | Ṡ  N  ||",
-        "Ṡ  D  P  D  | N  P  | M  P  ||",
-        "D  M  G  M  | P  G  | R  G  ||",
-        "M  R  S  R  | M  R  | S  R  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – M – G",
-      "patternType": "Rise-and-Turn Vakra Skip (Up–Up–Down)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-07",
-      "title": "Supplementary Skip #07: S – R – G – P",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Trains clean skip spacing without sliding out of tune on upward string crossings."
-      },
-      "notation": [
-        "S  R  G  P  | R  G  | M  D  ||",
-        "G  M  P  N  | M  P  | D  Ṡ  ||",
-        "Ṡ  N  D  M  | N  D  | P  G  ||",
-        "D  P  M  R  | P  M  | G  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – R – G – P",
-      "patternType": "Ascending Single-Skip Scale (1 Third)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Trains clean skip spacing without sliding out of tune on upward string crossings.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-08",
-      "title": "Supplementary Skip #08: S – R – M – P",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Trains clean skip spacing without sliding out of tune on upward string crossings."
-      },
-      "notation": [
-        "S  R  M  P  | R  G  | P  D  ||",
-        "G  M  D  N  | M  P  | N  Ṡ  ||",
-        "Ṡ  N  P  M  | N  D  | M  G  ||",
-        "D  P  G  R  | P  M  | R  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – R – M – P",
-      "patternType": "Ascending Single-Skip Scale (1 Third)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Trains clean skip spacing without sliding out of tune on upward string crossings.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-09",
-      "title": "Supplementary Skip #09: S – G – M – P",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Trains clean skip spacing without sliding out of tune on upward string crossings."
-      },
-      "notation": [
-        "S  G  M  P  | R  M  | P  D  ||",
-        "G  P  D  N  | M  D  | N  Ṡ  ||",
-        "Ṡ  D  P  M  | N  P  | M  G  ||",
-        "D  M  G  R  | P  G  | R  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – M – P",
-      "patternType": "Ascending Single-Skip Scale (1 Third)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Trains clean skip spacing without sliding out of tune on upward string crossings.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-10",
-      "title": "Supplementary Skip #10: S – G – S – R",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Interleaves ascending skips and steps across adjacent strings; builds bow-crossing agility."
-      },
-      "notation": [
-        "S  G  S  R  | R  M  | R  G  ||",
-        "G  P  G  M  | M  D  | M  P  ||",
-        "P  N  P  D  | D  Ṡ  | D  N  ||",
-        "Ṡ  D  Ṡ  N  | N  P  | N  D  ||",
-        "D  M  D  P  | P  G  | P  M  ||",
-        "M  R  M  G  | G  S  | G  R  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – S – R",
-      "patternType": "Alternating Skip Zig-Zag (Up–Down–Up)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Interleaves ascending skips and steps across adjacent strings; builds bow-crossing agility.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-11",
-      "title": "Supplementary Skip #11: S – R – M – R",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops."
-      },
-      "notation": [
-        "S  R  M  R  | R  G  | P  G  ||",
-        "G  M  D  M  | M  P  | N  P  ||",
-        "P  D  Ṡ  D  | P  D  | Ṡ  D  ||",
-        "Ṡ  N  P  N  | N  D  | M  D  ||",
-        "D  P  G  P  | P  M  | R  M  ||",
-        "M  G  S  G  | M  G  | S  G  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – R – M – R",
-      "patternType": "Rise-and-Turn Vakra Skip (Up–Up–Down)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-12",
-      "title": "Supplementary Skip #12: S – G – R – M",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Interleaves ascending skips and steps across adjacent strings; builds bow-crossing agility."
-      },
-      "notation": [
-        "S  G  R  M  | R  M  | G  P  ||",
-        "G  P  M  D  | M  D  | P  N  ||",
-        "P  N  D  Ṡ  | P  N  | D  Ṡ  ||",
-        "Ṡ  D  N  P  | N  P  | D  M  ||",
-        "D  M  P  G  | P  G  | M  R  ||",
-        "M  R  G  S  | M  R  | G  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – R – M",
-      "patternType": "Alternating Skip Zig-Zag (Up–Down–Up)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Interleaves ascending skips and steps across adjacent strings; builds bow-crossing agility.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-13",
-      "title": "Supplementary Skip #13: S – G – M – R",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops."
-      },
-      "notation": [
-        "S  G  M  R  | R  M  | P  G  ||",
-        "G  P  D  M  | M  D  | N  P  ||",
-        "P  N  Ṡ  D  | P  N  | Ṡ  D  ||",
-        "Ṡ  D  P  N  | N  P  | M  D  ||",
-        "D  M  G  P  | P  G  | R  M  ||",
-        "M  R  S  G  | M  R  | S  G  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – M – R",
-      "patternType": "Rise-and-Turn Vakra Skip (Up–Up–Down)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-14",
-      "title": "Supplementary Skip #14: S – G – P – M",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops."
-      },
-      "notation": [
-        "S  G  P  M  | R  M  | D  P  ||",
-        "G  P  N  D  | M  D  | Ṡ  N  ||",
-        "Ṡ  D  M  P  | N  P  | G  M  ||",
-        "D  M  R  G  | P  G  | S  R  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – P – M",
-      "patternType": "Rise-and-Turn Vakra Skip (Up–Up–Down)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-15",
-      "title": "Supplementary Skip #15: S – R – M – D",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Trains clean skip spacing without sliding out of tune on upward string crossings."
-      },
-      "notation": [
-        "S  R  M  D  | R  G  | P  N  ||",
-        "G  M  D  Ṡ  | G  M  | D  Ṡ  ||",
-        "Ṡ  N  P  G  | N  D  | M  R  ||",
-        "D  P  G  S  | D  P  | G  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – R – M – D",
-      "patternType": "Ascending Single-Skip Scale (2 Thirds)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Trains clean skip spacing without sliding out of tune on upward string crossings.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-16",
-      "title": "Supplementary Skip #16: S – G – M – D",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Trains clean skip spacing without sliding out of tune on upward string crossings."
-      },
-      "notation": [
-        "S  G  M  D  | R  M  | P  N  ||",
-        "G  P  D  Ṡ  | G  P  | D  Ṡ  ||",
-        "Ṡ  D  P  G  | N  P  | M  R  ||",
-        "D  M  G  S  | D  M  | G  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – M – D",
-      "patternType": "Ascending Single-Skip Scale (2 Thirds)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Trains clean skip spacing without sliding out of tune on upward string crossings.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-17",
-      "title": "Supplementary Skip #17: S – G – P – D",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Trains clean skip spacing without sliding out of tune on upward string crossings."
-      },
-      "notation": [
-        "S  G  P  D  | R  M  | D  N  ||",
-        "G  P  N  Ṡ  | G  P  | N  Ṡ  ||",
-        "Ṡ  D  M  G  | N  P  | G  R  ||",
-        "D  M  R  S  | D  M  | R  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – P – D",
-      "patternType": "Ascending Single-Skip Scale (2 Thirds)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Trains clean skip spacing without sliding out of tune on upward string crossings.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-18",
-      "title": "Supplementary Skip #18: S – G – S – G",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Interleaves ascending skips and steps across adjacent strings; builds bow-crossing agility."
-      },
-      "notation": [
-        "S  G  S  G  | R  M  | R  M  ||",
-        "G  P  G  P  | M  D  | M  D  ||",
-        "P  N  P  N  | D  Ṡ  | D  Ṡ  ||",
-        "Ṡ  D  Ṡ  D  | N  P  | N  P  ||",
-        "D  M  D  M  | P  G  | P  G  ||",
-        "M  R  M  R  | G  S  | G  S  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – S – G",
-      "patternType": "Alternating Skip Zig-Zag (Up–Down–Up)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Interleaves ascending skips and steps across adjacent strings; builds bow-crossing agility.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-19",
-      "title": "Supplementary Skip #19: S – G – P – G",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
-      "tala": "Adi Tala (4+2+2)",
-      "angas": [
-        4,
-        2,
-        2
-      ],
-      "beatsPerCycle": 8,
-      "kala": "1st",
-      "focus": "Fingering",
-      "isSpeed": false,
-      "violinGuidance": {
-        "stringsAndFingers": "Use the raga's first-position frame on the Madhya Sa and Madhya Pa strings. Ṡ is the 3rd finger on the Madhya Pa string.",
-        "bowDirection": "Alternate Down-bow (⊓) and Up-bow (∨) unless a slur is marked.",
-        "bowRegion": "Middle half of the bow for ordinary 1st-speed work.",
-        "articulation": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops."
-      },
-      "notation": [
-        "S  G  P  G  | R  M  | D  M  ||",
-        "G  P  N  P  | M  D  | Ṡ  D  ||",
-        "Ṡ  D  M  D  | N  P  | G  P  ||",
-        "D  M  R  M  | P  G  | S  G  ||"
-      ],
-      "supplementary": true,
-      "moduleId": "bounded_thirds",
-      "motifSwaras": "S – G – P – G",
-      "patternType": "Rise-and-Turn Vakra Skip (Up–Up–Down)",
-      "carnaticTerm": "Supplementary Single-Skip Motifs (Leap ≤ 2)",
-      "practiceFocus": "Climbs with a skip and resolves downward; sharpens pitch memory on downward finger drops.",
-      "order": 1000
-    },
-    {
-      "id": "SUP-SKIP-shankarabharanam-20",
-      "title": "Supplementary Skip #20: S – G – P – N",
-      "levelNum": 9,
-      "level": "Supplementary Practice",
-      "ragaId": "shankarabharanam",
       "tala": "Adi Tala (4+2+2)",
       "angas": [
         4,

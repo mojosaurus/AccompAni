@@ -7,6 +7,7 @@ from .swara_generator import CarnaticSwaraGenerator, ExerciseItem, RAGA_REGISTRY
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 CURRICULUM_PATH = ROOT_DIR / "data" / "curriculum.json"
+CURRICULA_DIR = ROOT_DIR / "data" / "curricula"
 
 LEVEL_META = {
     0: ("Open Strings & Bow Basics", "Karvai, string crossing, and first-position placement."),
@@ -20,22 +21,137 @@ LEVEL_META = {
     8: ("Speed Building", "Tri-kala ladders and agility drills."),
 }
 
+RAGA_LEVEL_OVERRIDES = {
+    "shankarabharanam": {
+        0: ("Finger Placement & Intonation", "Open-string alignment and first-position hand frames."),
+        1: ("Sarali Varisai", "The 14 standard Sarali Varisai in Shankarabharanam."),
+        2: ("Janta Varisai", "Doubled-note sphuritam drills in Shankarabharanam."),
+        3: ("Sthayi Extensions", "Mandra and melsthayi work on the Sa–Pa–Sa–Pa violin."),
+        4: ("Dhatu Varisai", "Skips, zigzags, and string-crossing pivots."),
+        5: ("Alankaram", "Sapta tala, yati, and elaborate alankarams."),
+        7: ("Gamaka & Phrasing", "Plain G3/N3, svastana gamaka, and slurred sanchara."),
+        8: ("Speed Building", "Tri-kala ladders and agility drills."),
+    },
+}
+
+
+def _scale_text(value) -> str:
+    if isinstance(value, list):
+        return " ".join(str(part) for part in value)
+    return str(value or "")
+
+
+def _level_title_from_exercise(ex: dict) -> str:
+    level = str(ex.get("level") or "")
+    if ":" in level:
+        return level.split(":", 1)[1].strip()
+    return level
+
+
+def _raga_levels(raga_id: str, exercises: List[dict]) -> List[dict]:
+    seen = []
+    by_num = {}
+    for ex in exercises:
+        if ex.get("ragaId") != raga_id:
+            continue
+        level_num = int(ex.get("levelNum", 0))
+        if level_num not in by_num:
+            seen.append(level_num)
+            default_title, default_desc = LEVEL_META.get(level_num, (f"Level {level_num}", ""))
+            by_num[level_num] = {
+                "levelNum": level_num,
+                "title": _level_title_from_exercise(ex) or default_title,
+                "description": default_desc,
+            }
+    overrides = RAGA_LEVEL_OVERRIDES.get(raga_id) or {}
+    levels = []
+    for level_num in seen:
+        item = dict(by_num[level_num])
+        if level_num in overrides:
+            item["title"], item["description"] = overrides[level_num]
+        levels.append(item)
+    return levels
+
+
+def load_raga_curriculum_files() -> List[dict]:
+    if not CURRICULA_DIR.exists():
+        return []
+    loaded = []
+    for path in sorted(CURRICULA_DIR.glob("*.json")):
+        loaded.append(json.loads(path.read_text(encoding="utf-8")))
+    return loaded
+
 
 def load_curriculum() -> dict:
-    return json.loads(CURRICULUM_PATH.read_text(encoding="utf-8"))
+    base = json.loads(CURRICULUM_PATH.read_text(encoding="utf-8"))
+    exercises = list(base.get("exercises") or [])
+    ragas = [dict(raga) for raga in (base.get("ragas") or [])]
+    raga_index = {raga["id"]: idx for idx, raga in enumerate(ragas)}
+    dedicated = []
+
+    for curriculum in load_raga_curriculum_files():
+        raga_info = dict(curriculum.get("raga") or {})
+        raga_id = raga_info.get("id")
+        if not raga_id:
+            continue
+        dedicated.append(raga_id)
+        exercises = [ex for ex in exercises if ex.get("ragaId") != raga_id]
+        for order, ex in enumerate(curriculum.get("exercises") or [], start=1):
+            item = dict(ex)
+            item["ragaId"] = item.get("ragaId") or raga_id
+            item.setdefault("order", order)
+            exercises.append(item)
+
+        merged = dict(ragas[raga_index[raga_id]]) if raga_id in raga_index else {"id": raga_id}
+        if raga_info.get("name"):
+            merged["name"] = str(raga_info["name"]).split(" (")[0]
+        if raga_info.get("melakarta") and not merged.get("classification"):
+            merged["classification"] = f"{raga_info['melakarta']}th Melakarta"
+        if raga_info.get("arohanam"):
+            merged["arohanam"] = _scale_text(raga_info["arohanam"])
+        if raga_info.get("avarohanam"):
+            merged["avarohanam"] = _scale_text(raga_info["avarohanam"])
+        for key in ("jivaSwaras", "nyasaSwaras", "characteristicPrayogas", "avoidances"):
+            if key in raga_info:
+                merged[key] = raga_info[key]
+        if curriculum.get("sources"):
+            merged["sources"] = list(curriculum["sources"])
+        merged["curriculumFile"] = f"data/curricula/{raga_id}.json"
+        merged["dedicatedCurriculum"] = True
+        if raga_id in raga_index:
+            ragas[raga_index[raga_id]] = merged
+        else:
+            raga_index[raga_id] = len(ragas)
+            ragas.append(merged)
+
+    for raga in ragas:
+        raga["levels"] = _raga_levels(raga["id"], exercises)
+        raga.setdefault("dedicatedCurriculum", False)
+
+    base["ragas"] = ragas
+    base["exercises"] = exercises
+    base["dedicatedCurriculumRagas"] = dedicated
+    if base.get("verificationSummary"):
+        summary = dict(base["verificationSummary"])
+        summary["exercises"] = len(exercises)
+        base["verificationSummary"] = summary
+    return base
 
 
 def _exercise_from_curriculum(ex: dict) -> dict:
     guidance = ex.get("violinGuidance") or {}
     tala = ex.get("tala") or "Adi Tala (4+2+2)"
-    return {
+    title = ex["title"]
+    if not str(ex["id"]).startswith("SH-") and not str(title).startswith(f"{ex['id']}."):
+        title = f"{ex['id']}. {title}"
+    payload = {
         "id": ex["id"],
-        "title": f"{ex['id']}. {ex['title']}",
+        "title": title,
         "levelNum": ex.get("levelNum", 0),
         "level": ex.get("level", ""),
         "ragaId": ex["ragaId"],
         "tala": tala,
-        "angas": TALA_ANGAS.get(tala, [4, 2, 2]),
+        "angas": list(ex.get("angas") or TALA_ANGAS.get(tala, [4, 2, 2])),
         "beatsPerCycle": ex.get("beatsPerCycle", 8),
         "kala": ex.get("kala", "1st"),
         "focus": ex.get("focus", "Both"),
@@ -45,6 +161,13 @@ def _exercise_from_curriculum(ex: dict) -> dict:
         "supplementary": False,
         "order": ex.get("order", 0),
     }
+    if ex.get("origin"):
+        payload["origin"] = ex["origin"]
+    if ex.get("source"):
+        payload["source"] = ex["source"]
+    if ex.get("variableLineBeats"):
+        payload["variableLineBeats"] = list(ex["variableLineBeats"])
+    return payload
 
 
 def _exercise_from_item(item: ExerciseItem, module_id: str) -> dict:
@@ -82,6 +205,12 @@ def render_exercise_markdown(exercise: dict, raga_name: str) -> List[str]:
         f"- **Kala:** {exercise.get('kala', '')}",
         f"- **Focus:** {exercise.get('focus', '')}",
         f"- **Speed Drill:** {'Yes' if exercise.get('isSpeed') else 'No'}",
+    ]
+    if exercise.get("origin"):
+        lines.append(f"- **Origin:** {exercise['origin']}")
+    if exercise.get("source"):
+        lines.append(f"- **Source:** {exercise['source']}")
+    lines.extend([
         f"- **Strings & Fingers:** {g.get('stringsAndFingers', '')}",
         f"- **Bow Direction:** {g.get('bowDirection', '')}",
         f"- **Bow Region:** {g.get('bowRegion', '')}",
@@ -93,7 +222,7 @@ def render_exercise_markdown(exercise: dict, raga_name: str) -> List[str]:
         "",
         "---",
         "",
-    ]
+    ])
     return lines
 
 
@@ -117,6 +246,7 @@ def export_all_markdown_books(
     raga_lookup = {r["id"]: r["name"] for r in curriculum["ragas"]}
 
     catalog_exercises = [_exercise_from_curriculum(ex) for ex in curriculum["exercises"]]
+    dedicated = set(curriculum.get("dedicatedCurriculumRagas") or [])
     exported: Dict[str, Path] = {}
     modules: List[dict] = []
 
@@ -154,7 +284,10 @@ def export_all_markdown_books(
         module_exercises: List[dict] = []
         files = {}
         for raga_key, raga in RAGA_REGISTRY.items():
-            if not raga.enabled:
+            stale_path = output_dir / f"{module_id}_{raga_key}.md"
+            if not raga.enabled or raga_key in dedicated:
+                if stale_path.exists():
+                    stale_path.unlink()
                 continue
             gen = CarnaticSwaraGenerator(raga)
             items = gen.generate_all_supplementary(tala)[module_id]
@@ -186,6 +319,7 @@ def export_all_markdown_books(
         "tuningNote": curriculum.get("tuningNote"),
         "raga_default": "mayamalavagowla",
         "ragas": curriculum["ragas"],
+        "dedicatedCurriculumRagas": list(curriculum.get("dedicatedCurriculumRagas") or []),
         "speedBuildingMethod": curriculum.get("speedBuildingMethod", []),
         "modules": modules,
         "exercises": catalog_exercises,

@@ -33,4 +33,42 @@ assert.equal(N.frequencyForSwara({ base: "N2", oct: 0, swara: "N₂" }, ratios, 
 const rupaka = N.parseNotationLine("S  R  | S  R  G  M  ||", 0, 1);
 assert.equal(rupaka.beats, 6);
 
+const jhampa = N.parseNotationLine("S  R  G  S  R  S  R  | G  | M  ,  ||", 0, 1);
+assert.equal(jhampa.beats, 10);
+assert.equal(jhampa.angas.length, 3);
+
+const dhruva = N.parseNotationLine("S  R  G  M  | G  R  | S  R  G  R  | S  R  G  M  ||", 0, 1);
+assert.equal(dhruva.beats, 14);
+assert.equal(dhruva.angas.length, 4);
+
+const ata = N.parseNotationLine("S  R  G  ,  M  | P  ,  D  N  Ṡ  | N  D  | P  ,  ||", 0, 1);
+assert.equal(ata.beats, 14);
+
+const sankirna = N.parseNotationLine("S  R  G  M  P  D  N  Ṡ  ,  ||", 0, 1);
+assert.equal(sankirna.beats, 9);
+
+const chapu = N.parseNotationLine("S  R  G  | M  P  D  P  ||", 0, 1);
+assert.equal(chapu.beats, 7);
+
+const yati = N.parseNotationLine("S  R  G  ||", 0, 12);
+assert.equal(yati.beats, 3);
+assert.equal(yati.angas.length, 1);
+
+const mixed = N.parseNotationLine("ṠN  DP  MG  RS  | .N.D  .P.D  | .NS  RG  ||", 0, 1);
+assert.equal(mixed.beats, 8);
+assert.equal(mixed.flatNotes[0].subdivisions, 2);
+assert.equal(N.tokenizeGroup(".P.D.NS").map((n) => n.raw).join(" "), ".P .D .N S");
+assert.equal(N.tokenizeGroup("DNṠṘ")[3].raw, "Ṙ");
+assert.equal(N.tokenizeGroup("Ṗ")[0].base, "P");
+assert.equal(N.tokenizeGroup("Ṗ")[0].oct, 1);
+assert.equal(N.frequencyForSwara({ base: "P", oct: 1, swara: "Ṗ" }, ratios, 440), 1320);
+
+const spanning = N.parseNotationLine("(S  R  ,  ,)  | (S  ,  | R  S)  ||", 0, 1);
+assert.equal(spanning.beats, 8);
+assert.equal(spanning.flatNotes.filter((n) => n.isSlurred).length, 8);
+const midSlur = N.parseNotationLine("(S  R  G)  (M  | P  ,)  | (D  N)  ||", 0, 1);
+assert.equal(midSlur.beats, 8);
+assert.ok(midSlur.flatNotes[3].isSlurred);
+assert.ok(midSlur.flatNotes[4].isSlurred);
+
 console.log("notation tests passed");
