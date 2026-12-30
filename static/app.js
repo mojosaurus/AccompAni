@@ -75,11 +75,23 @@
     const COUNTDOWN_SECONDS = 5;
     const LOOP_RESET_GAP_MS = 1000;
 
+    function siteAssetUrl(relativePath) {
+        const path = window.location.pathname || "/";
+        let base = path;
+        if (path.endsWith(".html")) {
+            base = path.replace(/[^/]+$/, "");
+        } else if (!path.endsWith("/")) {
+            base = path + "/";
+        }
+        return base + relativePath.replace(/^\//, "");
+    }
+
     const state = {
         currentView: "home",
         previousView: "home",
         selectedLevel: "sarali",
         selectedRagam: "mayamalavagowla",
+        homeRagaId: "",
         selectedModule: null,
         modules: [],
         catalog: null,
@@ -234,7 +246,7 @@
 
         state.currentView = viewName;
         if (aboutNavBtn) aboutNavBtn.classList.toggle("active", viewName === "about");
-        if (backBtn) backBtn.classList.toggle("hidden", viewName === "home");
+        if (backBtn) backBtn.classList.toggle("hidden", viewName === "home" && !state.homeRagaId);
         renderBreadcrumbs();
 
         if (viewName === "playalong") {
@@ -247,6 +259,11 @@
             navigateTo(state.previousView || "home");
         } else if (state.currentView === "playalong") {
             navigateTo("catalog");
+        } else if (state.currentView === "home" && state.homeRagaId) {
+            state.homeRagaId = "";
+            renderLevelTiles();
+            renderBreadcrumbs();
+            if (backBtn) backBtn.classList.add("hidden");
         } else if (state.currentView !== "home") {
             navigateTo("home");
         }
@@ -257,6 +274,9 @@
         const items = [{ label: "Home", view: "home" }];
         if (state.currentView === "about") {
             items.push({ label: "About", view: null });
+        } else if (state.currentView === "home" && state.homeRagaId) {
+            const raga = ((state.catalog && state.catalog.ragas) || []).find((r) => r.id === state.homeRagaId);
+            items.push({ label: raga ? raga.name : state.homeRagaId, view: null });
         } else if (state.currentView === "catalog") {
             items.push({ label: "Catalog", view: null });
         } else if (state.currentView === "method") {
@@ -295,27 +315,121 @@
     // ==========================================================================
     // 2. MANIFEST & README LOADER
     // ==========================================================================
+    function ragaById(ragaId) {
+        return ((state.catalog && state.catalog.ragas) || []).find((raga) => raga.id === ragaId) || null;
+    }
+
+    function levelMetaForRaga(ragaId, levelNum) {
+        const fallback = LEVEL_TILES.find((level) => level.levelNum === levelNum) || {
+            levelNum: levelNum,
+            title: "Level " + levelNum,
+            desc: "",
+            tileClass: "tile-cobalt",
+        };
+        const raga = ragaById(ragaId);
+        const override = ((raga && raga.levels) || []).find((level) => Number(level.levelNum) === Number(levelNum));
+        if (!override) return fallback;
+        return {
+            levelNum: levelNum,
+            title: override.title || fallback.title,
+            desc: override.description || fallback.desc,
+            tileClass: fallback.tileClass,
+        };
+    }
+
+    function appendHomeTile(tileClass, tag, title, desc, footer, onClick) {
+        const tile = document.createElement("button");
+        tile.type = "button";
+        tile.className = "metro-tile " + tileClass;
+        tile.innerHTML =
+            '<div class="tile-top"><span class="tile-tag">' + tag +
+            '</span><span class="tile-arrow">→</span></div>' +
+            '<div class="tile-body"><h2>' + title + "</h2><p class=\"tile-desc\">" + desc +
+            "</p></div><div class=\"tile-footer\">" + footer + "</div>";
+        tile.addEventListener("click", onClick);
+        levelGrid.appendChild(tile);
+    }
+
     function renderLevelTiles() {
         if (!levelGrid) return;
         levelGrid.innerHTML = "";
-        LEVEL_TILES.forEach((level) => {
-            const count = state.catalogExercises.filter((ex) => Number(ex.levelNum) === level.levelNum).length;
-            const tile = document.createElement("button");
-            tile.type = "button";
-            tile.className = "metro-tile " + level.tileClass;
-            tile.innerHTML =
-                '<div class="tile-top"><span class="tile-tag">' +
-                (level.tag || ("LEVEL " + String(level.levelNum).padStart(2, "0"))) +
-                '</span><span class="tile-arrow">→</span></div>' +
-                '<div class="tile-body"><h2>' + level.title + "</h2><p class=\"tile-desc\">" + level.desc +
-                "</p></div><div class=\"tile-footer\">" + count + " Exercises →</div>";
-            tile.addEventListener("click", () => {
-                state.filters.level = String(level.levelNum);
-                if (filterLevel) filterLevel.value = state.filters.level;
-                renderCatalog();
-                navigateTo("catalog");
+        const homeHeading = document.getElementById("homeHeading");
+        const homeLead = document.getElementById("homeLead");
+        const tileClasses = ["tile-teal", "tile-cobalt", "tile-emerald", "tile-purple", "tile-orange"];
+
+        if (!state.homeRagaId) {
+            if (homeHeading) homeHeading.textContent = "Choose a Raga";
+            if (homeLead) {
+                homeLead.textContent = "Pick a raga to see its full graded progression. Empty levels stay hidden.";
+            }
+            const ragas = (state.catalog && state.catalog.ragas) || [];
+            ragas.forEach((raga, idx) => {
+                const count = state.catalogExercises.filter((ex) => !ex.supplementary && ex.ragaId === raga.id).length;
+                appendHomeTile(
+                    tileClasses[idx % tileClasses.length],
+                    "RAGA",
+                    raga.name,
+                    raga.classification || "",
+                    count + " Exercises →",
+                    () => {
+                        state.homeRagaId = raga.id;
+                        renderLevelTiles();
+                        renderBreadcrumbs();
+                        if (backBtn) backBtn.classList.remove("hidden");
+                    }
+                );
             });
-            levelGrid.appendChild(tile);
+            const supplementary = LEVEL_TILES.find((level) => level.levelNum === 9);
+            if (supplementary) {
+                const count = state.catalogExercises.filter((ex) => Number(ex.levelNum) === 9).length;
+                appendHomeTile(
+                    supplementary.tileClass,
+                    supplementary.tag || "SUPPLEMENTARY",
+                    supplementary.title,
+                    supplementary.desc,
+                    count + " Exercises →",
+                    () => {
+                        state.filters.level = "9";
+                        state.filters.raga = "";
+                        if (filterLevel) filterLevel.value = "9";
+                        if (filterRaga) filterRaga.value = "";
+                        renderCatalog();
+                        navigateTo("catalog");
+                    }
+                );
+            }
+            return;
+        }
+
+        const raga = ragaById(state.homeRagaId);
+        if (homeHeading) homeHeading.textContent = (raga ? raga.name : state.homeRagaId) + " Progression";
+        if (homeLead) homeLead.textContent = "Levels with no exercises for this raga are hidden.";
+        const present = [];
+        state.catalogExercises.forEach((ex) => {
+            if (ex.supplementary || ex.ragaId !== state.homeRagaId) return;
+            if (present.indexOf(Number(ex.levelNum)) === -1) present.push(Number(ex.levelNum));
+        });
+        present.sort((a, b) => a - b);
+        present.forEach((levelNum) => {
+            const level = levelMetaForRaga(state.homeRagaId, levelNum);
+            const count = state.catalogExercises.filter((ex) =>
+                !ex.supplementary && ex.ragaId === state.homeRagaId && Number(ex.levelNum) === levelNum
+            ).length;
+            appendHomeTile(
+                level.tileClass,
+                "LEVEL " + String(levelNum).padStart(2, "0"),
+                level.title,
+                level.desc,
+                count + " Exercises →",
+                () => {
+                    state.filters.level = String(levelNum);
+                    state.filters.raga = state.homeRagaId;
+                    if (filterLevel) filterLevel.value = state.filters.level;
+                    if (filterRaga) filterRaga.value = state.filters.raga;
+                    renderCatalog();
+                    navigateTo("catalog");
+                }
+            );
         });
     }
 
@@ -356,6 +470,8 @@
                 "<strong>" + ex.title + "</strong>" +
                 '<span class="catalog-meta">' + (ex.supplementary ? "Supplementary" : ("Level " + ex.levelNum)) + " · " + raga + " · " + ex.focus +
                 (ex.isSpeed ? " · Speed drill" : "") +
+                (ex.origin ? " · " + ex.origin : "") +
+                (ex.source ? " · " + ex.source : "") +
                 (ex.supplementary ? " · Supplementary" : "") + "</span>";
             btn.addEventListener("click", () => launchCatalogPlayalong(rows, ex.id));
             catalogList.appendChild(btn);
@@ -382,7 +498,7 @@
     async function initApp() {
         renderBreadcrumbs();
         try {
-            const res = await fetch("output/catalog.json?v=" + Date.now());
+            const res = await fetch(siteAssetUrl("output/catalog.json") + "?v=" + Date.now());
             if (res.ok) {
                 state.catalog = await res.json();
                 state.catalogExercises = state.catalog.exercises || [];
@@ -432,7 +548,7 @@
     async function loadReadmeMarkdown() {
         if (!readmeContent) return;
         try {
-            const res = await fetch("README.md?v=" + Date.now());
+            const res = await fetch(siteAssetUrl("README.md") + "?v=" + Date.now());
             const md = await res.text();
             readmeContent.innerHTML = renderSimpleMarkdown(md);
         } catch (_) {
@@ -1060,6 +1176,9 @@
             violinGuidance: ex.violinGuidance || {},
             supplementary: Boolean(ex.supplementary),
             beatsPerCycle: ex.beatsPerCycle,
+            variableLineBeats: ex.variableLineBeats || null,
+            origin: ex.origin || "",
+            source: ex.source || "",
             avartanams: notation.map((rawLine, idx) => parseNotationLine(rawLine, idx, notation.length)),
         };
     }
@@ -1115,13 +1234,17 @@
         if (exPatternBadge) exPatternBadge.textContent = (ex.tala || "") + (ex.kala ? " · " + ex.kala : "");
         if (exDescription) {
             const raga = RAGA_CONFIG[ex.ragaId] ? RAGA_CONFIG[ex.ragaId].name : ex.ragaId;
-            exDescription.textContent = raga + (ex.supplementary ? " · Supplementary practice" : "");
+            exDescription.textContent = raga + (ex.supplementary ? " · Supplementary practice" : "") +
+                (ex.origin ? " · " + ex.origin : "") +
+                (ex.source ? " · " + ex.source : "");
         }
         if (exGuidance) {
             const g = ex.violinGuidance || {};
             exGuidance.innerHTML =
                 "<p><strong>Focus:</strong> " + (ex.focus || "Both") +
                 (ex.isSpeed ? " · Speed drill" : "") + "</p>" +
+                (ex.origin ? "<p><strong>Origin:</strong> " + ex.origin + "</p>" : "") +
+                (ex.source ? "<p><strong>Source:</strong> " + ex.source + "</p>" : "") +
                 "<p><strong>Strings &amp; Fingers:</strong> " + (g.stringsAndFingers || "") + "</p>" +
                 "<p><strong>Bow Direction:</strong> " + (g.bowDirection || "") + "</p>" +
                 "<p><strong>Bow Region:</strong> " + (g.bowRegion || "") + "</p>" +
@@ -1588,7 +1711,11 @@
     // 7. EVENT LISTENERS
     // ==========================================================================
     if (backBtn) backBtn.addEventListener("click", handleBackNavigation);
-    if (homeBrandBtn) homeBrandBtn.addEventListener("click", () => navigateTo("home"));
+    if (homeBrandBtn) homeBrandBtn.addEventListener("click", () => {
+        state.homeRagaId = "";
+        renderLevelTiles();
+        navigateTo("home");
+    });
     if (aboutNavBtn) {
         aboutNavBtn.addEventListener("click", () => {
             if (state.currentView === "about") {

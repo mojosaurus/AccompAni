@@ -2,7 +2,7 @@
 
 > The 14 standard Sarali Varisai in Mayamalavagowla.
 
-- **Total Exercises:** 14
+- **Total Exercises:** 28
 
 ---
 
@@ -288,6 +288,326 @@ M  P  D  P  | M  G  | R  S  ||
 - **Bow Direction:** Separate ⊓ / ∨ with clean bow recovery on P , | P , and D D P , | M M | P ,.
 - **Bow Region:** Middle-to-upper half; full bow on sustained P and Ṡ.
 - **Articulation:** Clear janta impulse on DD and MM; balanced resolution down to S.
+
+```text
+S  R  G  M  | P  ,  | P  ,  ||
+D  D  P  ,  | M  M  | P  ,  ||
+D  N  Ṡ  ,  | Ṡ  N  | D  P  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #01 — Pure Ascent & Descent
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Sa string: S(0) R2(1) G3(2) M1(3, touching G3). Pa string: P(0) D2(1) N3(2) Ṡ(3, touching N3). Keep the 2–3 half-step tight on both strings.
+- **Bow Direction:** 1st speed: 1 bow per swara (⊓ ∨). 2nd speed: 2 notes per bow or crisp detached strokes. 3rd speed: 4 notes per bow.
+- **Bow Region:** Middle half at 1st speed; compact center third at 2nd–3rd speed.
+- **Articulation:** Even, plain swaras; clean crossing between M1(3) and open P(0).
+
+```text
+S  R  G  M  | P  D  | N  Ṡ  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #02 — R2 & N3 Neighbor Alternation
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Repeats S(0)–R2(1) on Sa string and Ṡ(3)–N3(2) on Pa string. Lift 3rd finger cleanly from Ṡ to N3 while keeping 2nd finger anchored on N3.
+- **Bow Direction:** Separate ⊓ / ∨ per beat in 1st speed; keep bow changes smooth during the repeated neighbor pairs.
+- **Bow Region:** Middle third of the bow.
+- **Articulation:** Crisp finger articulation on R2(1) and Ṡ(3) without sliding.
+
+```text
+S  R  S  R  | S  R  | G  M  ||
+S  R  G  M  | P  D  | N  Ṡ  ||
+Ṡ  N  Ṡ  N  | Ṡ  N  | D  P  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #03 — Three-Note Grouping (S R G / Ṡ N D)
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** 3-note cells across a 4-beat laghu: S(0)–R2(1)–G3(2) on Sa string and Ṡ(3)–N3(2)–D2(1) on Pa string. Watch the whole-step spacing between 1st and 2nd fingers.
+- **Bow Direction:** Separate ⊓ / ∨; avoid accidentally accenting the first note of the 3-note group against the 4-beat tala pulse.
+- **Bow Region:** Middle third of the bow.
+- **Articulation:** Even finger weight; plain, luminous G3.
+
+```text
+S  R  G  S  | R  G  | S  R  ||
+S  R  G  M  | P  D  | N  Ṡ  ||
+Ṡ  N  D  Ṡ  | N  D  | Ṡ  N  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #04 — Full Tetrachord Repeat (S R G M / Ṡ N D P)
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Repeats the entire Sa-string tetrachord (0–1–2–3) and Pa-string tetrachord (3–2–1–0). Reinforces identical left-hand geometry on both strings.
+- **Bow Direction:** Separate ⊓ / ∨ in 1st speed; try 4-note slurs per tetrachord as a secondary bowing drill.
+- **Bow Region:** Middle half of the bow.
+- **Articulation:** Clean release from M1(3) back to open S(0) and from P(0) back to Ṡ(3).
+
+```text
+S  R  G  M  | S  R  | G  M  ||
+S  R  G  M  | P  D  | N  Ṡ  ||
+Ṡ  N  D  P  | Ṡ  N  | D  P  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #05 — Panchama & Madhyama Karvai
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Crosses M1(3) to sustained open P(0) in ascent, and P(0) to sustained M1(3) in descent, then resets cleanly to S(0) or Ṡ(3).
+- **Bow Direction:** Slow the bow down to half speed on the 2-beat karvais (P , and M ,) so you do not run out of bow before the next stroke.
+- **Bow Region:** Middle half; budget bow length evenly across single notes and 2-beat holds.
+- **Articulation:** Steady, resonant karvai on P and M1 (both key nyasa swaras of Shankarabharanam).
+
+```text
+S  R  G  M  | P  ,  | S  R  ||
+S  R  G  M  | P  D  | N  Ṡ  ||
+Ṡ  N  D  P  | M  ,  | Ṡ  N  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #06 — D2 & G3 Return Leap
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Climbs to D2(1 on Pa) then leaps back to open S(0); descends to G3(2 on Sa) then leaps up to Ṡ(3 on Pa). Prepare Ṡ(3) directly on the Pa string without fumbling.
+- **Bow Direction:** Separate ⊓ / ∨; anticipate the string crossing on the leaps D2→S and G3→Ṡ.
+- **Bow Region:** Middle third of the bow.
+- **Articulation:** Clean, silent string crossings on the sixth leaps (D2→S and G3→Ṡ).
+
+```text
+S  R  G  M  | P  D  | S  R  ||
+S  R  G  M  | P  D  | N  Ṡ  ||
+Ṡ  N  D  P  | M  G  | Ṡ  N  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #07 — N3 & R2 Karvai Ceiling
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Reaches N3(2 on Pa) and holds for 2 beats before resetting to S(0); descends to R2(1 on Sa) and holds before resetting to Ṡ(3).
+- **Bow Direction:** Control bow speed on the 2-beat N3 and R2 holds; avoid rushing the release.
+- **Bow Region:** Middle half of the bow.
+- **Articulation:** Keep N3 pure and bright (leading-tone tension toward Ṡ) and R2 firmly centered.
+
+```text
+S  R  G  M  | P  D  | N  ,  ||
+S  R  G  M  | P  D  | N  Ṡ  ||
+Ṡ  N  D  P  | M  G  | R  ,  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #08 — Arch Turnaround (P M G R / M P D N)
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Reverses direction smoothly at open P(0) on the way up and at M1(3) on the way down. Keep 3rd finger hovered over M1 when playing open P.
+- **Bow Direction:** Separate ⊓ / ∨; keep the bow changes seamless across the M↔P turnaround.
+- **Bow Region:** Middle third of the bow.
+- **Articulation:** Even legato flow through both direction changes.
+
+```text
+S  R  G  M  | P  M  | G  R  ||
+S  R  G  M  | P  D  | N  Ṡ  ||
+Ṡ  N  D  P  | M  P  | D  N  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #09 — Vakra Turnaround (P M D P / M P G M)
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Introduces M1(3 on Sa)→D2(1 on Pa) and P(0)→G3(2 on Sa) cross-string skips. Place D2(1) on Pa cleanly while releasing M1(3) on Sa.
+- **Bow Direction:** Separate ⊓ / ∨; smooth wrist pivot on M→D and P→G.
+- **Bow Region:** Middle third of the bow.
+- **Articulation:** Accurate intonation on the M–D and P–G turns without touching open strings unintentionally.
+
+```text
+S  R  G  M  | P  M  | D  P  ||
+S  R  G  M  | P  D  | N  Ṡ  ||
+Ṡ  N  D  P  | M  P  | G  M  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #10 — Long Panchama Karvai & Cadential Descent
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Centers on open P(0) with a full 8-beat sustained hold in line 2, followed by the classic Shankarabharanam phrase G M P D N D P M | G M P G M G R S.
+- **Bow Direction:** Use a single slow full-bow Down-bow for P , , , (4 beats) and a matching Up-bow for P , , , (4 beats).
+- **Bow Region:** Whole bow on the 4-beat karvais; middle half on the moving lines.
+- **Articulation:** Even, singing bow sustain on P; gentle plain G3 in the closing cadence.
+
+```text
+S  R  G  M  | P  ,  | G  M  ||
+P  ,  ,  ,  | P  ,  | ,  ,  ||
+G  M  P  D  | N  D  | P  M  ||
+G  M  P  G  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #11 — Descending Karvais from Tara Sa
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Starts directly on Ṡ(3 on Pa) — place 1st, 2nd, and 3rd fingers together on the Pa string before drawing the first bow so Ṡ speaks in tune immediately.
+- **Bow Direction:** Allocate slightly slower bow speed to each 2-beat karvai (Ṡ , | N , | D , | P ,) and brisker strokes to the single beats.
+- **Bow Region:** Middle half of the bow.
+- **Articulation:** Calm, stately descent; match the karvai tone across Ṡ, N3, D2, and open P.
+
+```text
+Ṡ  ,  N  D  | N  ,  | D  P  ||
+D  ,  P  M  | P  ,  | P  ,  ||
+G  M  P  D  | N  D  | P  M  ||
+G  M  P  G  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #12 — Janta Preview (ṠṠ N D / N N D P / D D P M)
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Introduces repeated notes (ṠṠ, NN, DD) on the Pa string before Level 2 Janta Varisai. Keep the finger firmly planted while articulating the second note cleanly.
+- **Bow Direction:** Separate ⊓ / ∨ on the repeated notes so each attack is crisp and equal.
+- **Bow Region:** Middle third of the bow.
+- **Articulation:** Clear detached articulation on the doubled notes, flowing smoothly into the closing phrase.
+
+```text
+Ṡ  Ṡ  N  D  | N  N  | D  P  ||
+D  D  P  M  | P  ,  | P  ,  ||
+G  M  P  D  | N  D  | P  M  ||
+G  M  P  G  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #13 — Zigzag Ornamented Phrasing (G, P, D Focus)
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Hovers around G3(2), open P(0), and D2(1) with neighbor turns (G R G, P M P, D P D). Keep the 2–3 half-step G3–M1 and N3–Ṡ clean.
+- **Bow Direction:** Separate ⊓ / ∨ at 1st speed; try slurring each 3-note turn (P M P) once intonation is secure.
+- **Bow Region:** Middle half of the bow.
+- **Articulation:** Balanced bow weight on the karvais on G3 and D2.
+
+```text
+S  R  G  R  | G  ,  | G  M  ||
+P  M  P  ,  | D  P  | D  ,  ||
+M  P  D  P  | D  N  | D  P  ||
+M  P  D  P  | M  G  | R  S  ||
+```
+
+---
+
+## Sarali Varisai #14 — Sarali Capstone (P/Ṡ Karvai & D/M Janta)
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Origin:** Traditional
+- **Source:** Purandara Dasa standard Carnatic Sarali Varisai corpus
+- **Strings & Fingers:** Combines sustained P(0) and Ṡ(3) with repeated D2(1) and M1(3) pairs, closing with a full descending Shankarabharanam scale.
+- **Bow Direction:** Separate ⊓ / ∨; pace the 2-beat holds on P and Ṡ so the doubled D D and M M feel crisp and unhurried.
+- **Bow Region:** Middle half of the bow.
+- **Articulation:** Full, confident tone across the entire octave [S..Ṡ].
 
 ```text
 S  R  G  M  | P  ,  | P  ,  ||

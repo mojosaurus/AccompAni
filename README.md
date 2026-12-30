@@ -21,32 +21,35 @@ There is no open Tara Sa string. `Ṡ` is the 3rd finger on the Madhya Pa string
 
 ## Graded Curriculum
 
-The app ships a 62-exercise curriculum in nine levels of increasing complexity:
+The app ships a 126-exercise graded curriculum. Choose a raga on the home screen to see that raga’s full progression; levels with no exercises for the chosen raga stay hidden.
 
-0. Open strings and bow basics
+Mayamalavagowla and the janya ragas keep their existing graded sets. Shankarabharanam uses a dedicated 71-exercise curriculum in `data/curricula/shankarabharanam.json`, covering:
+
+0. Finger placement and intonation
 1. Sarali Varisai
 2. Janta Varisai
 3. Mandra and melsthayi extensions
 4. Dhatu Varisai
-5. Sapta Tala Alankarams
-6. Grammar-strict janya ragas (Mohanam, Hamsadhwani, Malahari, Bilahari)
-7. Early gamaka and phrasing
+5. Alankaram
+7. Gamaka and phrasing
 8. Speed building
 
-Each exercise shows its focus (**Bowing**, **Fingering**, or **Both**), whether it is a speed drill, and its fingering, bowing, and articulation guidance. The catalog can be filtered by level, raga, focus, and speed drill. The speed-building method is included in the app.
+Each exercise shows its focus (**Bowing**, **Fingering**, or **Both**), whether it is a speed drill, whether it is traditional or newly composed, its source when given, and its fingering, bowing, and articulation guidance. The catalog can be filtered by level, raga, focus, and speed drill. The speed-building method is included in the app.
 
-The six ragas are Mayamalavagowla, Shankarabharanam, Mohanam, Hamsadhwani, Malahari, and Bilahari. Playback uses each raga’s own swarasthanas, including Bilahari’s bhashanga `N₂`, plus mandra and tara octaves, karvai sustains, the different talas, slurs, and 2nd/3rd/4th-speed groups.
+The six ragas are Mayamalavagowla, Shankarabharanam, Mohanam, Hamsadhwani, Malahari, and Bilahari. Playback uses each raga’s own swarasthanas, including Bilahari’s bhashanga `N₂`, plus mandra and tara octaves, karvai sustains, Adi and the other talas in the Shankarabharanam set (Jhampa, Dhruva, Ata, Sankirna Eka, Misra Chapu), mixed speeds within an exercise, variable-length yati lines, slurs, and 2nd/3rd/4th-speed groups.
+
+Additional ragas can be added later by dropping another catalog-schema file into `data/curricula/`.
 
 ## Supplementary Practice
 
-The earlier generated modules remain available as **supplementary practice**:
+The earlier generated modules remain available as **supplementary practice** for Mayamalavagowla, Mohanam, Hamsadhwani, Malahari, and Bilahari:
 
 - Stepwise motifs (formerly labeled Alankara Varisai; true Sapta Tala Alankarams are Level 5)
 - Cumulative sthayi extensions
 - Bowing and kala drills, with compact 2nd-speed groups such as `SR GM PD NṠ`
 - Single-skip motifs
 
-These supplementary sets are generated for every raga the generator can run. Ascending lines follow arohanam; descending lines follow avarohanam. Generated phrases are checked so they do not introduce foreign swaras, illegal ascent notes, or broken tala counts.
+Shankarabharanam no longer ships those generated supplementary drills; the dedicated curriculum supersedes them. Regeneration skips supplementary books for any raga that has a file in `data/curricula/`. Ascending lines follow arohanam; descending lines follow avarohanam. Generated phrases are checked so they do not introduce foreign swaras, illegal ascent notes, or broken tala counts.
 
 ## Playalong Features
 
@@ -63,4 +66,6 @@ node tests/test_notation.mjs
 uv run main.py
 ```
 
-The tests check every curriculum exercise for allowed swaras, directional and bhashanga rules (including across avartanam boundaries), tala counts, and endings on madhya Sa. They also regenerate supplementary output for all six ragas and confirm that compact 2nd-speed groups occupy one akshara per pair.
+The tests check every curriculum exercise for allowed swaras, directional and bhashanga rules (including across avartanam boundaries), tala counts, and variable-length yati lines. Other ragas still end on madhya Sa; Shankarabharanam keeps the approved endings, including the Level 0 Pa placement drill. They also confirm that regenerating output does not restore Shankarabharanam supplementary drills, and that compact 2nd-speed groups occupy one akshara per pair.
+
+GitHub Pages serves the app from a project subpath such as `/AccompAni/`. Asset URLs are resolved relative to that folder, including when the trailing slash is missing.
