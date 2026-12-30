@@ -7,7 +7,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <title>Project AccompAni — Carnatic Violin Practice Companion</title>
-    <link rel="stylesheet" href="static/styles.css?v=10" />
+    <link rel="stylesheet" href="static/styles.css?v=15" />
 </head>
 
 <body>
@@ -36,125 +36,89 @@
 
     <!-- SINGLE-PAGE METRO VIEWPORT -->
     <main class="spa-viewport" id="spaViewport">
-        <!-- STEP 1: HOME SCREEN (Select Practice Level) -->
+        <!-- HOME: GRADED CURRICULUM -->
         <section id="view-home" class="metro-view active-view" aria-labelledby="homeHeading">
             <div class="view-container">
                 <div class="view-hero">
-                    <span class="kicker">STEP 01 · CARNATIC VIOLIN ABHYASA GANAM</span>
-                    <h1 id="homeHeading">Select Practice Level</h1>
-                    <p>Progressive, grammatically strict violin training—mastering bowing, fingering, and kala step by
-                        step.</p>
+                    <span class="kicker">CARNATIC VIOLIN · .S – .P – S – P</span>
+                    <h1 id="homeHeading">Graded Practice Curriculum</h1>
+                    <p>Sixty-two grammar-checked exercises in increasing complexity, plus the earlier generated drills as
+                        supplementary practice. Tuning is Mandra Sa, Mandra Pa, Madhya Sa, Madhya Pa.</p>
                 </div>
-
-                <div class="metro-grid grid-2">
-                    <button type="button" class="metro-tile tile-teal" data-select-level="sarali">
-                        <div class="tile-top">
-                            <span class="tile-tag">LEVEL 01 · ACTIVE</span>
-                            <span class="tile-arrow">→</span>
-                        </div>
-                        <div class="tile-body">
-                            <h2>Sarali Varisai</h2>
-                            <p class="tile-italic">Svarāvali</p>
-                            <p class="tile-desc">
-                                Foundational 1-octave scale grammar (S to Ṡ), finger independence, bow divisions, and
-                                speed control.
-                            </p>
-                        </div>
-                        <div class="tile-footer">Select Ragam &amp; Modules →</div>
-                    </button>
-
-                    <div class="metro-tile tile-locked" aria-disabled="true">
-                        <div class="tile-top">
-                            <span class="tile-tag">LEVEL 02 · LOCKED</span>
-                            <span class="tile-badge-soon">Coming Soon</span>
-                        </div>
-                        <div class="tile-body">
-                            <h2>Janta Varisai</h2>
-                            <p class="tile-italic">Janta Svarāvali</p>
-                            <p class="tile-desc">
-                                Paired-note finger agility, gamaka preparation, and double-stroke bow articulation.
-                            </p>
-                        </div>
-                        <div class="tile-footer">Unlocks after Sarali Varisai</div>
-                    </div>
+                <div class="home-actions">
+                    <button type="button" class="btn-secondary" id="openCatalogBtn">Browse &amp; Filter All Exercises</button>
+                    <button type="button" class="btn-secondary" id="openMethodBtn">Speed-Building Method</button>
+                    <button type="button" class="btn-secondary" id="openRagaBtn">Raga Grammar Reference</button>
                 </div>
+                <div id="levelGrid" class="metro-grid grid-2"></div>
             </div>
         </section>
 
-        <!-- STEP 2: RAGAM SELECTION -->
-        <section id="view-ragam" class="metro-view" aria-labelledby="ragamHeading">
+        <!-- CATALOG WITH FILTERS -->
+        <section id="view-catalog" class="metro-view" aria-labelledby="catalogHeading">
             <div class="view-container">
                 <div class="view-hero">
-                    <span class="kicker">STEP 02 · MELAKARTA &amp; JANYA SCALE</span>
-                    <h1 id="ragamHeading">Select Ragam</h1>
-                    <p>Choose the melodic scale container that governs your left-hand finger frame and swara rules.</p>
+                    <span class="kicker">FILTER BY LEVEL, RAGA, AND FOCUS</span>
+                    <h1 id="catalogHeading">Exercise Catalog</h1>
+                    <p>Each exercise shows Bowing, Fingering, or Both, and whether it is a speed drill.</p>
                 </div>
-
-                <div class="metro-grid grid-3">
-                    <button type="button" class="metro-tile tile-emerald" data-select-ragam="shankarabharanam">
-                        <div class="tile-top">
-                            <span class="tile-tag">29TH MELAKARTA · DEFAULT</span>
-                            <span class="tile-arrow">→</span>
-                        </div>
-                        <div class="tile-body">
-                            <h2>Shankarabharanam</h2>
-                            <p class="tile-italic">Dheerasankarabharanam</p>
-                            <p class="tile-scale">S &nbsp; R2 &nbsp; G3 &nbsp; M1 &nbsp; P &nbsp; D2 &nbsp; N3 &nbsp; Ṡ
-                            </p>
-                            <p class="tile-desc">
-                                Standard beginner Carnatic violin raga aligned with open Pa and Sa strings.
-                            </p>
-                        </div>
-                        <div class="tile-footer">Choose Exercise Focus →</div>
-                    </button>
-
-                    <div class="metro-tile tile-locked" aria-disabled="true">
-                        <div class="tile-top">
-                            <span class="tile-tag">15TH MELAKARTA</span>
-                            <span class="tile-badge-soon">Coming Soon</span>
-                        </div>
-                        <div class="tile-body">
-                            <h2>Mayamalavagowla</h2>
-                            <p class="tile-italic">Māyāmāḷavagauḷa</p>
-                            <p class="tile-scale">S &nbsp; R1 &nbsp; G3 &nbsp; M1 &nbsp; P &nbsp; D1 &nbsp; N3 &nbsp; Ṡ
-                            </p>
-                            <p class="tile-desc">
-                                Traditional vocal Sarali raga featuring semitone R1 and D1 finger placements.
-                            </p>
-                        </div>
-                        <div class="tile-footer">In Development</div>
-                    </div>
-
-                    <div class="metro-tile tile-locked" aria-disabled="true">
-                        <div class="tile-top">
-                            <span class="tile-tag">28TH MELAKARTA JANYA</span>
-                            <span class="tile-badge-soon">Coming Soon</span>
-                        </div>
-                        <div class="tile-body">
-                            <h2>Mohanam</h2>
-                            <p class="tile-italic">Audava Pentatonic</p>
-                            <p class="tile-scale">S &nbsp; R2 &nbsp; G3 &nbsp; P &nbsp; D2 &nbsp; Ṡ</p>
-                            <p class="tile-desc">
-                                Five-note pentatonic scale omitting Madhyamam and Nishadam.
-                            </p>
-                        </div>
-                        <div class="tile-footer">In Development</div>
-                    </div>
+                <div class="filter-bar" id="filterBar">
+                    <label>Level
+                        <select id="filterLevel" aria-label="Filter by level"></select>
+                    </label>
+                    <label>Raga
+                        <select id="filterRaga" aria-label="Filter by raga"></select>
+                    </label>
+                    <label>Focus
+                        <select id="filterFocus" aria-label="Filter by focus">
+                            <option value="">All focuses</option>
+                            <option value="Bowing">Bowing</option>
+                            <option value="Fingering">Fingering</option>
+                            <option value="Both">Both</option>
+                        </select>
+                    </label>
+                    <label>Speed
+                        <select id="filterSpeed" aria-label="Filter by speed drill">
+                            <option value="">All exercises</option>
+                            <option value="speed">Speed drills</option>
+                            <option value="regular">Not a speed drill</option>
+                        </select>
+                    </label>
                 </div>
+                <p id="catalogCount" class="catalog-count"></p>
+                <div id="catalogList" class="catalog-list"></div>
             </div>
         </section>
 
-        <!-- STEP 3: EXERCISE FOCUS (4 Progressive Modules) -->
-        <section id="view-modules" class="metro-view" aria-labelledby="modulesHeading">
+        <!-- SPEED METHOD -->
+        <section id="view-method" class="metro-view" aria-labelledby="methodHeading">
             <div class="view-container">
                 <div class="view-hero">
-                    <span class="kicker" id="modulesKicker">STEP 03 · SARALI VARISAI · SHANKARABHARANAM</span>
-                    <h1 id="modulesHeading">Choose Exercise Focus</h1>
-                    <p>Select a module in order of increasing bowing and fingering complexity.</p>
+                    <span class="kicker">TRI-KALA PRACTICE</span>
+                    <h1 id="methodHeading">Speed-Building Method</h1>
+                    <p>Keep one tala pulse, double the swaras, and shrink the bow as speed rises.</p>
                 </div>
-
-                <div id="modulesGrid" class="metro-grid grid-2"></div>
+                <ol id="methodList" class="method-list"></ol>
             </div>
+        </section>
+
+        <!-- RAGA REFERENCE -->
+        <section id="view-ragas" class="metro-view" aria-labelledby="ragaHeading">
+            <div class="view-container">
+                <div class="view-hero">
+                    <span class="kicker">SIX RAGAS · SA–PA–SA–PA FINGERING</span>
+                    <h1 id="ragaHeading">Raga Grammar Reference</h1>
+                    <p>Ṡ is the 3rd finger on the Madhya Pa string. Melsthayi notes above Ṡ shift further up that string.</p>
+                </div>
+                <div id="ragaGrid" class="raga-grid"></div>
+            </div>
+        </section>
+
+        <!-- Kept so older navigation helpers still resolve if referenced -->
+        <section id="view-ragam" class="metro-view hidden" aria-hidden="true"></section>
+        <section id="view-modules" class="metro-view hidden" aria-hidden="true">
+            <div id="modulesGrid"></div>
+            <span id="modulesKicker"></span>
         </section>
 
         <!-- STEP 4: PLAYALONG STAGE (Left = JUST THE NOTES, Right = Header + Explainer + Controls) -->
@@ -193,6 +157,7 @@
                             <p id="exDescription" class="explainer-desc">
                                 Preparing exercise notation...
                             </p>
+                            <div id="exGuidance" class="explainer-guidance"></div>
                         </div>
                         <div class="explainer-status">
                             <div class="status-pill">
@@ -340,7 +305,8 @@
         </div>
     </div>
 
-    <script src="static/app.js?v=10"></script>
+    <script src="static/notation.js?v=14"></script>
+    <script src="static/app.js?v=14"></script>
 </body>
 
 </html>

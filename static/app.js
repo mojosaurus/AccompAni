@@ -13,48 +13,17 @@
     const SILENT_WAV_DATA_URI =
         "data:audio/wav;base64,UklGRuwAAABXQVZFZm10IBAAAAABAAEAIlYAAESsAAACABAAZGF0YcgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==";
 
-    // Exhaustive & curated module catalog for Sarali Varisai
-    const DEFAULT_MODULES = [
-        {
-            id: "bounded_motifs",
-            number: "01",
-            title: "Bounded Motifs",
-            carnatic_name: "Alankara Varisai",
-            description: "All 3 exhaustive pure-stepwise 4-note motifs shifting strictly within S to \u1E60 with zero octave wrapping.",
-            tileClass: "tile-teal",
-            exercise_count: 3,
-            files: { shankarabharanam: "output/bounded_motifs.md" },
-        },
-        {
-            id: "cumulative_ceilings",
-            number: "02",
-            title: "Cumulative Ceilings",
-            carnatic_name: "Sarali Sthayi Extensions",
-            description: "Progressive range expansions (S\u2192M, S\u2192P, S\u2192D, S\u2192N, S\u2192\u1E60) anchored back to Shadjam.",
-            tileClass: "tile-cobalt",
-            exercise_count: 6,
-            files: { shankarabharanam: "output/cumulative_ceilings.md" },
-        },
-        {
-            id: "bowing_and_kala",
-            number: "03",
-            title: "Bowing & Kala",
-            carnatic_name: "Sanchara Bowing & Tri-Kala",
-            description: "Separate bows (\u2293 / \u2228), 2-note Jodi slurs, 4-note Anga slurs across bar lines, and 2nd-speed Dvitiya Kala.",
-            tileClass: "tile-purple",
-            exercise_count: 7,
-            files: { shankarabharanam: "output/bowing_and_kala.md" },
-        },
-        {
-            id: "bounded_thirds",
-            number: "04",
-            title: "Bounded Thirds",
-            carnatic_name: "Entry-Level Dhatu Varisai",
-            description: "All 20 exhaustive single-skip 4-note motifs (leap \u2264 2) strictly bounded between S and \u1E60.",
-            tileClass: "tile-orange",
-            exercise_count: 20,
-            files: { shankarabharanam: "output/bounded_thirds.md" },
-        },
+    const LEVEL_TILES = [
+        { levelNum: 0, title: "Open Strings & Bow Basics", desc: "Karvai, four-string crossing, and first-position placement.", tileClass: "tile-teal" },
+        { levelNum: 1, title: "Sarali Varisai", desc: "The 14 standard Sarali Varisai in Mayamalavagowla.", tileClass: "tile-cobalt" },
+        { levelNum: 2, title: "Janta Varisai", desc: "Doubled-note sphuritam drills, including karvai variants.", tileClass: "tile-emerald" },
+        { levelNum: 3, title: "Sthayi Extensions", desc: "Mandra and melsthayi work on Sa–Pa–Sa–Pa.", tileClass: "tile-purple" },
+        { levelNum: 4, title: "Dhatu Varisai", desc: "Skips, zigzags, and string-crossing pivots.", tileClass: "tile-orange" },
+        { levelNum: 5, title: "Sapta Tala Alankarams", desc: "Eka, Rupaka, Triputa, and Matya alankarams.", tileClass: "tile-teal" },
+        { levelNum: 6, title: "Janya Ragas", desc: "Mohanam, Hamsadhwani, Malahari, and Bilahari.", tileClass: "tile-cobalt" },
+        { levelNum: 7, title: "Gamaka & Phrasing", desc: "Jaru, kampita, and slurred sanchara.", tileClass: "tile-emerald" },
+        { levelNum: 8, title: "Speed Building", desc: "Tri-kala ladders and agility drills.", tileClass: "tile-purple" },
+        { levelNum: 9, title: "Supplementary Practice", desc: "Earlier generated motifs, ceilings, bowing, and skip drills.", tileClass: "tile-orange", tag: "SUPPLEMENTARY" },
     ];
 
     // 12 Chromatic Shrutis (C4..B4 for swaras; Tambura drones one octave lower C3..B3)
@@ -77,18 +46,29 @@
     const UP_BOW = "\u2228";
 
     const RAGA_CONFIG = {
+        mayamalavagowla: {
+            name: "Mayamalavagowla",
+            ratios: { S: 1.0, R: 16 / 15, G: 5 / 4, M: 4 / 3, P: 3 / 2, D: 8 / 5, N: 15 / 8 },
+        },
         shankarabharanam: {
             name: "Shankarabharanam",
-            ratios: {
-                S: 1.0,
-                R: 9 / 8,
-                G: 5 / 4,
-                M: 4 / 3,
-                P: 3 / 2,
-                D: 5 / 3,
-                N: 15 / 8,
-                "\u1E60": 2.0,
-            },
+            ratios: { S: 1.0, R: 9 / 8, G: 5 / 4, M: 4 / 3, P: 3 / 2, D: 5 / 3, N: 15 / 8 },
+        },
+        mohanam: {
+            name: "Mohanam",
+            ratios: { S: 1.0, R: 9 / 8, G: 5 / 4, P: 3 / 2, D: 5 / 3 },
+        },
+        hamsadhwani: {
+            name: "Hamsadhwani",
+            ratios: { S: 1.0, R: 9 / 8, G: 5 / 4, P: 3 / 2, N: 15 / 8 },
+        },
+        malahari: {
+            name: "Malahari",
+            ratios: { S: 1.0, R: 16 / 15, G: 5 / 4, M: 4 / 3, P: 3 / 2, D: 8 / 5 },
+        },
+        bilahari: {
+            name: "Bilahari",
+            ratios: { S: 1.0, R: 9 / 8, G: 5 / 4, M: 4 / 3, P: 3 / 2, D: 5 / 3, N: 15 / 8, N2: 9 / 5 },
         },
     };
 
@@ -99,9 +79,12 @@
         currentView: "home",
         previousView: "home",
         selectedLevel: "sarali",
-        selectedRagam: "shankarabharanam",
+        selectedRagam: "mayamalavagowla",
         selectedModule: null,
-        modules: DEFAULT_MODULES,
+        modules: [],
+        catalog: null,
+        catalogExercises: [],
+        filters: { level: "", raga: "", focus: "", speed: "" },
 
         exercises: [],
         currentExerciseIdx: 0,
@@ -154,6 +137,19 @@
     const modulesKicker = document.getElementById("modulesKicker");
     const modulesGrid = document.getElementById("modulesGrid");
     const readmeContent = document.getElementById("readmeContent");
+    const levelGrid = document.getElementById("levelGrid");
+    const catalogList = document.getElementById("catalogList");
+    const catalogCount = document.getElementById("catalogCount");
+    const filterLevel = document.getElementById("filterLevel");
+    const filterRaga = document.getElementById("filterRaga");
+    const filterFocus = document.getElementById("filterFocus");
+    const filterSpeed = document.getElementById("filterSpeed");
+    const methodList = document.getElementById("methodList");
+    const ragaGrid = document.getElementById("ragaGrid");
+    const exGuidance = document.getElementById("exGuidance");
+    const openCatalogBtn = document.getElementById("openCatalogBtn");
+    const openMethodBtn = document.getElementById("openMethodBtn");
+    const openRagaBtn = document.getElementById("openRagaBtn");
 
     const playalongSidebar = document.getElementById("playalongSidebar");
     const mobilePlayBtn = document.getElementById("mobilePlayBtn");
@@ -250,10 +246,8 @@
         if (state.currentView === "about") {
             navigateTo(state.previousView || "home");
         } else if (state.currentView === "playalong") {
-            navigateTo("modules");
-        } else if (state.currentView === "modules") {
-            navigateTo("ragam");
-        } else if (state.currentView === "ragam") {
+            navigateTo("catalog");
+        } else if (state.currentView !== "home") {
             navigateTo("home");
         }
     }
@@ -261,21 +255,17 @@
     function renderBreadcrumbs() {
         if (!breadcrumbNav) return;
         const items = [{ label: "Home", view: "home" }];
-        const ragaObj = RAGA_CONFIG[state.selectedRagam];
-        const ragaLabel = ragaObj ? ragaObj.name : "Shankarabharanam";
-
         if (state.currentView === "about") {
             items.push({ label: "About", view: null });
-        } else {
-            if (["ragam", "modules", "playalong"].includes(state.currentView)) {
-                items.push({ label: "Sarali Varisai", view: "ragam" });
-            }
-            if (["modules", "playalong"].includes(state.currentView)) {
-                items.push({ label: ragaLabel, view: "modules" });
-            }
-            if (state.currentView === "playalong" && state.selectedModule) {
-                items.push({ label: state.selectedModule.title, view: null });
-            }
+        } else if (state.currentView === "catalog") {
+            items.push({ label: "Catalog", view: null });
+        } else if (state.currentView === "method") {
+            items.push({ label: "Speed Method", view: null });
+        } else if (state.currentView === "ragas") {
+            items.push({ label: "Raga Reference", view: null });
+        } else if (state.currentView === "playalong") {
+            items.push({ label: "Catalog", view: "catalog" });
+            if (state.selectedModule) items.push({ label: state.selectedModule.title, view: null });
         }
 
         breadcrumbNav.innerHTML = "";
@@ -305,31 +295,107 @@
     // ==========================================================================
     // 2. MANIFEST & README LOADER
     // ==========================================================================
-    async function initApp() {
-        renderModuleTiles(state.modules);
-        renderBreadcrumbs();
+    function renderLevelTiles() {
+        if (!levelGrid) return;
+        levelGrid.innerHTML = "";
+        LEVEL_TILES.forEach((level) => {
+            const count = state.catalogExercises.filter((ex) => Number(ex.levelNum) === level.levelNum).length;
+            const tile = document.createElement("button");
+            tile.type = "button";
+            tile.className = "metro-tile " + level.tileClass;
+            tile.innerHTML =
+                '<div class="tile-top"><span class="tile-tag">' +
+                (level.tag || ("LEVEL " + String(level.levelNum).padStart(2, "0"))) +
+                '</span><span class="tile-arrow">→</span></div>' +
+                '<div class="tile-body"><h2>' + level.title + "</h2><p class=\"tile-desc\">" + level.desc +
+                "</p></div><div class=\"tile-footer\">" + count + " Exercises →</div>";
+            tile.addEventListener("click", () => {
+                state.filters.level = String(level.levelNum);
+                if (filterLevel) filterLevel.value = state.filters.level;
+                renderCatalog();
+                navigateTo("catalog");
+            });
+            levelGrid.appendChild(tile);
+        });
+    }
 
+    function fillFilterOptions() {
+        if (filterLevel) {
+            filterLevel.innerHTML = '<option value="">All levels</option>' +
+                LEVEL_TILES.map((l) => '<option value="' + l.levelNum + '">' + (l.levelNum === 9 ? "Supplementary Practice" : ("Level " + l.levelNum + " · " + l.title)) + "</option>").join("");
+        }
+        if (filterRaga) {
+            const ragas = (state.catalog && state.catalog.ragas) || [];
+            filterRaga.innerHTML = '<option value="">All ragas</option>' +
+                ragas.map((r) => '<option value="' + r.id + '">' + r.name + "</option>").join("");
+        }
+    }
+
+    function filteredCatalog() {
+        return state.catalogExercises.filter((ex) => {
+            if (state.filters.level !== "" && String(ex.levelNum) !== String(state.filters.level)) return false;
+            if (state.filters.raga && ex.ragaId !== state.filters.raga) return false;
+            if (state.filters.focus && ex.focus !== state.filters.focus) return false;
+            if (state.filters.speed === "speed" && !ex.isSpeed) return false;
+            if (state.filters.speed === "regular" && ex.isSpeed) return false;
+            return true;
+        });
+    }
+
+    function renderCatalog() {
+        if (!catalogList) return;
+        const rows = filteredCatalog();
+        if (catalogCount) catalogCount.textContent = rows.length + " exercise" + (rows.length === 1 ? "" : "s");
+        catalogList.innerHTML = "";
+        rows.forEach((ex) => {
+            const btn = document.createElement("button");
+            btn.type = "button";
+            btn.className = "catalog-item";
+            const raga = RAGA_CONFIG[ex.ragaId] ? RAGA_CONFIG[ex.ragaId].name : ex.ragaId;
+            btn.innerHTML =
+                "<strong>" + ex.title + "</strong>" +
+                '<span class="catalog-meta">' + (ex.supplementary ? "Supplementary" : ("Level " + ex.levelNum)) + " · " + raga + " · " + ex.focus +
+                (ex.isSpeed ? " · Speed drill" : "") +
+                (ex.supplementary ? " · Supplementary" : "") + "</span>";
+            btn.addEventListener("click", () => launchCatalogPlayalong(rows, ex.id));
+            catalogList.appendChild(btn);
+        });
+    }
+
+    function renderMethod() {
+        if (!methodList) return;
+        const steps = (state.catalog && state.catalog.speedBuildingMethod) || [];
+        methodList.innerHTML = steps.map((step) => "<li>" + step + "</li>").join("");
+    }
+
+    function renderRagas() {
+        if (!ragaGrid) return;
+        const ragas = (state.catalog && state.catalog.ragas) || [];
+        ragaGrid.innerHTML = ragas.map((r) =>
+            '<article class="raga-card"><h2>' + r.name + "</h2><p>" + r.classification +
+            "</p><p><strong>Arohanam:</strong> " + r.arohanam +
+            "</p><p><strong>Avarohanam:</strong> " + r.avarohanam +
+            "</p><p>" + r.violinFingeringSummary + "</p></article>"
+        ).join("");
+    }
+
+    async function initApp() {
+        renderBreadcrumbs();
         try {
-            const res = await fetch("output/manifest.json?v=" + Date.now());
+            const res = await fetch("output/catalog.json?v=" + Date.now());
             if (res.ok) {
-                const manifest = await res.json();
-                if (Array.isArray(manifest.modules) && manifest.modules.length > 0) {
-                    const classMap = {
-                        bounded_motifs: "tile-teal",
-                        cumulative_ceilings: "tile-cobalt",
-                        bowing_and_kala: "tile-purple",
-                        bounded_thirds: "tile-orange",
-                    };
-                    state.modules = manifest.modules.map((m) =>
-                        Object.assign({}, m, { tileClass: classMap[m.id] || "tile-cobalt" })
-                    );
-                    renderModuleTiles(state.modules);
-                }
+                state.catalog = await res.json();
+                state.catalogExercises = state.catalog.exercises || [];
+                state.modules = state.catalog.modules || [];
             }
         } catch (err) {
-            console.warn("Using built-in module catalog:", err);
+            console.warn("Could not load catalog:", err);
         }
-
+        fillFilterOptions();
+        renderLevelTiles();
+        renderCatalog();
+        renderMethod();
+        renderRagas();
         loadReadmeMarkdown();
     }
 
@@ -805,13 +871,17 @@
         if (!ctx) return;
 
         const now = ctx.currentTime;
-        const ratios = (RAGA_CONFIG[state.selectedRagam] || RAGA_CONFIG.shankarabharanam).ratios;
+        const ratios = (RAGA_CONFIG[state.selectedRagam] || RAGA_CONFIG.mayamalavagowla).ratios;
         const normalized = noteObj.swara.normalize("NFC");
         const strokeGroup = avartanam.strokeGroups[noteObj.strokeId];
+        const noteDurationSec = beatDurationSec / Math.max(1, noteObj.subdivisions || 1);
 
         let freq = null;
-        if (normalized === ",") {
+        if (normalized === "," || noteObj.isKarvai) {
             freq = state.lastSustainedFreq;
+        } else if (window.AccompAniNotation) {
+            freq = window.AccompAniNotation.frequencyForSwara(noteObj, ratios, state.baseFreq);
+            if (freq) state.lastSustainedFreq = freq;
         } else if (ratios[normalized]) {
             freq = state.baseFreq * ratios[normalized];
             state.lastSustainedFreq = freq;
@@ -835,13 +905,13 @@
             } else {
                 stopActiveVoice();
 
-                const remainingBeatsInStroke = strokeGroup
+                const remainingNotesInStroke = strokeGroup
                     ? Math.max(1, strokeGroup.endIdx - beatIndex + 1)
                     : 1;
-                const totalStrokeSec = remainingBeatsInStroke * beatDurationSec;
+                const totalStrokeSec = remainingNotesInStroke * noteDurationSec;
 
-                const attack = Math.min(0.022, beatDurationSec * 0.12);
-                const release = Math.min(0.02, beatDurationSec * 0.12);
+                const attack = Math.min(0.022, noteDurationSec * 0.12);
+                const release = Math.min(0.02, noteDurationSec * 0.12);
                 const sustainEnd = Math.max(now + attack, now + totalStrokeSec - release);
                 const stopAt = now + totalStrokeSec + 0.015;
 
@@ -916,92 +986,10 @@
     // 4. NOTATION & SLUR BRACKET PARSER + SVG BOWING RENDERER
     // ==========================================================================
     function parseNotationLine(rawLine, lineIdx, totalLines) {
-        const isDoubleBar = rawLine.endsWith("||");
-        const cleanLine = rawLine.replace(/\|\|$/, "").replace(/\|$/, "").trim();
-        const angaStrings = cleanLine.split("|");
-
-        let inSlur = false;
-        let currentStrokeId = -1;
-        let flatIndex = 0;
-
-        const angas = [];
-        const flatNotes = [];
-        const strokeGroups = [];
-
-        for (const angaStr of angaStrings) {
-            const rawTokens = angaStr.trim().split(/\s+/).filter(Boolean);
-            const parsedAngaTokens = [];
-
-            for (const tok of rawTokens) {
-                const startsSlur = tok.startsWith("(");
-                const endsSlur = tok.endsWith(")");
-                const swara = tok.replace(/^\(+/, "").replace(/\)+$/, "");
-                const isKarvai = swara === ",";
-
-                let startsNewStroke = false;
-                if (startsSlur) {
-                    inSlur = true;
-                    startsNewStroke = true;
-                } else if (inSlur) {
-                    startsNewStroke = false;
-                } else {
-                    if (isKarvai && currentStrokeId >= 0) {
-                        startsNewStroke = false;
-                    } else {
-                        startsNewStroke = true;
-                    }
-                }
-
-                if (startsNewStroke) {
-                    currentStrokeId += 1;
-                    strokeGroups.push({
-                        strokeId: currentStrokeId,
-                        startIdx: flatIndex,
-                        endIdx: flatIndex,
-                        durationBeats: 1,
-                        isSlurred: inSlur,
-                        bowDir: currentStrokeId % 2 === 0 ? DOWN_BOW : UP_BOW,
-                    });
-                } else {
-                    const activeGroup = strokeGroups[strokeGroups.length - 1];
-                    activeGroup.endIdx = flatIndex;
-                    activeGroup.durationBeats = flatIndex - activeGroup.startIdx + 1;
-                    if (inSlur) {
-                        activeGroup.isSlurred = true;
-                    }
-                }
-
-                const activeGroup = strokeGroups[strokeGroups.length - 1];
-                const noteObj = {
-                    swara: swara,
-                    flatIndex: flatIndex,
-                    strokeId: currentStrokeId,
-                    startsStroke: startsNewStroke,
-                    isSlurred: activeGroup.isSlurred,
-                    isKarvai: isKarvai,
-                    bowDir: activeGroup.bowDir,
-                };
-
-                parsedAngaTokens.push(noteObj);
-                flatNotes.push(noteObj);
-                flatIndex += 1;
-
-                if (endsSlur) {
-                    inSlur = false;
-                }
-            }
-
-            angas.push(parsedAngaTokens);
+        if (window.AccompAniNotation) {
+            return window.AccompAniNotation.parseNotationLine(rawLine, lineIdx, totalLines);
         }
-
-        return {
-            lineNumber: lineIdx + 1,
-            direction: lineIdx < Math.ceil(totalLines / 2) ? "Asc" : "Desc",
-            angas: angas,
-            flatNotes: flatNotes,
-            strokeGroups: strokeGroups,
-            closingBar: isDoubleBar ? "||" : "|",
-        };
+        throw new Error("Notation parser is not loaded");
     }
 
     function parseExercisesFromMarkdown(mdText) {
@@ -1056,15 +1044,34 @@
         return parsed;
     }
 
-    async function launchPlayalong(moduleObj, ragamKey) {
-        stopAll();
-        state.selectedModule = moduleObj;
-        state.selectedRagam = ragamKey;
+    function catalogExerciseToPlayable(ex) {
+        const notation = ex.notation || [];
+        return {
+            id: ex.id,
+            title: ex.title,
+            ragaId: ex.ragaId,
+            motifSwaras: ex.motifSwaras || ex.focus,
+            carnaticTerm: ex.carnaticTerm || ("Level " + ex.levelNum),
+            patternType: ex.isSpeed ? "Speed drill" : ex.focus,
+            focus: ex.focus,
+            isSpeed: Boolean(ex.isSpeed),
+            kala: ex.kala,
+            tala: ex.tala,
+            violinGuidance: ex.violinGuidance || {},
+            supplementary: Boolean(ex.supplementary),
+            beatsPerCycle: ex.beatsPerCycle,
+            avartanams: notation.map((rawLine, idx) => parseNotationLine(rawLine, idx, notation.length)),
+        };
+    }
 
-        const mdPath = (moduleObj.files && moduleObj.files[ragamKey]) || ("output/" + moduleObj.id + ".md");
-        const res = await fetch(mdPath + "?v=" + Date.now());
-        const mdText = await res.text();
-        state.exercises = parseExercisesFromMarkdown(mdText);
+    function launchCatalogPlayalong(exerciseList, startId) {
+        stopAll();
+        const playable = exerciseList.map(catalogExerciseToPlayable);
+        state.exercises = playable;
+        const startIdx = Math.max(0, playable.findIndex((ex) => ex.id === startId));
+        const first = playable[startIdx] || playable[0];
+        state.selectedRagam = first ? first.ragaId : "mayamalavagowla";
+        state.selectedModule = { title: first ? first.title : "Exercise" };
 
         if (exerciseSelect) {
             exerciseSelect.innerHTML = "";
@@ -1077,7 +1084,16 @@
         }
 
         navigateTo("playalong");
-        selectExercise(0, false);
+        selectExercise(startIdx, false);
+    }
+
+    async function launchPlayalong(moduleObj, ragamKey) {
+        const list = state.catalogExercises.filter((ex) => {
+            if (moduleObj && moduleObj.levelNum !== undefined && Number(ex.levelNum) !== Number(moduleObj.levelNum)) return false;
+            if (ragamKey && ex.ragaId !== ragamKey && !ex.supplementary) return false;
+            return true;
+        });
+        launchCatalogPlayalong(list.length ? list : state.catalogExercises, (list[0] || state.catalogExercises[0] || {}).id);
     }
 
     // ==========================================================================
@@ -1093,10 +1109,24 @@
         if (exerciseSelect) exerciseSelect.value = String(bounded);
 
         const ex = state.exercises[bounded];
+        state.selectedRagam = ex.ragaId || state.selectedRagam;
         if (exTitle) exTitle.textContent = ex.title;
-        if (exMotifBadge) exMotifBadge.textContent = ex.motifSwaras || "Motif";
-        if (exPatternBadge) exPatternBadge.textContent = ex.patternType || ex.carnaticTerm || "Exercise";
-        if (exDescription) exDescription.textContent = ex.focus;
+        if (exMotifBadge) exMotifBadge.textContent = (ex.focus || "Both") + (ex.isSpeed ? " · Speed drill" : "");
+        if (exPatternBadge) exPatternBadge.textContent = (ex.tala || "") + (ex.kala ? " · " + ex.kala : "");
+        if (exDescription) {
+            const raga = RAGA_CONFIG[ex.ragaId] ? RAGA_CONFIG[ex.ragaId].name : ex.ragaId;
+            exDescription.textContent = raga + (ex.supplementary ? " · Supplementary practice" : "");
+        }
+        if (exGuidance) {
+            const g = ex.violinGuidance || {};
+            exGuidance.innerHTML =
+                "<p><strong>Focus:</strong> " + (ex.focus || "Both") +
+                (ex.isSpeed ? " · Speed drill" : "") + "</p>" +
+                "<p><strong>Strings &amp; Fingers:</strong> " + (g.stringsAndFingers || "") + "</p>" +
+                "<p><strong>Bow Direction:</strong> " + (g.bowDirection || "") + "</p>" +
+                "<p><strong>Bow Region:</strong> " + (g.bowRegion || "") + "</p>" +
+                "<p><strong>Articulation:</strong> " + (g.articulation || "") + "</p>";
+        }
 
         renderNotationStage(ex);
         updateHighlight(scrollIntoView, noteActive);
@@ -1115,7 +1145,7 @@
 
         exercise.avartanams.forEach((av, lIdx) => {
             const rowEl = document.createElement("div");
-            rowEl.className = "avartanam-row";
+            rowEl.className = "avartanam-row" + (av.flatNotes.length > 12 ? " dense-line" : "");
             rowEl.dataset.line = String(lIdx);
 
             const metaEl = document.createElement("div");
@@ -1133,7 +1163,15 @@
                 const angaSpan = document.createElement("span");
                 angaSpan.className = "anga-group";
 
+                let beatWrap = null;
+                let lastAkshara = -1;
                 angaNotes.forEach((noteObj) => {
+                    if (noteObj.aksharaIndex !== lastAkshara) {
+                        beatWrap = document.createElement("span");
+                        beatWrap.className = "beat-group" + ((noteObj.subdivisions || 1) > 1 ? " compact-beat" : "");
+                        angaSpan.appendChild(beatWrap);
+                        lastAkshara = noteObj.aksharaIndex;
+                    }
                     const noteSpan = document.createElement("span");
                     noteSpan.className = "swara-token";
                     noteSpan.textContent = noteObj.swara;
@@ -1154,12 +1192,13 @@
                         state.beatIdx = noteObj.flatIndex;
                         updateHighlight(true, true);
                         playSwaraAndBeat(av, lIdx, noteObj, noteObj.flatIndex, state.speedSec);
+                        state.playbackElapsedMs = 0;
                         if (state.isPlaying) {
                             beginImmediatePlayback();
                         }
                     });
 
-                    angaSpan.appendChild(noteSpan);
+                    beatWrap.appendChild(noteSpan);
                 });
 
                 cellsEl.appendChild(angaSpan);
@@ -1214,7 +1253,9 @@
             const svgNS = "http://www.w3.org/2000/svg";
             const svg = document.createElementNS(svgNS, "svg");
             svg.setAttribute("class", "bowing-svg");
-            svg.setAttribute("viewBox", "0 0 " + containerRect.width + " " + svgHeight);
+            svg.style.top = "0";
+            svg.style.height = containerRect.height + "px";
+            svg.setAttribute("viewBox", "0 0 " + containerRect.width + " " + containerRect.height);
 
             av.strokeGroups.forEach((grp) => {
                 const startEl = cellsContainer.querySelector('.swara-token[data-flat-idx="' + grp.startIdx + '"]');
@@ -1224,11 +1265,13 @@
                 const startRect = startEl.getBoundingClientRect();
                 const endRect = endEl.getBoundingClientRect();
                 const startCenterX = startRect.left - containerRect.left + startRect.width / 2;
+                const markY = Math.max(12, startRect.top - containerRect.top - 6);
+                const slurY = Math.max(16, startRect.top - containerRect.top - 2);
 
                 const bowText = document.createElementNS(svgNS, "text");
                 bowText.setAttribute("class", "bow-symbol");
                 bowText.setAttribute("x", String(startCenterX));
-                bowText.setAttribute("y", String(bowY));
+                bowText.setAttribute("y", String(markY));
                 bowText.textContent = grp.bowDir;
                 svg.appendChild(bowText);
 
@@ -1236,13 +1279,13 @@
                     const x1 = startRect.left - containerRect.left + startRect.width * 0.25;
                     const x2 = endRect.left - containerRect.left + endRect.width * 0.75;
                     const midX = (x1 + x2) / 2;
-                    const ctrlY = arcBaseY - arcLift * 2;
+                    const ctrlY = slurY - arcLift * 2;
 
                     const path = document.createElementNS(svgNS, "path");
                     path.setAttribute("class", "slur-arc");
                     path.setAttribute(
                         "d",
-                        "M " + x1.toFixed(1) + " " + arcBaseY + " Q " + midX.toFixed(1) + " " + ctrlY.toFixed(1) + " " + x2.toFixed(1) + " " + arcBaseY
+                        "M " + x1.toFixed(1) + " " + slurY + " Q " + midX.toFixed(1) + " " + ctrlY.toFixed(1) + " " + x2.toFixed(1) + " " + slurY
                     );
                     svg.appendChild(path);
                 }
@@ -1273,12 +1316,14 @@
 
         const totalLines = ex.avartanams.length;
         const activeAv = ex.avartanams[state.lineIdx];
-        const totalBeats = activeAv ? activeAv.flatNotes.length : 8;
+        const currentNote = activeAv && activeAv.flatNotes[state.beatIdx];
+        const totalBeats = activeAv ? (activeAv.beats || activeAv.flatNotes.length) : 8;
+        const shownBeat = currentNote ? (currentNote.aksharaIndex + 1) : (state.beatIdx + 1);
 
         if (lineProgress) lineProgress.textContent = "Line " + (state.lineIdx + 1) + " / " + totalLines;
         if (beatProgress) {
             beatProgress.textContent = noteActive
-                ? "Beat " + (state.beatIdx + 1) + " / " + totalBeats
+                ? "Beat " + shownBeat + " / " + totalBeats
                 : "Pause (1 s)";
         }
 
@@ -1435,6 +1480,7 @@
         state.isPlaying = true;
         state.playbackAnchorTime = performance.now();
         state.stepCounter = 0;
+        state.playbackElapsedMs = 0;
 
         syncPlayButtons("\u23F8 Pause", "playing");
         runScheduledStep();
@@ -1452,6 +1498,7 @@
             } else {
                 state.playbackAnchorTime = performance.now();
                 state.stepCounter = 0;
+                state.playbackElapsedMs = 0;
                 runScheduledStep();
             }
         }, waitMs);
@@ -1468,8 +1515,10 @@
         updateHighlight(true, true);
         playSwaraAndBeat(av, state.lineIdx, noteObj, state.beatIdx, state.speedSec);
 
+        const noteDurationSec = state.speedSec / Math.max(1, noteObj.subdivisions || 1);
         state.stepCounter += 1;
-        const beatEndMs = state.playbackAnchorTime + state.stepCounter * (state.speedSec * 1000);
+        state.playbackElapsedMs = (state.playbackElapsedMs || 0) + noteDurationSec * 1000;
+        const beatEndMs = state.playbackAnchorTime + state.playbackElapsedMs;
         const delayMs = Math.max(0, beatEndMs - performance.now());
 
         state.timerId = window.setTimeout(() => {
@@ -1558,26 +1607,19 @@
         });
     }
 
-    // Step 1 -> Step 2 (Practice Level -> Ragam)
-    document.querySelectorAll("[data-select-level]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-            unlockAudioSync();
-            state.selectedLevel = btn.dataset.selectLevel;
-            navigateTo("ragam");
-        });
-    });
+    if (openCatalogBtn) openCatalogBtn.addEventListener("click", () => { renderCatalog(); navigateTo("catalog"); });
+    if (openMethodBtn) openMethodBtn.addEventListener("click", () => navigateTo("method"));
+    if (openRagaBtn) openRagaBtn.addEventListener("click", () => navigateTo("ragas"));
 
-    // Step 2 -> Step 3 (Ragam -> Exercise Focus)
-    document.querySelectorAll("[data-select-ragam]").forEach((btn) => {
-        btn.addEventListener("click", () => {
-            unlockAudioSync();
-            state.selectedRagam = btn.dataset.selectRagam;
-            const ragaObj = RAGA_CONFIG[state.selectedRagam];
-            if (modulesKicker && ragaObj) {
-                modulesKicker.textContent = "STEP 03 \u00B7 SARALI VARISAI \u00B7 " + ragaObj.name.toUpperCase();
-            }
-            navigateTo("modules");
-        });
+    function syncFiltersFromUI() {
+        state.filters.level = filterLevel ? filterLevel.value : "";
+        state.filters.raga = filterRaga ? filterRaga.value : "";
+        state.filters.focus = filterFocus ? filterFocus.value : "";
+        state.filters.speed = filterSpeed ? filterSpeed.value : "";
+        renderCatalog();
+    }
+    [filterLevel, filterRaga, filterFocus, filterSpeed].forEach((el) => {
+        if (el) el.addEventListener("change", syncFiltersFromUI);
     });
 
     // Swara Audio Toggle & Volume Slider

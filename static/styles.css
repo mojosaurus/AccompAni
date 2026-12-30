@@ -1069,19 +1069,42 @@ select {
     flex: 1 1 auto;
     display: flex;
     align-items: center;
-    justify-content: center;
-    flex-wrap: nowrap;
-    gap: 0.42rem;
+    justify-content: flex-start;
+    flex-wrap: wrap;
+    gap: 1.15rem 0.42rem;
+    overflow: visible;
+    padding-top: 1.35rem;
 }
 
 .active-line .notation-cells {
-    gap: 0.6rem;
+    gap: 1.35rem 0.6rem;
 }
 
 .anga-group {
     display: inline-flex;
     align-items: center;
+    flex-wrap: wrap;
     gap: 0.42rem;
+}
+
+.beat-group {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.18rem;
+}
+
+.compact-beat {
+    padding: 0.08rem 0.18rem;
+    background: rgba(30, 58, 138, 0.06);
+    border-bottom: 2px solid rgba(30, 58, 138, 0.35);
+}
+
+.dense-line .swara-token,
+.dense-line.active-line .swara-token {
+    min-width: 1.35rem;
+    height: 1.7rem;
+    padding: 0 0.18rem;
+    font-size: 0.86rem;
 }
 
 .active-line .anga-group {
@@ -1138,16 +1161,20 @@ select {
 .bowing-svg {
     position: absolute;
     left: 0;
-    top: -32px;
+    top: 0;
     width: 100%;
-    height: 34px;
+    height: 100%;
     overflow: visible;
     pointer-events: none;
 }
 
 .active-line .bowing-svg {
-    top: -46px;
-    height: 48px;
+    top: 0;
+    height: 100%;
+}
+
+.active-line .notation-cells {
+    padding-top: 1.7rem;
 }
 
 .slur-arc {
@@ -1446,13 +1473,13 @@ select {
     }
 
     .bowing-svg {
-        top: -24px;
-        height: 26px;
+        top: 0;
+        height: 100%;
     }
 
     .active-line .bowing-svg {
-        top: -34px;
-        height: 36px;
+        top: 0;
+        height: 100%;
     }
 
     .bow-symbol {
@@ -1466,4 +1493,113 @@ select {
     .countdown-card {
         padding: 1.35rem 2rem;
     }
+}
+
+.home-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+    margin: 0 0 1.25rem;
+}
+
+.filter-bar {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 0.75rem;
+    margin-bottom: 1rem;
+}
+
+.filter-bar label {
+    display: flex;
+    flex-direction: column;
+    gap: 0.3rem;
+    font-size: 0.82rem;
+    font-weight: 700;
+    color: var(--text-secondary);
+}
+
+.filter-bar select {
+    min-height: 2.3rem;
+    border: 1px solid var(--border-subtle);
+    background: #fff;
+    padding: 0.35rem 0.5rem;
+    font: inherit;
+}
+
+.catalog-count {
+    color: var(--text-muted);
+    margin: 0 0 0.75rem;
+}
+
+.catalog-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.55rem;
+}
+
+.catalog-item {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+    width: 100%;
+    text-align: left;
+    border: 1px solid var(--border-subtle);
+    background: #fff;
+    padding: 0.8rem 0.95rem;
+    cursor: pointer;
+    font: inherit;
+}
+
+.catalog-item:hover {
+    border-color: var(--metro-cobalt);
+}
+
+.catalog-meta {
+    color: var(--text-muted);
+    font-size: 0.82rem;
+}
+
+.method-list {
+    margin: 0;
+    padding-left: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.85rem;
+    line-height: 1.45;
+}
+
+.raga-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 1rem;
+}
+
+.raga-card {
+    background: #fff;
+    border: 1px solid var(--border-subtle);
+    padding: 1rem 1.1rem;
+}
+
+.raga-card h2 {
+    margin: 0 0 0.4rem;
+    font-size: 1.15rem;
+}
+
+.raga-card p {
+    margin: 0.3rem 0;
+    color: var(--text-secondary);
+    line-height: 1.4;
+}
+
+.explainer-guidance {
+    display: flex;
+    flex-direction: column;
+    gap: 0.35rem;
+    font-size: 0.82rem;
+    color: var(--text-secondary);
+}
+
+.explainer-guidance p {
+    margin: 0;
 }
