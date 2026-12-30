@@ -14,7 +14,7 @@ LEVEL_META = {
     2: ("Janta Varisai", "Doubled-note drills adapted to each raga's grammar."),
     3: ("Sthayi Extensions", "Mandra and melsthayi work on the Sa–Pa–Sa–Pa violin."),
     4: ("Dhatu Varisai", "Skips, zigzags, and string-crossing pivots."),
-    5: ("Alankarams", "Eka, Rupaka, Triputa, and Matya patterns in the raga's own swaras."),
+    5: ("Alankaram", "Alankarams ordered from simplest to most complex, including sapta talas, yati, and elaborate multi-cycle patterns."),
     7: ("Gamaka & Phrasing", "Jaru, kampita, and characteristic raga sanchara."),
     8: ("Speed Building", "Tri-kala ladders and agility drills."),
 }

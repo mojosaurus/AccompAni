@@ -24,6 +24,7 @@ class Raga:
     vakra_prayogas: Optional[dict] = None
     bhashanga_swaras: Tuple[str, ...] = ()
     anya_swara_prayogas: Optional[object] = None
+    attested_transitions: Tuple[str, ...] = ()
     allow_mechanical_supplementary: bool = True
     enabled: bool = True
 
@@ -41,6 +42,8 @@ class Raga:
             payload["vakraPrayogas"] = self.vakra_prayogas
         if self.anya_swara_prayogas:
             payload["anyaSwaraPrayogas"] = self.anya_swara_prayogas
+        if self.attested_transitions:
+            payload["attestedTransitions"] = list(self.attested_transitions)
         return payload
 
 
@@ -195,6 +198,7 @@ def _registry_from_curriculum() -> Dict[str, Raga]:
             vakra_prayogas=raga.get("vakraPrayogas"),
             bhashanga_swaras=tuple(raga.get("bhashangaSwaras") or []),
             anya_swara_prayogas=raga.get("anyaSwaraPrayogas"),
+            attested_transitions=tuple(raga.get("attestedTransitions") or []),
             allow_mechanical_supplementary=bool(raga.get("allowMechanicalSupplementary", True)),
             enabled=True,
         )

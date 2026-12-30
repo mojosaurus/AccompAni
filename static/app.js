@@ -19,7 +19,7 @@
         { levelNum: 2, title: "Janta Varisai", desc: "Doubled-note drills adapted to each raga's grammar.", tileClass: "tile-emerald" },
         { levelNum: 3, title: "Sthayi Extensions", desc: "Mandra and melsthayi work on Sa–Pa–Sa–Pa.", tileClass: "tile-purple" },
         { levelNum: 4, title: "Dhatu Varisai", desc: "Skips, zigzags, and string-crossing pivots.", tileClass: "tile-orange" },
-        { levelNum: 5, title: "Alankarams", desc: "Eka, Rupaka, Triputa, and Matya patterns in each raga.", tileClass: "tile-teal" },
+        { levelNum: 5, title: "Alankaram", desc: "Ordered from simplest to most complex: sapta talas, yati, and elaborate multi-cycle patterns.", tileClass: "tile-teal" },
         { levelNum: 7, title: "Gamaka & Phrasing", desc: "Jaru, kampita, and characteristic raga sanchara.", tileClass: "tile-emerald" },
         { levelNum: 8, title: "Speed Building", desc: "Tri-kala ladders and agility drills.", tileClass: "tile-purple" },
         { levelNum: 9, title: "Supplementary Practice", desc: "Earlier generated motifs, ceilings, bowing, and skip drills.", tileClass: "tile-orange", tag: "SUPPLEMENTARY" },

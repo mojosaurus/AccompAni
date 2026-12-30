@@ -2,7 +2,613 @@
 
 > Jaru, kampita, and characteristic raga sanchara.
 
-- **Total Exercises:** 33
+- **Total Exercises:** 58
+
+---
+
+## AR-L7-01. Arabhi characteristic phrase
+
+- **Raga:** Arabhi
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ, skipping G and N. Descent restores N3 and G3 briefly.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  M  P  | D  Ṡ  | N  S  ||
+D  P  M  G  | R  S  | R  M  ||
+P  D  P  M  | G  R  | S  S  ||
+```
+
+---
+
+## AR-L7-02. Arabhi slow gamaka frame
+
+- **Raga:** Arabhi
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ, skipping G and N. Descent restores N3 and G3 briefly.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+D  P  M  G  | R  S  | R  M  ||
+P  D  P  M  | G  R  | S  S  ||
+P  D  P  M  | G  R  | S  S  ||
+```
+
+---
+
+## AR-L7-03. Arabhi slurred sanchara
+
+- **Raga:** Arabhi
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ, skipping G and N. Descent restores N3 and G3 briefly.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+P  D  P  M  | G  R  | S  S  ||
+S  R  M  P  | D  P  | M  S  ||
+P  D  P  M  | G  R  | S  S  ||
+```
+
+---
+
+## AR-L7-04. Arabhi nyasa release
+
+- **Raga:** Arabhi
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ, skipping G and N. Descent restores N3 and G3 briefly.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  M  P  | D  P  | M  S  ||
+S  R  M  P  | D  Ṡ  | N  S  ||
+P  D  P  M  | G  R  | S  S  ||
+```
+
+---
+
+## AT-L7-01. Atana characteristic phrase
+
+- **Raga:** Atana
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R M P N Ṡ. Descent Ṡ N D P M P G R S. After M, return through P before G.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  M  P  | N  Ṡ  | N  S  ||
+S  R  M  P  | G  R  | S  S  ||
+S  R  M  P  | G  R  | S  S  ||
+```
+
+---
+
+## AT-L7-02. Atana slow gamaka frame
+
+- **Raga:** Atana
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R M P N Ṡ. Descent Ṡ N D P M P G R S. After M, return through P before G.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  M  P  | G  R  | S  S  ||
+S  R  M  P  | N  P  | M  S  ||
+S  R  M  P  | N  P  | M  S  ||
+```
+
+---
+
+## AT-L7-03. Atana slurred sanchara
+
+- **Raga:** Atana
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R M P N Ṡ. Descent Ṡ N D P M P G R S. After M, return through P before G.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  M  P  | N  P  | M  S  ||
+S  R  M  P  | M  P  | G  S  ||
+S  R  M  P  | M  P  | G  S  ||
+```
+
+---
+
+## AT-L7-04. Atana nyasa release
+
+- **Raga:** Atana
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R M P N Ṡ. Descent Ṡ N D P M P G R S. After M, return through P before G.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  M  P  | M  P  | G  S  ||
+S  R  M  P  | N  Ṡ  | N  S  ||
+S  R  M  P  | N  Ṡ  | N  S  ||
+```
+
+---
+
+## BE-L7-01. Begada characteristic phrase
+
+- **Raga:** Begada
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S G R G M P D P Ṡ. Descent Ṡ N3 D P M G R S. N₂ only in P D N₂ D P. Do not climb S–R, M–D, or D–N.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  G  R  G  | M  P  | D  P  ||
+S  G  M  P  | D  P  | M  S  ||
+S  G  M  P  | D  P  | M  S  ||
+```
+
+---
+
+## BI-L7-01. Bilahari characteristic phrase
+
+- **Raga:** Bilahari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent like Mohanam. Descent adds N3 and M1. N₂ only in P D N₂ D P or P D N₂ P D P.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  G  P  | D  S  | R  S  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+P  M  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## BI-L7-02. Bilahari slow gamaka frame
+
+- **Raga:** Bilahari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent like Mohanam. Descent adds N3 and M1. N₂ only in P D N₂ D P or P D N₂ P D P.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+Ṡ  N  D  P  | M  G  | R  S  ||
+S  R  G  P  | M  G  | R  S  ||
+P  M  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## BI-L7-03. Bilahari slurred sanchara
+
+- **Raga:** Bilahari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent like Mohanam. Descent adds N3 and M1. N₂ only in P D N₂ D P or P D N₂ P D P.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  G  P  | M  G  | R  S  ||
+S  R  G  P  | D  P  | G  S  ||
+P  M  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## BI-L7-04. Bilahari nyasa release
+
+- **Raga:** Bilahari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent like Mohanam. Descent adds N3 and M1. N₂ only in P D N₂ D P or P D N₂ P D P.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  G  P  | D  P  | G  S  ||
+S  R  G  P  | D  S  | R  S  ||
+P  M  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## L6-12. Bilahari #03 — Bhashanga Prayoga Drill (Kaishiki N₂ in P D N₂ D P and P D N₂ P D P)
+
+- **Raga:** Bilahari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** No
+- **Strings & Fingers:** On Pa string: D2(1st), N3(high 2nd, whole step from D2), and bhashanga N₂(low 2nd, half-step touching D2). Contrast high 2nd N3 in Ṡ N D P (lines 1 and 5) with low 2nd N₂ in P D N₂ D P (lines 2 and 5) and P D N₂ P D P (lines 3 and 6).
+- **Bow Direction:** Slur each bhashanga turn in one bow, (P D N₂ D P) or (P D N₂ P D P), so it sounds vocal.
+- **Bow Region:** Middle-to-upper half.
+- **Articulation:** Always fall from N₂ to D2 or P; never rise from N₂. Keep N3 bright when descending from Ṡ.
+
+```text
+S  R  G  P  | D  Ṡ  | N  D  ||
+P  D  N₂  D  | P  M  | G  R  ||
+S  R  G  P  | D  N₂  | P  D  ||
+P  M  G  R  | G  P  | D  Ṡ  ||
+Ṡ  N  D  P  | D  N₂  | D  P  ||
+P  D  N₂  P  | D  P  | M  G  ||
+R  G  P  M  | G  R  | S  ,  ||
+```
+
+---
+
+## DG-L7-03. Devagandhari slurred sanchara
+
+- **Raga:** Devagandhari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R M P D Ṡ. Descent Ṡ N3 D N₂ D P M G R S. Elongate G3; light kampita on R2.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+M  G  R  S  | S  R  | M  S  ||
+S  R  M  P  | M  G  | R  S  ||
+S  R  M  P  | M  G  | R  S  ||
+```
+
+---
+
+## DG-L7-04. Devagandhari nyasa release
+
+- **Raga:** Devagandhari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R M P D Ṡ. Descent Ṡ N3 D N₂ D P M G R S. Elongate G3; light kampita on R2.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  M  P  | M  G  | R  S  ||
+S  R  G  R  | S  R  | M  S  ||
+S  R  G  R  | S  R  | M  S  ||
+```
+
+---
+
+## GA-L7-01. Garudadhwani characteristic phrase
+
+- **Raga:** Garudadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent is Shankarabharanam. Descent is Mohanam: Ṡ D P G R S. No M or N on the way down.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  G  M  | P  D  | P  S  ||
+S  D  P  G  | R  S  | R  S  ||
+D  P  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## GA-L7-02. Garudadhwani slow gamaka frame
+
+- **Raga:** Garudadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent is Shankarabharanam. Descent is Mohanam: Ṡ D P G R S. No M or N on the way down.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  D  P  G  | R  S  | R  S  ||
+S  R  G  P  | D  P  | G  S  ||
+D  P  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## HA-L7-01. Hamsadhwani characteristic phrase
+
+- **Raga:** Hamsadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2), then Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  G  P  | N  S  | Ṡ  N  ||
+S  N  P  G  | R  S  | Ṡ  N  ||
+N  P  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## HA-L7-02. Hamsadhwani slow gamaka frame
+
+- **Raga:** Hamsadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2), then Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+R  ,  G  ,  | P  ,  | S  ,  ||
+Ṡ  N  P  G  | R  S  | Ṡ  N  ||
+N  P  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## HA-L7-03. Hamsadhwani slurred sanchara
+
+- **Raga:** Hamsadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2), then Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+G  P  N  S  | Ṡ  N  | P  G  ||
+Ṡ  N  P  G  | R  S  | Ṡ  N  ||
+N  P  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## HA-L7-04. Hamsadhwani nyasa release
+
+- **Raga:** Hamsadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2), then Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+P  ,  N  ,  | P  ,  | S  ,  ||
+Ṡ  N  P  G  | R  S  | Ṡ  N  ||
+N  P  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## L6-06. Hamsadhwani #03 — Characteristic Prayogas (Vatapi / Jalajaksha Prep)
+
+- **Raga:** Hamsadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Classic Hamsadhwani phrases: G P N Ṡ Ṙ Ṡ, N P G R S, .P .N S R G P N P. For Ṙ, shift up the Madhya Pa string and use Ṙ2 (1st finger). Mandra .D and .N are on the Mandra Pa string; .S (and .R .G .M if used) are on the lowest Mandra Sa string.
+- **Bow Direction:** Slur 2-note and 3-note phrases gracefully: (G P) ⊓ (N Ṡ) ∨.
+- **Bow Region:** Middle-to-upper half.
+- **Articulation:** Crisp release on R2 (a key nyasa/resting swara in Hamsadhwani).
+
+```text
+G  P  N  Ṡ  | Ṙ  Ṡ  | N  P  ||
+G  P  N  P  | G  R  | S  .N  ||
+.P  .N  S  R  | G  P  | N  P  ||
+G  R  S  R  | G  R  | S  ,  ||
+```
+
+---
+
+## KA-L7-03. Kadanakutuhalam slurred sanchara
+
+- **Raga:** Kadanakutuhalam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S R M D N G P Ṡ. Descent Ṡ N D P M G R S. Do not play M–N or R–G.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  M  G  | R  S  | R  S  ||
+S  R  M  D  | N  G  | P  S  ||
+S  R  M  D  | N  G  | P  S  ||
+```
+
+---
+
+## KE-L7-03. Kedaram slurred sanchara
+
+- **Raga:** Kedaram
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** No D. Ascent S M G M P N Ṡ. Descent Ṡ N P M G R S. R only on the way down.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  M  G  M  | P  N  | Ṡ  S  ||
+S  M  G  M  | P  M  | G  S  ||
+S  M  G  M  | P  M  | G  S  ||
+```
+
+---
+
+## KE-L7-04. Kedaram nyasa release
+
+- **Raga:** Kedaram
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** No D. Ascent S M G M P N Ṡ. Descent Ṡ N P M G R S. R only on the way down.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  M  G  M  | P  M  | G  S  ||
+S  M  G  M  | P  N  | P  S  ||
+S  M  G  M  | P  N  | P  S  ||
+```
+
+---
+
+## L6-09. Malahari #03 — Rupaka Tala Geetham Prep (Sri Gananatha Idiom)
+
+- **Raga:** Malahari
+- **Tala:** Chaturasra Rupaka Tala (2+4)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Exact Malahari grammar in Rupaka Tala (2+4 = 6 beats) — direct preparation for Purandara Dasa's 'Sri Gananatha'.
+- **Bow Direction:** 2-beat + 4-beat phrasing: (M P) ⊓ (D Ṡ D P) ∨ or separate bows.
+- **Bow Region:** Middle half of bow.
+- **Articulation:** Clear contrast between the wide R1->M1 ascending leap and tight M1->G3 descending half-step.
+
+```text
+M  P  | D  Ṡ  D  P  ||
+M  P  | D  P  M  G  ||
+R  S  | R  M  P  D  ||
+D  P  | M  G  R  S  ||
+```
+
+---
+
+## ML-L7-01. Malahari characteristic phrase
+
+- **Raga:** Malahari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S(0) R1(1) M1(3, skip G) P(0) D1(1) Ṡ(3). Descent adds G3 from above only.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+R  S  R  M  | P  D  | Ṡ  D  ||
+P  M  G  R  | S  R  | M  P  ||
+D  P  M  G  | R  S  | S  S  ||
+```
+
+---
+
+## ML-L7-02. Malahari slow gamaka frame
+
+- **Raga:** Malahari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S(0) R1(1) M1(3, skip G) P(0) D1(1) Ṡ(3). Descent adds G3 from above only.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+P  M  G  R  | S  R  | M  P  ||
+D  P  M  G  | R  S  | S  S  ||
+D  P  M  G  | R  S  | S  S  ||
+```
+
+---
+
+## ML-L7-04. Malahari nyasa release
+
+- **Raga:** Malahari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Ascent S(0) R1(1) M1(3, skip G) P(0) D1(1) Ṡ(3). Descent adds G3 from above only.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  M  P  | D  P  | M  G  ||
+R  S  R  M  | P  D  | Ṡ  D  ||
+D  P  M  G  | R  S  | S  S  ||
+```
 
 ---
 
@@ -48,107 +654,82 @@ M  G  ,  R  | ,  S  | S  ,  ||
 
 ---
 
-## L6-09. Malahari #03 — Rupaka Tala Geetham Prep (Sri Gananatha Idiom)
+## MM-L7-01. Mayamalavagowla characteristic phrase
 
-- **Raga:** Malahari
-- **Tala:** Chaturasra Rupaka Tala (2+4)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** Exact Malahari grammar in Rupaka Tala (2+4 = 6 beats) — direct preparation for Purandara Dasa's 'Sri Gananatha'.
-- **Bow Direction:** 2-beat + 4-beat phrasing: (M P) ⊓ (D Ṡ D P) ∨ or separate bows.
-- **Bow Region:** Middle half of bow.
-- **Articulation:** Clear contrast between the wide R1->M1 ascending leap and tight M1->G3 descending half-step.
-
-```text
-M  P  | D  Ṡ  D  P  ||
-M  P  | D  P  M  G  ||
-R  S  | R  M  P  D  ||
-D  P  | M  G  R  S  ||
-```
-
----
-
-## SB-L7-01. Shankarabharanam Kampita on G3 and N3
-
-- **Raga:** Shankarabharanam
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** Sa string S(0) R2(1) G3(2) M1(3); Pa string P(0) D2(1) N3(2) Ṡ(3 on the Madhya Pa string). Rock G3 toward M1 and N3 toward Ṡ; keep R2 and D2 steadier than in Mayamalavagowla, with only a light shade.
-- **Bow Direction:** Long 2-beat bows.
-- **Bow Region:** Full bow.
-- **Articulation:** Kampita is a slow lengthwise rock, not a slide to the next swara.
-
-```text
-S  R  ,  G  | ,  M  | P  ,  ||
-P  D  ,  N  | ,  Ṡ  | Ṡ  ,  ||
-Ṡ  N  ,  D  | ,  P  | M  ,  ||
-M  G  ,  R  | ,  S  | S  ,  ||
-```
-
----
-
-## L7-03. Shankarabharanam Sanchara & Slurred Phrasing
-
-- **Raga:** Shankarabharanam
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-2nd
-- **Focus:** Bowing
-- **Speed Drill:** No
-- **Strings & Fingers:** Connects musical phrases across barlines using vocal-style asymmetric slurs (3+3+2 and 4+4).
-- **Bow Direction:** Follow the slur parentheses; change bow silently between phrases.
-- **Bow Region:** Whole bow on 4-note slurs; middle half on 2-note slurs.
-- **Articulation:** Subtle kampita on G3 and N3; clean plain S and P anchors.
-
-```text
-(S  R  G)  (M  | P  ,)  | (D  N)  ||
-(Ṡ  ,  N  D)  | (P  M)  | (G  R)  ||
-(G  M  P  D)  | (N  D  | P  M)  ||
-(G  M  P  G)  | (M  G  | R  S)  ||
-```
-
----
-
-## MO-L7-01. Mohanam Characteristic Phrase
-
-- **Raga:** Mohanam
+- **Raga:** Mayamalavagowla
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
 - **Focus:** Both
 - **Speed Drill:** No
-- **Strings & Fingers:** Varja M and N. Sa string S(0) R2(1) G3(2) then open P(0). Pa string P(0) D2(1) then Ṡ(3).
-- **Bow Direction:** Slur the signature leap in one bow.
-- **Bow Region:** Middle-to-upper half.
-- **Articulation:** Light jaru only between raga neighbours.
+- **Strings & Fingers:** Sa string S(0) R1(1 close to nut) G3(2 wide) M1(3). Pa string P(0) D1(1) N3(2) Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-S  R  G  P  | D  Ṡ  | ,  ,  ||
-Ṡ  D  P  G  | R  S  | ,  ,  ||
-G  P  D  Ṡ  | D  P  | G  R  ||
-R  G  P  P  | G  R  | S  ,  ||
+S  R  G  M  | P  D  | N  S  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+M  G  R  S  | S  R  | G  S  ||
 ```
 
 ---
 
-## MO-L7-02. Mohanam Sustained Nyasa Swaras
+## MM-L7-02. Mayamalavagowla slow gamaka frame
 
-- **Raga:** Mohanam
+- **Raga:** Mayamalavagowla
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Sa string S(0) R1(1 close to nut) G3(2 wide) M1(3). Pa string P(0) D1(1) N3(2) Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+R  ,  G  ,  | P  ,  | S  ,  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+M  G  R  S  | S  R  | G  S  ||
+```
+
+---
+
+## MM-L7-03. Mayamalavagowla slurred sanchara
+
+- **Raga:** Mayamalavagowla
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Sa string S(0) R1(1 close to nut) G3(2 wide) M1(3). Pa string P(0) D1(1) N3(2) Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  R  S  R  | Ṡ  N  | D  P  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+M  G  R  S  | S  R  | G  S  ||
+```
+
+---
+
+## MM-L7-04. Mayamalavagowla nyasa release
+
+- **Raga:** Mayamalavagowla
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st
 - **Focus:** Bowing
 - **Speed Drill:** No
-- **Strings & Fingers:** Varja M and N. Sa string S(0) R2(1) G3(2) then open P(0). Pa string P(0) D2(1) then Ṡ(3).
-- **Bow Direction:** Long bows on resting swaras.
-- **Bow Region:** Full bow.
-- **Articulation:** Keep varja fingers off the string.
+- **Strings & Fingers:** Sa string S(0) R1(1 close to nut) G3(2 wide) M1(3). Pa string P(0) D1(1) N3(2) Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-R  ,  G  ,  | P  ,  | D  ,  ||
-S  R  G  P  | D  Ṡ  | ,  ,  ||
-D  ,  P  ,  | G  ,  | S  ,  ||
-Ṡ  D  P  G  | R  S  | ,  ,  ||
+P  ,  N  ,  | D  ,  | S  ,  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+M  G  R  S  | S  R  | G  S  ||
 ```
 
 ---
@@ -174,532 +755,423 @@ S  .D  S  R  | G  P  | D  P  ||
 
 ---
 
-## HA-L7-01. Hamsadhwani Characteristic Phrase
+## MO-L7-01. Mohanam characteristic phrase
 
-- **Raga:** Hamsadhwani
+- **Raga:** Mohanam
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
 - **Focus:** Both
 - **Speed Drill:** No
-- **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2); Ṡ is 3rd finger on the Madhya Pa string.
-- **Bow Direction:** Slur the signature leap in one bow.
-- **Bow Region:** Middle-to-upper half.
-- **Articulation:** Light jaru only between raga neighbours.
+- **Strings & Fingers:** Varja M and N. S(0) R2(1) G3(2) then open P(0); D2(1); Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-S  R  G  P  | N  Ṡ  | ,  ,  ||
-Ṡ  N  P  G  | R  S  | ,  ,  ||
-G  P  N  Ṡ  | N  P  | G  R  ||
-R  G  P  P  | G  R  | S  ,  ||
+S  R  G  P  | D  S  | Ṡ  D  ||
+Ṡ  D  P  G  | R  S  | Ṡ  D  ||
+D  P  G  R  | S  R  | G  S  ||
 ```
 
 ---
 
-## HA-L7-02. Hamsadhwani Sustained Nyasa Swaras
+## MO-L7-02. Mohanam slow gamaka frame
 
-- **Raga:** Hamsadhwani
+- **Raga:** Mohanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Varja M and N. S(0) R2(1) G3(2) then open P(0); D2(1); Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+R  ,  G  ,  | P  ,  | S  ,  ||
+Ṡ  D  P  G  | R  S  | Ṡ  D  ||
+D  P  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## MO-L7-03. Mohanam slurred sanchara
+
+- **Raga:** Mohanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Varja M and N. S(0) R2(1) G3(2) then open P(0); D2(1); Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+G  P  D  S  | Ṡ  D  | P  G  ||
+Ṡ  D  P  G  | R  S  | Ṡ  D  ||
+D  P  G  R  | S  R  | G  S  ||
+```
+
+---
+
+## MO-L7-04. Mohanam nyasa release
+
+- **Raga:** Mohanam
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st
 - **Focus:** Bowing
 - **Speed Drill:** No
-- **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2); Ṡ is 3rd finger on the Madhya Pa string.
-- **Bow Direction:** Long bows on resting swaras.
-- **Bow Region:** Full bow.
-- **Articulation:** Keep varja fingers off the string.
+- **Strings & Fingers:** Varja M and N. S(0) R2(1) G3(2) then open P(0); D2(1); Ṡ(3).
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-R  ,  G  ,  | P  ,  | N  ,  ||
-S  R  G  P  | N  Ṡ  | ,  ,  ||
-N  ,  P  ,  | G  ,  | S  ,  ||
-Ṡ  N  P  G  | R  S  | ,  ,  ||
+P  ,  D  ,  | P  ,  | S  ,  ||
+Ṡ  D  P  G  | R  S  | Ṡ  D  ||
+D  P  G  R  | S  R  | G  S  ||
 ```
 
 ---
 
-## L6-06. Hamsadhwani #03 — Characteristic Prayogas (Vatapi / Jalajaksha Prep)
+## NA-L7-01. Nalinakanti characteristic phrase
 
-- **Raga:** Hamsadhwani
+- **Raga:** Nalinakanti
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
 - **Focus:** Both
 - **Speed Drill:** No
-- **Strings & Fingers:** Classic Hamsadhwani phrases: G P N Ṡ Ṙ Ṡ, N P G R S, .P .N S R G P N P. For Ṙ, shift up the Madhya Pa string and use Ṙ2 (1st finger). Mandra .D and .N are on the Mandra Pa string; .S (and .R .G .M if used) are on the lowest Mandra Sa string.
-- **Bow Direction:** Slur 2-note and 3-note phrases gracefully: (G P) ⊓ (N Ṡ) ∨.
-- **Bow Region:** Middle-to-upper half.
-- **Articulation:** Crisp release on R2 (a key nyasa/resting swara in Hamsadhwani).
+- **Strings & Fingers:** No D. Ascent S G R M P N Ṡ. Descent Ṡ N P M G R S.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-G  P  N  Ṡ  | Ṙ  Ṡ  | N  P  ||
-G  P  N  P  | G  R  | S  .N  ||
-.P  .N  S  R  | G  P  | N  P  ||
-G  R  S  R  | G  R  | S  ,  ||
+S  G  R  M  | P  N  | P  S  ||
+S  G  R  M  | G  R  | S  S  ||
+S  G  R  M  | G  R  | S  S  ||
 ```
 
 ---
 
-## BI-L7-01. Bilahari Kampita Descent
+## NA-L7-02. Nalinakanti slow gamaka frame
 
-- **Raga:** Bilahari
+- **Raga:** Nalinakanti
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st
 - **Focus:** Both
 - **Speed Drill:** No
-- **Strings & Fingers:** Ascent S R2 G3 P D2 Ṡ. Descent Ṡ N3 D2 P M1 G3 R2 S. M and N are descent-only. N₂ only in P D N₂ D P or P D N₂ P D P.
+- **Strings & Fingers:** No D. Ascent S G R M P N Ṡ. Descent Ṡ N P M G R S.
 - **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
 - **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-S  R  G  P  | D  ,  | Ṡ  ,  ||
-Ṡ  N  ,  D  | P  M  | G  ,  ||
-R  S  ,  S  | ,  S  | ,  ,  ||
-S  R  G  P  | M  G  | R  S  ||
+S  G  R  M  | G  R  | S  S  ||
+S  G  R  M  | P  N  | Ṡ  S  ||
+S  G  R  M  | P  N  | Ṡ  S  ||
 ```
 
 ---
 
-## L6-12. Bilahari #03 — Bhashanga Prayoga Drill (Kaishiki N₂ in P D N₂ D P and P D N₂ P D P)
+## NA-L7-03. Nalinakanti slurred sanchara
 
-- **Raga:** Bilahari
+- **Raga:** Nalinakanti
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Fingering
+- **Focus:** Bowing
 - **Speed Drill:** No
-- **Strings & Fingers:** On Pa string: D2(1st), N3(high 2nd, whole step from D2), and bhashanga N₂(low 2nd, half-step touching D2). Contrast high 2nd N3 in Ṡ N D P (lines 1 and 5) with low 2nd N₂ in P D N₂ D P (lines 2 and 5) and P D N₂ P D P (lines 3 and 6).
-- **Bow Direction:** Slur each bhashanga turn in one bow, (P D N₂ D P) or (P D N₂ P D P), so it sounds vocal.
-- **Bow Region:** Middle-to-upper half.
-- **Articulation:** Always fall from N₂ to D2 or P; never rise from N₂. Keep N3 bright when descending from Ṡ.
-
-```text
-S  R  G  P  | D  Ṡ  | N  D  ||
-P  D  N₂  D  | P  M  | G  R  ||
-S  R  G  P  | D  N₂  | P  D  ||
-P  M  G  R  | G  P  | D  Ṡ  ||
-Ṡ  N  D  P  | D  N₂  | D  P  ||
-P  D  N₂  P  | D  P  | M  G  ||
-R  G  P  M  | G  R  | S  ,  ||
-```
-
----
-
-## AR-L7-01. Arabhi Straight Prayoga (Sri Saraswathi idiom)
-
-- **Raga:** Arabhi
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** Ascent S(0) R2(1) M1(3) P(0) D2(1) Ṡ(3). Descent adds N3(2) and G3(2). Skip G and N on the way up, including across ||.
+- **Strings & Fingers:** No D. Ascent S G R M P N Ṡ. Descent Ṡ N P M G R S.
 - **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
 - **Bow Region:** Middle half.
-- **Articulation:** Keep G and N short; R stays plain. Do not sing P M D S — that turn belongs to Devagandhari.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-S  R  M  P  | D  Ṡ  | N  D  ||
-P  M  G  R  | S  R  | M  P  ||
-D  P  M  G  | R  S  | R  M  ||
-P  D  P  M  | G  R  | S  ,  ||
+S  G  R  M  | P  N  | Ṡ  S  ||
+S  G  R  M  | P  M  | G  S  ||
+S  G  R  M  | P  M  | G  S  ||
 ```
 
 ---
 
-## AR-L7-02. Arabhi Fast Medium Phrasing
+## NA-L7-04. Nalinakanti nyasa release
 
-- **Raga:** Arabhi
+- **Raga:** Nalinakanti
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** No D. Ascent S G R M P N Ṡ. Descent Ṡ N P M G R S.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+S  G  R  M  | P  M  | G  S  ||
+S  G  R  M  | P  N  | P  S  ||
+S  G  R  M  | P  N  | P  S  ||
+```
+
+---
+
+## NI-L7-01. Niroshta characteristic phrase
+
+- **Raga:** Niroshta
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
 - **Focus:** Both
 - **Speed Drill:** No
-- **Strings & Fingers:** Ascent S(0) R2(1) M1(3) P(0) D2(1) Ṡ(3). Descent adds N3(2) and G3(2). Skip G and N on the way up, including across ||.
+- **Strings & Fingers:** Varja M and P. After G3 leap to D2 on the Pa string, then N3 and Ṡ.
 - **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
 - **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-R  M  P  D  | P  M  | G  R  ||
-S  R  M  G  | R  S  | R  M  ||
-P  D  Ṡ  N  | D  P  | M  G  ||
-R  S  ,  S  | ,  S  | ,  ,  ||
+S  R  G  D  | N  S  | R  S  ||
+Ṡ  N  D  G  | R  S  | R  S  ||
+N  D  G  R  | S  R  | G  S  ||
 ```
 
 ---
 
-## DG-L7-01. Devagandhari Deergha Gandhara
+## NI-L7-02. Niroshta slow gamaka frame
 
-- **Raga:** Devagandhari
+- **Raga:** Niroshta
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st
 - **Focus:** Both
 - **Speed Drill:** No
-- **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ. Descent Ṡ N3 D2 N₂ D2 P M1 G3 R2 S. N₂ is the low 2nd finger on Pa, only inside D–N₂–D–P turns. Elongate G3; give R2 a light kampita.
+- **Strings & Fingers:** Varja M and P. After G3 leap to D2 on the Pa string, then N3 and Ṡ.
 - **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
 - **Bow Region:** Middle half.
-- **Articulation:** Hold G3; let R2 oscillate lightly. This is the slow, gamaka-laden Devagandhari colour.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-S  R  ,  G  | ,  ,  | R  S  ||
-S  R  M  P  | D  ,  | Ṡ  ,  ||
-Ṡ  N  D  N₂  | D  P  | M  G  ||
-,  R  S  ,  | S  ,  | S  ,  ||
+Ṡ  N  D  G  | R  S  | R  S  ||
+S  R  G  N  | D  G  | R  S  ||
+N  D  G  R  | S  R  | G  S  ||
 ```
 
 ---
 
-## DG-L7-02. Devagandhari N₂ Turning Prayoga
+## NI-L7-03. Niroshta slurred sanchara
 
-- **Raga:** Devagandhari
+- **Raga:** Niroshta
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Bowing
 - **Speed Drill:** No
-- **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ. Descent Ṡ N3 D2 N₂ D2 P M1 G3 R2 S. N₂ is the low 2nd finger on Pa, only inside D–N₂–D–P turns. Elongate G3; give R2 a light kampita.
+- **Strings & Fingers:** Varja M and P. After G3 leap to D2 on the Pa string, then N3 and Ṡ.
 - **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
 - **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-Ṡ  N  D  N₂  | D  P  | M  G  ||
-R  S  R  M  | P  D  | N₂  D  ||
-P  M  G  ,  | R  S  | R  G  ||
-R  S  ,  S  | ,  S  | ,  ,  ||
+S  R  G  N  | D  G  | R  S  ||
+S  R  G  D  | N  D  | G  S  ||
+N  D  G  R  | S  R  | G  S  ||
 ```
 
 ---
 
-## KE-L7-01. Kedaram Rama Nipai Phrase Colour
+## NI-L7-04. Niroshta nyasa release
 
-- **Raga:** Kedaram
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** No D. Ascent S(0) M1(3) G3(2) M1 P(0) N3(2) Ṡ(3). Descent Ṡ N3 P M1 G3 R2(1) S. R2 is descent-only.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
-
-```text
-S  M  ,  G  | M  P  | N  ,  ||
-Ṡ  ,  N  P  | M  G  | R  S  ||
-S  M  G  M  | P  ,  | N  Ṡ  ||
-N  P  M  G  | R  S  | S  ,  ||
-```
-
----
-
-## KE-L7-02. Kedaram Kampita on G and N
-
-- **Raga:** Kedaram
+- **Raga:** Niroshta
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st
-- **Focus:** Both
+- **Focus:** Bowing
 - **Speed Drill:** No
-- **Strings & Fingers:** No D. Ascent S(0) M1(3) G3(2) M1 P(0) N3(2) Ṡ(3). Descent Ṡ N3 P M1 G3 R2(1) S. R2 is descent-only.
+- **Strings & Fingers:** Varja M and P. After G3 leap to D2 on the Pa string, then N3 and Ṡ.
 - **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
 - **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-S  M  ,  G  | ,  M  | P  ,  ||
-N  ,  Ṡ  ,  | N  ,  | P  ,  ||
-M  ,  G  ,  | R  ,  | S  ,  ||
-S  M  G  M  | P  N  | Ṡ  N  ||
-P  M  G  R  | S  ,  | S  ,  ||
+S  R  G  D  | N  D  | G  S  ||
+S  R  G  D  | N  S  | R  S  ||
+N  D  G  R  | S  R  | G  S  ||
 ```
 
 ---
 
-## BE-L7-01. Begada Characteristic G R G M P
+## L7-03. Shankarabharanam Sanchara & Slurred Phrasing
 
-- **Raga:** Begada
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-2nd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Connects musical phrases across barlines using vocal-style asymmetric slurs (3+3+2 and 4+4).
+- **Bow Direction:** Follow the slur parentheses; change bow silently between phrases.
+- **Bow Region:** Whole bow on 4-note slurs; middle half on 2-note slurs.
+- **Articulation:** Subtle kampita on G3 and N3; clean plain S and P anchors.
+
+```text
+(S  R  G)  (M  | P  ,)  | (D  N)  ||
+(Ṡ  ,  N  D)  | (P  M)  | (G  R)  ||
+(G  M  P  D)  | (N  D  | P  M)  ||
+(G  M  P  G)  | (M  G  | R  S)  ||
+```
+
+---
+
+## SB-L7-01. Shankarabharanam characteristic phrase
+
+- **Raga:** Shankarabharanam
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
 - **Focus:** Both
 - **Speed Drill:** No
-- **Strings & Fingers:** Ascent S G3 R2 G3 M1 P D2 P Ṡ. Descent Ṡ N3 D2 P M1 G3 R2 S. Do not climb S–R or D–N.
+- **Strings & Fingers:** Sa string S(0) R2(1) G3(2) M1(3); Pa string P(0) D2(1) N3(2) Ṡ(3 on the Madhya Pa string). There is no open Ṡ string.
 - **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
 - **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-S  G  ,  R  | G  M  | P  ,  ||
-D  P  Ṡ  ,  | N  D  | P  M  ||
-G  R  S  G  | R  G  | M  P  ||
-D  P  M  G  | R  S  | S  ,  ||
-```
-
----
-
-## BE-L7-02. Begada Slow Descent with N3
-
-- **Raga:** Begada
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** Ascent S G3 R2 G3 M1 P D2 P Ṡ. Descent Ṡ N3 D2 P M1 G3 R2 S. Do not climb S–R or D–N.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
-
-```text
-Ṡ  ,  N  ,  | D  ,  | P  ,  ||
-M  ,  G  ,  | R  ,  | S  ,  ||
-S  G  R  G  | M  P  | D  P  ||
+S  R  G  M  | P  D  | N  S  ||
 Ṡ  N  D  P  | M  G  | R  S  ||
+M  G  R  S  | P  M  | G  S  ||
 ```
 
 ---
 
-## AT-L7-01. Atana Martial P M P G Phrase
+## SB-L7-02. Shankarabharanam slow gamaka frame
 
-- **Raga:** Atana
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** Ascent S R2 M1 P N3 Ṡ (skip G and D). Descent Ṡ N3 D2 P M1 P G3 R2 S. After M1, return to P before G3.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
-
-```text
-S  R  M  P  | N  Ṡ  | N  D  ||
-P  M  P  G  | ,  R  | S  ,  ||
-R  M  P  N  | Ṡ  Ṙ  | Ṡ  N  ||
-D  P  M  P  | G  R  | S  ,  ||
-```
-
----
-
-## AT-L7-02. Atana Kampita on G in Descent
-
-- **Raga:** Atana
+- **Raga:** Shankarabharanam
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st
 - **Focus:** Both
 - **Speed Drill:** No
-- **Strings & Fingers:** Ascent S R2 M1 P N3 Ṡ (skip G and D). Descent Ṡ N3 D2 P M1 P G3 R2 S. After M1, return to P before G3.
+- **Strings & Fingers:** Sa string S(0) R2(1) G3(2) M1(3); Pa string P(0) D2(1) N3(2) Ṡ(3 on the Madhya Pa string). There is no open Ṡ string.
 - **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
 - **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-P  M  P  G  | ,  R  | S  ,  ||
-S  R  M  P  | N  ,  | Ṡ  ,  ||
-Ṡ  N  D  P  | M  P  | G  ,  ||
-R  S  ,  S  | ,  S  | ,  ,  ||
+R  ,  G  ,  | P  ,  | S  ,  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+M  G  R  S  | P  M  | G  S  ||
 ```
 
 ---
 
-## SS-L7-01. Shuddha Saveri Characteristic Phrase
+## SB-L7-03. Shankarabharanam slurred sanchara
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Sa string S(0) R2(1) G3(2) M1(3); Pa string P(0) D2(1) N3(2) Ṡ(3 on the Madhya Pa string). There is no open Ṡ string.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+Ṡ  N  D  P  | M  G  | R  S  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+M  G  R  S  | P  M  | G  S  ||
+```
+
+---
+
+## SB-L7-04. Shankarabharanam nyasa release
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Sa string S(0) R2(1) G3(2) M1(3); Pa string P(0) D2(1) N3(2) Ṡ(3 on the Madhya Pa string). There is no open Ṡ string.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+P  ,  N  ,  | D  ,  | S  ,  ||
+Ṡ  N  D  P  | M  G  | R  S  ||
+M  G  R  S  | P  M  | G  S  ||
+```
+
+---
+
+## SS-L7-01. Shuddha Saveri characteristic phrase
 
 - **Raga:** Shuddha Saveri
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
 - **Focus:** Both
 - **Speed Drill:** No
-- **Strings & Fingers:** Varja G and N. Sa string S(0) R2(1) M1(3). Pa string P(0) D2(1) Ṡ(3).
-- **Bow Direction:** Slur the signature leap in one bow.
-- **Bow Region:** Middle-to-upper half.
-- **Articulation:** Light jaru only between raga neighbours.
+- **Strings & Fingers:** Varja G and N. S R2 M1 P D2 Ṡ.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-S  R  M  P  | D  Ṡ  | ,  ,  ||
-Ṡ  D  P  M  | R  S  | ,  ,  ||
-M  P  D  Ṡ  | D  P  | M  R  ||
-R  M  P  P  | M  R  | S  ,  ||
+S  R  M  P  | D  S  | Ṡ  D  ||
+S  D  P  M  | R  S  | Ṡ  D  ||
+D  P  M  R  | S  R  | M  S  ||
 ```
 
 ---
 
-## SS-L7-02. Shuddha Saveri Sustained Nyasa Swaras
+## SS-L7-02. Shuddha Saveri slow gamaka frame
+
+- **Raga:** Shuddha Saveri
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st
+- **Focus:** Both
+- **Speed Drill:** No
+- **Strings & Fingers:** Varja G and N. S R2 M1 P D2 Ṡ.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+R  ,  M  ,  | P  ,  | S  ,  ||
+Ṡ  D  P  M  | R  S  | Ṡ  D  ||
+D  P  M  R  | S  R  | M  S  ||
+```
+
+---
+
+## SS-L7-03. Shuddha Saveri slurred sanchara
+
+- **Raga:** Shuddha Saveri
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Bowing
+- **Speed Drill:** No
+- **Strings & Fingers:** Varja G and N. S R2 M1 P D2 Ṡ.
+- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
+- **Bow Region:** Middle half.
+- **Articulation:** Stay inside this raga's phrases.
+
+```text
+R  M  P  D  | Ṡ  D  | P  M  ||
+Ṡ  D  P  M  | R  S  | Ṡ  D  ||
+D  P  M  R  | S  R  | M  S  ||
+```
+
+---
+
+## SS-L7-04. Shuddha Saveri nyasa release
 
 - **Raga:** Shuddha Saveri
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st
 - **Focus:** Bowing
 - **Speed Drill:** No
-- **Strings & Fingers:** Varja G and N. Sa string S(0) R2(1) M1(3). Pa string P(0) D2(1) Ṡ(3).
-- **Bow Direction:** Long bows on resting swaras.
-- **Bow Region:** Full bow.
-- **Articulation:** Keep varja fingers off the string.
-
-```text
-R  ,  M  ,  | P  ,  | D  ,  ||
-S  R  M  P  | D  Ṡ  | ,  ,  ||
-D  ,  P  ,  | M  ,  | S  ,  ||
-Ṡ  D  P  M  | R  S  | ,  ,  ||
-```
-
----
-
-## KA-L7-01. Kadanakutuhalam Raghuvamsha Phrase Colour
-
-- **Raga:** Kadanakutuhalam
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** Ascent S R2 M1 D2 N3 G3 P Ṡ. Descent Ṡ N3 D2 P M1 G3 R2 S. The ascent turn is N3 back to G3 then P.
+- **Strings & Fingers:** Varja G and N. S R2 M1 P D2 Ṡ.
 - **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
 - **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
+- **Articulation:** Stay inside this raga's phrases.
 
 ```text
-S  R  M  D  | N  G  | P  ,  ||
-Ṡ  ,  N  D  | P  M  | G  R  ||
-S  R  M  D  | N  G  | P  Ṡ  ||
-N  D  P  M  | G  R  | S  ,  ||
-```
-
----
-
-## KA-L7-02. Kadanakutuhalam Bright G–P Release
-
-- **Raga:** Kadanakutuhalam
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** Ascent S R2 M1 D2 N3 G3 P Ṡ. Descent Ṡ N3 D2 P M1 G3 R2 S. The ascent turn is N3 back to G3 then P.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
-
-```text
-M  D  N  G  | ,  P  | Ṡ  ,  ||
-N  D  P  M  | G  R  | S  ,  ||
-S  R  M  D  | N  G  | P  M  ||
-G  R  S  ,  | S  ,  | S  ,  ||
-```
-
----
-
-## NA-L7-01. Nalinakanti Manaviyalakim Phrase Colour
-
-- **Raga:** Nalinakanti
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** No D. Ascent S G3 R2 M1 P N3 Ṡ. Descent Ṡ N3 P M1 G3 R2 S.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
-
-```text
-S  G  ,  R  | M  P  | N  ,  ||
-Ṡ  ,  N  P  | M  G  | R  S  ||
-M  P  N  Ṡ  | N  P  | M  G  ||
-R  S  S  ,  | S  ,  | S  ,  ||
-```
-
----
-
-## NA-L7-02. Nalinakanti Sustained M and P
-
-- **Raga:** Nalinakanti
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** No D. Ascent S G3 R2 M1 P N3 Ṡ. Descent Ṡ N3 P M1 G3 R2 S.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
-
-```text
-S  G  R  M  | ,  P  | ,  N  ||
-Ṡ  ,  N  P  | ,  M  | G  R  ||
-S  ,  S  ,  | S  ,  | S  ,  ||
-S  G  R  M  | P  N  | Ṡ  N  ||
-P  M  G  R  | S  ,  | S  ,  ||
-```
-
----
-
-## GA-L7-01. Garudadhwani Bright Plain Phrasing
-
-- **Raga:** Garudadhwani
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** Ascent is Shankarabharanam fingering. Descent is Mohanam: Ṡ D2 P G3 R2 S. Do not use M or N on the way down, including across ||.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Most notes stay plain; keep the Mohanam descent clean.
-
-```text
-S  R  G  M  | P  D  | N  Ṡ  ||
-D  P  G  R  | S  R  | G  M  ||
-P  D  Ṡ  D  | P  G  | R  S  ||
-D  P  G  R  | S  ,  | S  ,  ||
-```
-
----
-
-## GA-L7-02. Garudadhwani Sustained D and G
-
-- **Raga:** Garudadhwani
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** Ascent is Shankarabharanam fingering. Descent is Mohanam: Ṡ D2 P G3 R2 S. Do not use M or N on the way down, including across ||.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside the raga prayogas.
-
-```text
-P  D  ,  Ṡ  | ,  D  | P  ,  ||
-G  ,  R  ,  | S  ,  | S  ,  ||
-S  R  G  M  | P  D  | N  Ṡ  ||
-D  P  G  R  | S  ,  | S  ,  ||
-```
-
----
-
-## NI-L7-01. Niroshta Characteristic Phrase
-
-- **Raga:** Niroshta
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** No
-- **Strings & Fingers:** Varja M and P. After G3(2) on Sa, leap to D2(1) on the Madhya Pa string, then N3(2) and Ṡ(3).
-- **Bow Direction:** Slur the signature leap in one bow.
-- **Bow Region:** Middle-to-upper half.
-- **Articulation:** Light jaru only between raga neighbours.
-
-```text
-S  R  G  D  | N  Ṡ  | ,  ,  ||
-Ṡ  N  D  G  | R  S  | ,  ,  ||
-G  D  N  Ṡ  | N  D  | G  R  ||
-R  G  D  D  | G  R  | S  ,  ||
-```
-
----
-
-## NI-L7-02. Niroshta Sustained Nyasa Swaras
-
-- **Raga:** Niroshta
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st
-- **Focus:** Bowing
-- **Speed Drill:** No
-- **Strings & Fingers:** Varja M and P. After G3(2) on Sa, leap to D2(1) on the Madhya Pa string, then N3(2) and Ṡ(3).
-- **Bow Direction:** Long bows on resting swaras.
-- **Bow Region:** Full bow.
-- **Articulation:** Keep varja fingers off the string.
-
-```text
-R  ,  G  ,  | D  ,  | N  ,  ||
-S  R  G  D  | N  Ṡ  | ,  ,  ||
-N  ,  D  ,  | G  ,  | S  ,  ||
-Ṡ  N  D  G  | R  S  | ,  ,  ||
+P  ,  D  ,  | P  ,  | S  ,  ||
+Ṡ  D  P  M  | R  S  | Ṡ  D  ||
+D  P  M  R  | S  R  | M  S  ||
 ```
 
 ---

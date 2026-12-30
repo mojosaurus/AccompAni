@@ -19,6 +19,13 @@ ANYA_PRAYOGAS = {
             ["Ṡ", "N", "D", "N2", "D", "P"],
         ]
     },
+    "begada": {
+        "N2": [
+            ["P", "D", "N2", "D", "P"],
+            ["G", "M", "P", "D", "N2", "D", "P"],
+            ["M", "P", "D", "N2", "D", "P"],
+        ]
+    },
 }
 
 TALA_ANGAS = {
@@ -27,6 +34,10 @@ TALA_ANGAS = {
     "Chaturasra Rupaka Tala (2+4)": [2, 4],
     "Tisra Triputa Tala (3+2+2)": [3, 2, 2],
     "Chaturasra Matya Tala (4+2+4)": [4, 2, 4],
+    "Chaturasra Dhruva Tala (4+2+4+4)": [4, 2, 4, 4],
+    "Misra Jhampa Tala (7+1+2)": [7, 1, 2],
+    "Khanda Ata Tala (5+5+2+2)": [5, 5, 2, 2],
+    "Sankeerna Eka Tala (9)": [9],
 }
 
 
@@ -151,16 +162,19 @@ def check_exercise(
 
     for idx, line in enumerate(notation, start=1):
         got = beats_in_line(line)
-        if got != beats:
-            errors.append(f"[TALA] {ex_id} L{idx}: expected {beats}, got {got}")
+        if beats <= 0 or got == 0 or got % beats != 0:
+            errors.append(f"[TALA] {ex_id} L{idx}: expected a multiple of {beats} aksharas, got {got}")
+            continue
+        cycles = got // beats
         if angas:
             parts = split_angas(line)
-            if len(parts) != len(angas):
+            expected_angas = list(angas) * cycles
+            if len(parts) != len(expected_angas):
                 errors.append(
-                    f"[TALA] {ex_id} L{idx}: expected {len(angas)} angas, got {len(parts)}"
+                    f"[TALA] {ex_id} L{idx}: expected {len(expected_angas)} angas, got {len(parts)}"
                 )
             else:
-                for anga_idx, (part, expected) in enumerate(zip(parts, angas), start=1):
+                for anga_idx, (part, expected) in enumerate(zip(parts, expected_angas), start=1):
                     count = len([tok for tok in part.split() if tok])
                     if count != expected:
                         errors.append(
@@ -195,6 +209,32 @@ def check_exercise(
             errors.append(f"[BHASHANGA] {ex_id} {where}: ascending from N₂")
         if (prev.base, note.base) in illegal_moves:
             errors.append(f"[VAKRA] {ex_id} {where}: illegal move {prev.raw} -> {note.raw}")
+        attested = raga.get("attestedTransitions") or []
+        if attested and prev.base != note.base:
+            pair_ok = False
+            window = bases[max(0, k - 4) : k + 5]
+            joined = " ".join(window)
+            for phrase in attested:
+                raw_tokens = phrase.split() if isinstance(phrase, str) else list(phrase)
+                tokens = []
+                for tok in raw_tokens:
+                    base = tok.replace(".", "")
+                    if base[:1] in TARA:
+                        base = TARA[base[:1]] + base[1:]
+                    if base.endswith("₂"):
+                        base = base[:-1] + "2"
+                    tokens.append(base.replace("N2", "N2"))
+                if prev.base in tokens and note.base in tokens:
+                    for i in range(len(tokens) - 1):
+                        if tokens[i] == prev.base and tokens[i + 1] == note.base:
+                            pair_ok = True
+                            break
+                if pair_ok:
+                    break
+            if not pair_ok:
+                errors.append(
+                    f"[VAKRA] {ex_id} {where}: {prev.raw} -> {note.raw} is not an attested transition"
+                )
 
     rules = dict(ANYA_PRAYOGAS.get(raga_id) or {})
     extra_anya = raga.get("anyaSwaraPrayogas") or raga.get("anya_swara_prayogas")
@@ -246,6 +286,41 @@ def check_exercise(
                 errors.append(f"[ENDING] {ex_id}: ends on {last.raw}, expected madhya S")
 
     return errors
+
+
+def padding_issues(exercise: dict) -> List[str]:
+    """Flag filler lines that only repeat Sa or close with empty Sa padding."""
+    issues: List[str] = []
+    ex_id = exercise.get("id") or "?"
+    if str(ex_id).startswith("L0-"):
+        return issues
+    for idx, line in enumerate(exercise.get("notation") or [], start=1):
+        tokens = []
+        for anga in split_angas(line):
+            tokens.extend(tok for tok in anga.split() if tok)
+        sounded = [tok for tok in tokens if tok != ","]
+        if len(sounded) >= 3 and all(tok == "S" for tok in sounded):
+            issues.append(f"[PAD] {ex_id} L{idx}: filler line of repeated Sa")
+        if tokens[-4:] == ["S", ",", "S", ","] and len(set(sounded)) == 1:
+            issues.append(f"[PAD] {ex_id} L{idx}: trailing Sa padding")
+    return issues
+
+
+def duplicate_notation_issues(exercises: Sequence[dict]) -> List[str]:
+    seen: Dict[Tuple[str, int, Tuple[str, ...]], str] = {}
+    issues: List[str] = []
+    for exercise in exercises:
+        key = (
+            exercise.get("ragaId") or "",
+            int(exercise.get("levelNum") or 0),
+            tuple(exercise.get("notation") or []),
+        )
+        prev = seen.get(key)
+        if prev:
+            issues.append(f"[DUP] {exercise.get('id')} repeats notation of {prev}")
+        else:
+            seen[key] = exercise.get("id") or "?"
+    return issues
 
 
 def check_exercises(

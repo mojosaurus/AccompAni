@@ -35,4 +35,11 @@ assert.equal(N.frequencyForSwara({ base: "N", oct: -1, swara: ".N" }, ratios, 44
 const rupaka = N.parseNotationLine("S  R  | S  R  G  M  ||", 0, 1);
 assert.equal(rupaka.beats, 6);
 
+const twoCycles = N.parseNotationLine("S  R  G  M  | P  D  N  Ṡ  ||", 0, 1);
+assert.equal(twoCycles.beats, 8);
+assert.equal(twoCycles.angas.length, 2);
+
+const dhruva = N.parseNotationLine("S  R  G  M  | G  R  | S  R  G  R  | S  R  G  M  ||", 0, 1);
+assert.equal(dhruva.beats, 14);
+
 console.log("notation tests passed");

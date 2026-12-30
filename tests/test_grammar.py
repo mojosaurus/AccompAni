@@ -2,7 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
-from helpers.grammar import check_exercise, check_exercises
+from helpers.grammar import check_exercise, check_exercises, duplicate_notation_issues, padding_issues
 from helpers.markdown_exporter import load_curriculum
 from helpers.swara_generator import CarnaticSwaraGenerator, RAGA_REGISTRY, Tala
 
@@ -50,9 +50,11 @@ class CurriculumGrammarTests(unittest.TestCase):
         omitted = {item["name"] for item in self.curriculum.get("omittedRagas") or []}
         self.assertIn("Kannada", omitted)
 
-    def test_mayamalavagowla_keeps_42_exercises(self) -> None:
+    def test_mayamalavagowla_keeps_original_exercises(self) -> None:
+        originals = [ex for ex in self.curriculum["exercises"] if ex["ragaId"] == "mayamalavagowla" and str(ex["id"]).startswith("L")]
+        self.assertEqual(len(originals), 42)
         count = sum(1 for ex in self.curriculum["exercises"] if ex["ragaId"] == "mayamalavagowla")
-        self.assertEqual(count, 42)
+        self.assertGreaterEqual(count, 42)
 
     def test_existing_exercise_notation_is_preserved(self) -> None:
         by_id = {ex["id"]: ex for ex in self.curriculum["exercises"]}
@@ -165,6 +167,64 @@ class CurriculumGrammarTests(unittest.TestCase):
             atana,
         )
         self.assertTrue(any("G" in err or "VAKRA" in err or "DIR" in err for err in illegal_atana), msg=illegal_atana)
+
+    def test_generated_exercises_avoid_sa_padding_and_duplicates(self) -> None:
+        generated = [ex for ex in self.curriculum["exercises"] if not str(ex["id"]).startswith("L")]
+        pad = []
+        for ex in generated:
+            pad.extend(padding_issues(ex))
+        self.assertEqual(pad, [])
+        self.assertEqual(duplicate_notation_issues(generated), [])
+
+    def test_alankarams_are_ordered_from_simple_to_complex(self) -> None:
+        for raga_id in COVERED_RAGAS | {"malahari"}:
+            als = [ex for ex in self.curriculum["exercises"] if ex["ragaId"] == raga_id and ex["levelNum"] == 5]
+            self.assertTrue(als, msg=raga_id)
+            complexities = [ex.get("complexity", 0) for ex in als]
+            self.assertEqual(complexities, sorted(complexities), msg=raga_id)
+            self.assertTrue(any(ex.get("complexity", 0) >= 90 for ex in als), msg=raga_id)
+
+    def test_multi_cycle_and_variable_length_lines_keep_tala(self) -> None:
+        raga = self.raga_map["mayamalavagowla"]
+        errors = check_exercise(
+            {
+                "id": "yati-demo",
+                "tala": "Chaturasra Eka Tala (4)",
+                "beatsPerCycle": 4,
+                "notation": [
+                    "S  R  G  M  ||",
+                    "S  R  G  M  | P  D  N  Ṡ  ||",
+                    "Ṡ  N  D  P  | M  G  R  S  ||",
+                ],
+            },
+            raga,
+            require_madhya_sa_ending=True,
+        )
+        self.assertEqual(errors, [])
+
+    def test_doubtful_vakra_moves_are_rejected(self) -> None:
+        begada = self.raga_map["begada"]
+        errors = check_exercise(
+            {
+                "id": "begada-sgmd",
+                "notation": ["S  G  M  D  | P  M  | G  R  ||", "S  G  R  G  | M  G  | R  S  ||"],
+                "beatsPerCycle": 8,
+                "tala": "Adi Tala (4+2+2)",
+            },
+            begada,
+        )
+        self.assertTrue(errors)
+        kadana = self.raga_map["kadanakutuhalam"]
+        errors = check_exercise(
+            {
+                "id": "kadana-mn",
+                "notation": ["S  R  M  N  | G  P  | S  R  ||", "M  D  N  G  | P  M  | G  S  ||"],
+                "beatsPerCycle": 8,
+                "tala": "Adi Tala (4+2+2)",
+            },
+            kadana,
+        )
+        self.assertTrue(any("M" in err and "N" in err or "VAKRA" in err for err in errors), msg=errors)
 
     def test_raga_sources_are_recorded(self) -> None:
         for raga in self.curriculum["ragas"]:

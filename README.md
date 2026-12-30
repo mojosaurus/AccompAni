@@ -30,11 +30,13 @@ Levels:
 2. Janta varisai
 3. Mandra and melsthayi extensions
 4. Dhatu varisai
-5. Alankarams
+5. Alankaram, ordered within each raga from simplest to most complex
 7. Gamaka and phrasing
 8. Speed building
 
-Mayamalavagowla keeps its original 42 exercises. Malahari keeps its original three exercises, now placed in the matching skill levels. Shankarabharanam has the full standard Sarali and Janta sets. Each other covered raga has a graded set at every level above, adapted to that raga rather than copied from Mayamalavagowla.
+Original Mayamalavagowla, Malahari, and other previously published exercises keep their notation. Thin levels are filled with additional studies. Malahari now has a full progression. Each raga has an Alankaram section ordered from simplest to most complex, not in the traditional Dhruva-to-Eka sequence.
+
+Alankaram lines may span more than one tala cycle, and yati patterns such as srotovaha and gopuccha may change length from line to line while the tala pulse stays intact. Sources for the sapta-tala patterns include [shivkumar.org](https://www.shivkumar.org/music/basics/alankaram.htm), [sriku.org](https://sriku.org/notations/alankarams.html), and [Karthika Prasanth](https://karthikaprasanth.com/carnatic-music-online-lessons/saptha-tala-alankaram/).
 
 Covered ragas: Mayamalavagowla, Malahari, Shankarabharanam, Mohanam, Hamsadhwani, Bilahari, Arabhi, Devagandhari, Kedaram (taught for the request name *Kedar*), Begada, Atana, Shuddha Saveri, Kadanakutuhalam, Nalinakanti, Garudadhwani, and Niroshta.
 
@@ -44,7 +46,7 @@ Where traditions differ, the app records the chosen version on the raga card:
 
 - Mohanam is taught with R2 G3 D2; parentage is variously given as Harikambhoji, Kalyani, or Shankarabharanam.
 - Shuddha Saveri is filed under Shankarabharanam, noting that the same varja scale can be derived from other melas.
-- Begada follows the 29th-mela N3 outline `S G R G M P D P Ṡ / Ṡ N D P M G R S`. Darbar’s Harikambhoji / N2 version is noted and not mixed in.
+- Begada keeps the vakra outline and adds the attested bhashanga turn `P D N₂ D P`. Straight `S G M D` is rejected.
 - Atana follows Wikipedia’s `S R M P N Ṡ / Ṡ N D P M P G R S`. Anya G2 and N2 are omitted because a beginner-safe prayoga set could not be pinned tightly enough.
 - Devagandhari uses the bhashanga descent `Ṡ N3 D2 N2 D2 P`.
 - Kedaram is the Carnatic raga, not Hindustani Kedar.
