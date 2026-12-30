@@ -8,43 +8,59 @@ The breakthrough came when my nephew-in-law, *Anirudh* or *Ani*, as we call him�
 
 **Project AccompAni** is a grammatically strict Carnatic violin practice companion and interactive playalong designed for students progressing systematically through *Abhyasa Ganam* (technical foundational exercises).
 
-## Pedagogical Philosophy
+## Violin Tuning
 
-Every exercise in **AccompAni** adheres strictly to Carnatic *Sthayi* (octave) grammar and first-position Carnatic violin tuning (`.P – S – P – Ṡ`):
+Carnatic violin tuning is **`.S – .P – S – P`**:
 
-- **No Ungrammatical Octave Wrapping:** Phrases stay strictly within **`[S, R, G, M, P, D, N, Ṡ]`**. Ascending lines never drop abruptly from `Ṡ` back to `S`, and descending lines never jump upward mid-phrase.
-- **Step-by-Step Skill Progression:** Exercises are organized into four progressive modules inside *Sarali Varisai* before advancing to *Janta Varisai*:
-  1. **Bounded Motifs (*Alankara Varisai*):** Exhaustive pure-stepwise 4-note motifs shifting within `[S .. Ṡ]` to build left-hand finger independence and clean `M ↔ P` string crossings.
-  2. **Cumulative Ceilings (*Sarali Sthayi Extensions*):** Progressive range expansions (`S → M`, `S → P`, `S → D`, `S → N`, `S → Ṡ`) anchored back to Shadjam for pitch intonation against the Tambura.
-  3. **Bowing & Kala (*Sanchara Bowing & Tri-Kala*):** Separate bows (`⊓` Down-bow / `∨` Up-bow), 2-note *Jodi* slurs, 4-note *Anga* slurs spanning across tala bars, and 2nd-speed (*Dvitiya Kala*) exercises.
-  4. **Bounded Thirds (*Entry-Level Dhatu Varisai*):** Exhaustive single-skip intervals (`leap ≤ 2`) strictly bounded between `S` and `Ṡ` to train 1st-to-3rd finger spacing.
+- 4th / lowest string: Mandra Sa (`.S`)
+- 3rd string: Mandra Pa (`.P`)
+- 2nd string: Madhya Sa (`S`)
+- 1st / highest string: Madhya Pa (`P`)
 
-## How Exhaustiveness & Ragam/Level Compliance Are Guaranteed
+There is no open Tara Sa string. `Ṡ` is the 3rd finger on the Madhya Pa string. Melsthayi notes above `Ṡ` (`Ṙ Ġ Ṁ Ṗ`) are played further up that same string with a position shift. In the mandra sthayi, `.D` and `.N` sit on the Mandra Pa string, while `.S` and any lower-string fingers sit on the Mandra Sa string.
 
-Rather than picking notes from the 12 chromatic *swarasthanas*, the generator treats a raga and practice level as a **formal constraint-satisfaction system** over scale degrees:
+## Graded Curriculum
 
-1. **Ragam Compliance via Scale-Degree Indexing (`0 .. N-1`):**
-   Every exercise is generated purely over the ordered scale indices of the chosen raga (`S=0, R=1, G=2, M=3, P=4, D=5, N=6, Ṡ=7` for a 7-note *Sampoorna* raga like Shankarabharanam, or `0..5` for a 5-note *Audava* raga like Mohanam). Because notes are never sampled outside the raga's ordered scale array, **no foreign notes (*anya swaras*) or omitted notes (*varjya swaras*) can ever appear**.
-2. **Formal Pruning of the Universal Motif Space ($8^3 = 512$ Candidates):**
-   Starting from all possible 4-note sequences rooted at tonic `0` ($s_0 = 0$), four Carnatic grammar and skill-level predicates filter the entire search space exhaustively:
-   - **1-Octave *Sthayi* Boundary:** $0 \le s_i \le 7$ and $s_i + k \le 7$ (prevents ungrammatical `Ṡ → S` drops and stays within first-position violin tuning).
-   - **No Adjacent Repeats (*Janta* Exclusion):** $s_i \ne s_{i+1}$ (excludes *Janta Varisai* double-strokes).
-   - **No Octave Leaps (*Sthayi Varisai* Exclusion):** $\vert{}s_{i+1} - s_i\vert{} < 7$.
-   - **Step-Interval Ceiling (*Sarali* Difficulty Tier):**
-     - **Module 01 (*Bounded Motifs*, $\max \vert{}s_{i+1} - s_i\vert{} = 1$):** Exhaustively yields **all 3** mathematically possible pure-stepwise 4-note motifs (`S R S R`, `S R G R`, `S R G M`).
-     - **Module 04 (*Bounded Thirds*, $\max \vert{}s_{i+1} - s_i\vert{} = 2$):** Exhaustively yields **all 20** mathematically possible single-skip 4-note motifs (from `S R S G` up to `S G P N`), sorted progressively by interval sum and span.
-3. **Exhaustive vs. Curated Scope:**
-   Modules **01 (3 exercises)** and **04 (20 exercises)** are **mathematically exhaustive** over all valid 4-note seeds. Modules **02 (*Cumulative Ceilings*, 6 exercises)** and **03 (*Bowing & Kala*, 7 exercises)** are **pedagogically curated** canonical drills—since an 8-note cycle has $2^7 = 128$ arbitrary slur partitions, enumerating every possible slur split would include unmusical bowings (such as slurring 7 notes and playing 1 note at the tip).
+The app ships a 62-exercise curriculum in nine levels of increasing complexity:
+
+0. Open strings and bow basics
+1. Sarali Varisai
+2. Janta Varisai
+3. Mandra and melsthayi extensions
+4. Dhatu Varisai
+5. Sapta Tala Alankarams
+6. Grammar-strict janya ragas (Mohanam, Hamsadhwani, Malahari, Bilahari)
+7. Early gamaka and phrasing
+8. Speed building
+
+Each exercise shows its focus (**Bowing**, **Fingering**, or **Both**), whether it is a speed drill, and its fingering, bowing, and articulation guidance. The catalog can be filtered by level, raga, focus, and speed drill. The speed-building method is included in the app.
+
+The six ragas are Mayamalavagowla, Shankarabharanam, Mohanam, Hamsadhwani, Malahari, and Bilahari. Playback uses each raga’s own swarasthanas, including Bilahari’s bhashanga `N₂`, plus mandra and tara octaves, karvai sustains, the different talas, slurs, and 2nd/3rd/4th-speed groups.
+
+## Supplementary Practice
+
+The earlier generated modules remain available as **supplementary practice**:
+
+- Stepwise motifs (formerly labeled Alankara Varisai; true Sapta Tala Alankarams are Level 5)
+- Cumulative sthayi extensions
+- Bowing and kala drills, with compact 2nd-speed groups such as `SR GM PD NṠ`
+- Single-skip motifs
+
+These supplementary sets are generated for every raga the generator can run. Ascending lines follow arohanam; descending lines follow avarohanam. Generated phrases are checked so they do not introduce foreign swaras, illegal ascent notes, or broken tala counts.
 
 ## Playalong Features
 
 - **Continuous 4-String Tambura:** Synthesized in real time via the Web Audio API, defaulted to **Shruti E** (`3 Katta`), **Pa** string tuning, and **Volume 50**.
-- **Violin Bowing & Slur Visualization:** Renders curved slur arcs (`⌒`) and alternating Down-bow (`⊓`) / Up-bow (`∨`) markings directly above the notation, with legato audio phrasing across slurred notes.
-- **Cross-Device Responsive UI:** Designed for laptop/desktop, iPad/tablet, and mobile browsers on Chrome and Safari, with a collapsible control bar on small screens so notation stays prominent on a music stand.
+- **Violin Bowing & Slur Visualization:** Renders curved slur arcs and alternating Down-bow (`⊓`) / Up-bow (`∨`) markings above the notation.
+- **Cross-Device Responsive UI:** Designed for laptop/desktop, iPad/tablet, and mobile browsers, with a collapsible control bar on small screens.
 
-## Local Generation & Development
-
-To regenerate the Markdown exercise books in `output/` and preview locally using `uv`:
+## Local Generation, Tests & Development
 
 ```bash
+uv run main.py --generate-only
+python3 -m unittest discover -s tests -v
+node tests/test_notation.mjs
 uv run main.py
+```
+
+The tests check every curriculum exercise for allowed swaras, directional and bhashanga rules (including across avartanam boundaries), tala counts, and endings on madhya Sa. They also regenerate supplementary output for all six ragas and confirm that compact 2nd-speed groups occupy one akshara per pair.

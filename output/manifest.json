@@ -1,54 +1,197 @@
 {
   "project": "Project AccompAni",
-  "raga_default": "shankarabharanam",
+  "raga_default": "mayamalavagowla",
+  "tuning": ".S – .P – S – P",
   "modules": [
     {
-      "id": "bounded_motifs",
-      "number": "01",
-      "title": "Bounded Motifs",
-      "carnatic_name": "Alankara Varisai",
-      "description": "Stepwise and vakra 4-note motifs shifting strictly within S to \u1e60 with zero octave wrapping.",
-      "accent": "#008272",
-      "exercise_count": 3,
+      "id": "level_0",
+      "number": "00",
+      "title": "Open Strings & Bow Basics",
+      "carnatic_name": "Level 0",
+      "description": "Karvai, string crossing, and first-position placement.",
+      "accent": "#2d89ef",
+      "exercise_count": 4,
+      "levelNum": 0,
       "files": {
-        "shankarabharanam": "output/bounded_motifs.md"
+        "all": "output/level_0.md"
+      }
+    },
+    {
+      "id": "level_1",
+      "number": "01",
+      "title": "Sarali Varisai",
+      "carnatic_name": "Level 1",
+      "description": "The 14 standard Sarali Varisai in Mayamalavagowla.",
+      "accent": "#2d89ef",
+      "exercise_count": 14,
+      "levelNum": 1,
+      "files": {
+        "all": "output/level_1.md"
+      }
+    },
+    {
+      "id": "level_2",
+      "number": "02",
+      "title": "Janta Varisai",
+      "carnatic_name": "Level 2",
+      "description": "Doubled-note sphuritam drills, including the extended karvai set.",
+      "accent": "#2d89ef",
+      "exercise_count": 12,
+      "levelNum": 2,
+      "files": {
+        "all": "output/level_2.md"
+      }
+    },
+    {
+      "id": "level_3",
+      "number": "03",
+      "title": "Sthayi Extensions",
+      "carnatic_name": "Level 3",
+      "description": "Mandra and melsthayi work on the Sa–Pa–Sa–Pa violin.",
+      "accent": "#2d89ef",
+      "exercise_count": 4,
+      "levelNum": 3,
+      "files": {
+        "all": "output/level_3.md"
+      }
+    },
+    {
+      "id": "level_4",
+      "number": "04",
+      "title": "Dhatu Varisai",
+      "carnatic_name": "Level 4",
+      "description": "Skips, zigzags, and string-crossing pivots.",
+      "accent": "#2d89ef",
+      "exercise_count": 4,
+      "levelNum": 4,
+      "files": {
+        "all": "output/level_4.md"
+      }
+    },
+    {
+      "id": "level_5",
+      "number": "05",
+      "title": "Sapta Tala Alankarams",
+      "carnatic_name": "Level 5",
+      "description": "Eka, Rupaka, Triputa, and Matya alankarams.",
+      "accent": "#2d89ef",
+      "exercise_count": 4,
+      "levelNum": 5,
+      "files": {
+        "all": "output/level_5.md"
+      }
+    },
+    {
+      "id": "level_6",
+      "number": "06",
+      "title": "Janya Ragas",
+      "carnatic_name": "Level 6",
+      "description": "Grammar-strict Mohanam, Hamsadhwani, Malahari, and Bilahari.",
+      "accent": "#2d89ef",
+      "exercise_count": 12,
+      "levelNum": 6,
+      "files": {
+        "all": "output/level_6.md"
+      }
+    },
+    {
+      "id": "level_7",
+      "number": "07",
+      "title": "Gamaka & Phrasing",
+      "carnatic_name": "Level 7",
+      "description": "Jaru, kampita, and slurred sanchara.",
+      "accent": "#2d89ef",
+      "exercise_count": 3,
+      "levelNum": 7,
+      "files": {
+        "all": "output/level_7.md"
+      }
+    },
+    {
+      "id": "level_8",
+      "number": "08",
+      "title": "Speed Building",
+      "carnatic_name": "Level 8",
+      "description": "Tri-kala ladders and agility drills.",
+      "accent": "#2d89ef",
+      "exercise_count": 5,
+      "levelNum": 8,
+      "files": {
+        "all": "output/level_8.md"
+      }
+    },
+    {
+      "id": "bounded_motifs",
+      "number": "S",
+      "title": "Supplementary Stepwise Motifs",
+      "carnatic_name": "Supplementary Practice",
+      "description": "Existing stepwise motifs, kept as extra practice and labeled supplementary.",
+      "accent": "#da532c",
+      "exercise_count": 14,
+      "levelNum": 9,
+      "files": {
+        "mayamalavagowla": "output/bounded_motifs_mayamalavagowla.md",
+        "shankarabharanam": "output/bounded_motifs_shankarabharanam.md",
+        "mohanam": "output/bounded_motifs_mohanam.md",
+        "hamsadhwani": "output/bounded_motifs_hamsadhwani.md",
+        "malahari": "output/bounded_motifs_malahari.md",
+        "bilahari": "output/bounded_motifs_bilahari.md"
       }
     },
     {
       "id": "cumulative_ceilings",
-      "number": "02",
-      "title": "Cumulative Ceilings",
-      "carnatic_name": "Sarali Sthayi Extensions",
-      "description": "Progressive range expansions (S\u2192M, S\u2192P, S\u2192D, S\u2192N, S\u2192\u1e60) anchored back to Shadjam.",
-      "accent": "#0078d4",
-      "exercise_count": 6,
+      "number": "S",
+      "title": "Supplementary Sthayi Extensions",
+      "carnatic_name": "Supplementary Practice",
+      "description": "Existing ceiling drills, regenerated with arohanam/avarohanam and kept as extra practice.",
+      "accent": "#da532c",
+      "exercise_count": 32,
+      "levelNum": 9,
       "files": {
-        "shankarabharanam": "output/cumulative_ceilings.md"
+        "mayamalavagowla": "output/cumulative_ceilings_mayamalavagowla.md",
+        "shankarabharanam": "output/cumulative_ceilings_shankarabharanam.md",
+        "mohanam": "output/cumulative_ceilings_mohanam.md",
+        "hamsadhwani": "output/cumulative_ceilings_hamsadhwani.md",
+        "malahari": "output/cumulative_ceilings_malahari.md",
+        "bilahari": "output/cumulative_ceilings_bilahari.md"
       }
     },
     {
       "id": "bowing_and_kala",
-      "number": "03",
-      "title": "Bowing & Kala",
-      "carnatic_name": "Sanchara Bowing & Tri-Kala",
-      "description": "Separate bows (\u2293 / \u2228), 2-note Jodi slurs, 4-note Anga slurs across bar lines, and 2nd-speed Dvitiya Kala.",
-      "accent": "#4f46e5",
-      "exercise_count": 7,
+      "number": "S",
+      "title": "Supplementary Bowing & Kala",
+      "carnatic_name": "Supplementary Practice",
+      "description": "Existing bowing and 2nd-speed drills, with compact 2nd-speed groups so playback stays in tala.",
+      "accent": "#da532c",
+      "exercise_count": 26,
+      "levelNum": 9,
       "files": {
-        "shankarabharanam": "output/bowing_and_kala.md"
+        "mayamalavagowla": "output/bowing_and_kala_mayamalavagowla.md",
+        "shankarabharanam": "output/bowing_and_kala_shankarabharanam.md",
+        "mohanam": "output/bowing_and_kala_mohanam.md",
+        "hamsadhwani": "output/bowing_and_kala_hamsadhwani.md",
+        "malahari": "output/bowing_and_kala_malahari.md",
+        "bilahari": "output/bowing_and_kala_bilahari.md"
       }
     },
     {
       "id": "bounded_thirds",
-      "number": "04",
-      "title": "Bounded Thirds",
-      "carnatic_name": "Entry-Level Dhatu Varisai",
-      "description": "Controlled single-skip intervals (leap \u2264 2) strictly bounded between S and \u1e60.",
-      "accent": "#b45309",
-      "exercise_count": 20,
+      "number": "S",
+      "title": "Supplementary Single-Skip Motifs",
+      "carnatic_name": "Supplementary Practice",
+      "description": "Existing leap-2 motifs, kept as extra practice rather than mixed into Sarali.",
+      "accent": "#da532c",
+      "exercise_count": 82,
+      "levelNum": 9,
       "files": {
-        "shankarabharanam": "output/bounded_thirds.md"
+        "mayamalavagowla": "output/bounded_thirds_mayamalavagowla.md",
+        "shankarabharanam": "output/bounded_thirds_shankarabharanam.md",
+        "mohanam": "output/bounded_thirds_mohanam.md",
+        "hamsadhwani": "output/bounded_thirds_hamsadhwani.md",
+        "malahari": "output/bounded_thirds_malahari.md",
+        "bilahari": "output/bounded_thirds_bilahari.md"
       }
     }
-  ]
+  ],
+  "catalog": "output/catalog.json"
 }

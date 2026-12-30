@@ -35,8 +35,8 @@ def main() -> None:
     parser.add_argument("--port", type=int, default=8000, help="Local server port (default: 8000)")
     args = parser.parse_args()
 
-    shankarabharanam = RAGA_REGISTRY["shankarabharanam"]
-    gen = CarnaticSwaraGenerator(raga=shankarabharanam)
+    mayamalavagowla = RAGA_REGISTRY["mayamalavagowla"]
+    gen = CarnaticSwaraGenerator(raga=mayamalavagowla)
     adi_tala = Tala(name="Adi", angas=[4, 2, 2], nadai=1)
 
     exported = export_all_markdown_books(
