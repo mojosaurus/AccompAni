@@ -2,32 +2,11 @@
 
 > Tri-kala ladders and agility drills.
 
-- **Total Exercises:** 43
+- **Total Exercises:** 60
 
 ---
 
-## AR-L8-01. Arabhi tri-kala ladder
-
-- **Raga:** Arabhi
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** Yes
-- **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ, skipping G and N. Descent restores N3 and G3 briefly.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
-
-```text
-S  R  M  P  | D  Ṡ  | N  S  ||
-D  P  M  G  | R  S  | R  M  ||
-P  D  P  M  | G  R  | S  S  ||
-P  D  P  M  | G  R  | S  S  ||
-```
-
----
-
-## AR-L8-02. Arabhi fast neighbour bursts
+## AR-L8-01. Arabhi second-speed phrase 1
 
 - **Raga:** Arabhi
 - **Tala:** Adi Tala (4+2+2)
@@ -35,61 +14,75 @@ P  D  P  M  | G  R  | S  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ, skipping G and N. Descent restores N3 and G3 briefly.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Arabhi phrasing on .S – .P – S – P.
 
 ```text
-D  P  M  G  | R  S  | R  M  ||
-P  D  P  M  | G  R  | S  S  ||
-P  D  P  M  | G  R  | S  S  ||
+SRMP DṠDP SRMP DṠDP | DṠDP DṠDP | DṠDP DṠDP ||
+S R M P | M G | R S ||
 ```
 
 ---
 
-## AR-L8-03. Arabhi fast phrase sprint
+## AR-L8-02. Arabhi second-speed phrase 2
 
 - **Raga:** Arabhi
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ, skipping G and N. Descent restores N3 and G3 briefly.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Arabhi phrasing on .S – .P – S – P.
 
 ```text
-P  D  P  M  | G  R  | S  S  ||
-S  R  M  P  | D  P  | M  S  ||
-S  R  M  P  | D  Ṡ  | N  S  ||
-P  D  P  M  | G  R  | S  S  ||
+ṠNDP MG RS ṠNDP | MG RS | RS RS ||
+S R M P | M G | R S ||
 ```
 
 ---
 
-## AT-L8-01. Atana tri-kala ladder
+## AR-L8-03. Arabhi second-speed phrase 3
 
-- **Raga:** Atana
+- **Raga:** Arabhi
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
-- **Strings & Fingers:** Ascent S R M P N Ṡ. Descent Ṡ N D P M P G R S. After M, return through P before G.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ, skipping G and N. Descent restores N3 and G3 briefly.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Arabhi phrasing on .S – .P – S – P.
 
 ```text
-S  R  M  P  | N  Ṡ  | N  S  ||
-S  R  M  P  | G  R  | S  S  ||
-S  R  M  P  | N  P  | M  S  ||
-S  R  M  P  | N  P  | M  S  ||
+RMPD ṠNDP RMPD ṠNDP | ṠNDP ṠNDP | ṠNDP ṠNDP ||
+S R M P | M G | R S ||
 ```
 
 ---
 
-## AT-L8-02. Atana fast neighbour bursts
+## AR-L8-04. Arabhi second-speed phrase 4
+
+- **Raga:** Arabhi
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent S R2 M1 P D2 Ṡ, skipping G and N. Descent restores N3 and G3 briefly.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Arabhi phrasing on .S – .P – S – P.
+
+```text
+DPMG RS RM DPMG | RS RM | RM RM ||
+S R M P | M G | R S ||
+```
+
+---
+
+## AT-L8-03. Atana second-speed phrase 3
 
 - **Raga:** Atana
 - **Tala:** Adi Tala (4+2+2)
@@ -97,19 +90,37 @@ S  R  M  P  | N  P  | M  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent S R M P N Ṡ. Descent Ṡ N D P M P G R S. After M, return through P before G.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Atana phrasing on .S – .P – S – P.
 
 ```text
-S  R  M  P  | G  R  | S  S  ||
-S  R  M  P  | N  P  | M  S  ||
-S  R  M  P  | N  P  | M  S  ||
+RMPN ṠNDP RMPN ṠNDP | ṠNDP ṠNDP | ṠNDP ṠNDP ||
+S R M P | G R | S S ||
 ```
 
 ---
 
-## AT-L8-03. Atana fast phrase sprint
+## AT-L8-04. Atana second-speed phrase 4
+
+- **Raga:** Atana
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent S R M P N Ṡ. Descent Ṡ N D P M P G R S. After M, return through P before G.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Atana phrasing on .S – .P – S – P.
+
+```text
+PMPG RS RM PMPG | RS RM | RM RM ||
+S R M P | G R | S S ||
+```
+
+---
+
+## AT-L8-04-b. Atana second-speed M P N
 
 - **Raga:** Atana
 - **Tala:** Adi Tala (4+2+2)
@@ -117,20 +128,37 @@ S  R  M  P  | N  P  | M  S  ||
 - **Focus:** Both
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent S R M P N Ṡ. Descent Ṡ N D P M P G R S. After M, return through P before G.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Atana phrasing on .S – .P – S – P.
 
 ```text
-S  R  M  P  | N  P  | M  S  ||
-S  R  M  P  | M  P  | G  S  ||
-S  R  M  P  | N  Ṡ  | N  S  ||
-S  R  M  P  | N  Ṡ  | N  S  ||
+SRMP NṠND PMPG RSRM | PNṠN DPMP | GRS RSRM ||
+S R M P | G R | S S ||
 ```
 
 ---
 
-## BE-L8-99. Begada level 8 phrase study
+## BE-L8-01. Begada second-speed phrase 1
+
+- **Raga:** Begada
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent S G R G M P D P Ṡ. Descent Ṡ N3 D P M G R S. N₂ only in P D N₂ D P. Do not climb S–R, M–D, or D–N.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Begada phrasing on .S – .P – S – P.
+
+```text
+SGRG MP DP SGRG | MP DP | DP DP ||
+S G R G | M G | R S ||
+```
+
+---
+
+## BE-L8-03. Begada second-speed vakra phrase
 
 - **Raga:** Begada
 - **Tala:** Adi Tala (4+2+2)
@@ -138,39 +166,37 @@ S  R  M  P  | N  Ṡ  | N  S  ||
 - **Focus:** Both
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent S G R G M P D P Ṡ. Descent Ṡ N3 D P M G R S. N₂ only in P D N₂ D P. Do not climb S–R, M–D, or D–N.
-- **Bow Direction:** Separate bows.
-- **Bow Region:** Middle half.
-- **Articulation:** Use only this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Begada phrasing on .S – .P – S – P.
 
 ```text
-S  G  R  G  | M  G  | R  S  ||
-S  G  R  G  | M  G  | R  S  ||
+SGRG MGRS SGRG MGRS | MP DP | ṠN DP ||
+S G R G | M G | R S ||
 ```
 
 ---
 
-## BI-L8-01. Bilahari tri-kala ladder
+## BE-L8-04. Begada second-speed phrase 4
 
-- **Raga:** Bilahari
+- **Raga:** Begada
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
-- **Strings & Fingers:** Ascent like Mohanam. Descent adds N3 and M1. N₂ only in P D N₂ D P or P D N₂ P D P.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Strings & Fingers:** Ascent S G R G M P D P Ṡ. Descent Ṡ N3 D P M G R S. N₂ only in P D N₂ D P. Do not climb S–R, M–D, or D–N.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Begada phrasing on .S – .P – S – P.
 
 ```text
-S  R  G  P  | D  S  | R  S  ||
-Ṡ  N  D  P  | M  G  | R  S  ||
-S  R  G  P  | M  G  | R  S  ||
-P  M  G  R  | S  R  | G  S  ||
+PDN₂ DP MG PDN₂ | DP MG | MG MG ||
+S G R G | M G | R S ||
 ```
 
 ---
 
-## BI-L8-02. Bilahari fast neighbour bursts
+## BI-L8-01. Bilahari second-speed phrase 1
 
 - **Raga:** Bilahari
 - **Tala:** Adi Tala (4+2+2)
@@ -178,40 +204,94 @@ P  M  G  R  | S  R  | G  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent like Mohanam. Descent adds N3 and M1. N₂ only in P D N₂ D P or P D N₂ P D P.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Bilahari phrasing on .S – .P – S – P.
 
 ```text
-Ṡ  N  D  P  | M  G  | R  S  ||
-S  R  G  P  | M  G  | R  S  ||
-P  M  G  R  | S  R  | G  S  ||
+SRGP DṠDP SRGP DṠDP | DṠDP DṠDP | DṠDP DṠDP ||
+S R G P | M G | R S ||
 ```
 
 ---
 
-## BI-L8-03. Bilahari fast phrase sprint
+## BI-L8-02. Bilahari second-speed phrase 2
 
 - **Raga:** Bilahari
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent like Mohanam. Descent adds N3 and M1. N₂ only in P D N₂ D P or P D N₂ P D P.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Bilahari phrasing on .S – .P – S – P.
 
 ```text
-S  R  G  P  | M  G  | R  S  ||
-S  R  G  P  | D  P  | G  S  ||
-S  R  G  P  | D  S  | R  S  ||
-P  M  G  R  | S  R  | G  S  ||
+ṠNDP MG RS ṠNDP | MG RS | RS RS ||
+S R G P | M G | R S ||
 ```
 
 ---
 
-## DG-L8-03. Devagandhari fast phrase sprint
+## BI-L8-04. Bilahari second-speed phrase 4
+
+- **Raga:** Bilahari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent like Mohanam. Descent adds N3 and M1. N₂ only in P D N₂ D P or P D N₂ P D P.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Bilahari phrasing on .S – .P – S – P.
+
+```text
+GP DM GR SR | GP DM | GR SR ||
+S R G P | M G | R S ||
+```
+
+---
+
+## DG-L8-01. Devagandhari second-speed phrase 1
+
+- **Raga:** Devagandhari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent S R M P D Ṡ. Descent Ṡ N3 D N₂ D P M G R S. Elongate G3; light kampita on R2.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Devagandhari phrasing on .S – .P – S – P.
+
+```text
+SRGR SR MP SRGR | SR MP | MP MP ||
+S R G R | S R | R S ||
+```
+
+---
+
+## DG-L8-03. Devagandhari second-speed phrase 3
+
+- **Raga:** Devagandhari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent S R M P D Ṡ. Descent Ṡ N3 D N₂ D P M G R S. Elongate G3; light kampita on R2.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Devagandhari phrasing on .S – .P – S – P.
+
+```text
+SRMP DṠDP SRMP DṠDP | DṠDP DṠDP | DṠDP DṠDP ||
+S R G R | S R | R S ||
+```
+
+---
+
+## DG-L8-03-b. Devagandhari second-speed phrase
 
 - **Raga:** Devagandhari
 - **Tala:** Adi Tala (4+2+2)
@@ -219,41 +299,18 @@ P  M  G  R  | S  R  | G  S  ||
 - **Focus:** Both
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent S R M P D Ṡ. Descent Ṡ N3 D N₂ D P M G R S. Elongate G3; light kampita on R2.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Devagandhari phrasing on .S – .P – S – P.
 
 ```text
-M  G  R  S  | S  R  | M  S  ||
-S  R  M  P  | M  G  | R  S  ||
-S  R  G  R  | S  R  | M  S  ||
-S  R  G  R  | S  R  | M  S  ||
+SRGR SRMP DṠND N₂DP | MG RS | RG RS ||
+S R G R | S R | R S ||
 ```
 
 ---
 
-## GA-L8-01. Garudadhwani tri-kala ladder
-
-- **Raga:** Garudadhwani
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** Yes
-- **Strings & Fingers:** Ascent is Shankarabharanam. Descent is Mohanam: Ṡ D P G R S. No M or N on the way down.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
-
-```text
-S  R  G  M  | P  D  | P  S  ||
-S  D  P  G  | R  S  | R  S  ||
-S  R  G  P  | D  P  | G  S  ||
-D  P  G  R  | S  R  | G  S  ||
-```
-
----
-
-## GA-L8-02. Garudadhwani fast neighbour bursts
+## GA-L8-01. Garudadhwani second-speed phrase 1
 
 - **Raga:** Garudadhwani
 - **Tala:** Adi Tala (4+2+2)
@@ -261,40 +318,75 @@ D  P  G  R  | S  R  | G  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent is Shankarabharanam. Descent is Mohanam: Ṡ D P G R S. No M or N on the way down.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Garudadhwani phrasing on .S – .P – S – P.
 
 ```text
-S  D  P  G  | R  S  | R  S  ||
-S  R  G  P  | D  P  | G  S  ||
-D  P  G  R  | S  R  | G  S  ||
+SRGM PDNṠ SRGM PDNṠ | PDNṠ PDNṠ | PDNṠ PDNṠ ||
+S R G M | P G | R S ||
 ```
 
 ---
 
-## HA-L8-01. Hamsadhwani tri-kala ladder
+## GA-L8-02. Garudadhwani second-speed phrase 2
 
-- **Raga:** Hamsadhwani
+- **Raga:** Garudadhwani
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
-- **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2), then Ṡ(3).
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Strings & Fingers:** Ascent is Shankarabharanam. Descent is Mohanam: Ṡ D P G R S. No M or N on the way down.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Garudadhwani phrasing on .S – .P – S – P.
 
 ```text
-S  R  G  P  | N  Ṡ  | Ṡ  N  ||
-Ṡ  N  P  G  | R  S  | Ṡ  N  ||
-SR  GP  PN  PG  | RS  SR  | RS  S,  ||
-N  P  G  R  | S  R  | G  S  ||
+ṠDPG RS RG ṠDPG | RS RG | RG RG ||
+S R G M | P G | R S ||
 ```
 
 ---
 
-## HA-L8-02. Hamsadhwani fast neighbour bursts
+## GA-L8-03. Garudadhwani second-speed phrase 3
+
+- **Raga:** Garudadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent is Shankarabharanam. Descent is Mohanam: Ṡ D P G R S. No M or N on the way down.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Garudadhwani phrasing on .S – .P – S – P.
+
+```text
+RGMP DP GR RGMP | DP GR | GR GR ||
+S R G M | P G | R S ||
+```
+
+---
+
+## GA-L8-04. Garudadhwani second-speed phrase 4
+
+- **Raga:** Garudadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent is Shankarabharanam. Descent is Mohanam: Ṡ D P G R S. No M or N on the way down.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Garudadhwani phrasing on .S – .P – S – P.
+
+```text
+PDNṠ DP GR PDNṠ | DP GR | GR GR ||
+S R G M | P G | R S ||
+```
+
+---
+
+## HA-L8-01. Hamsadhwani second-speed phrase 1
 
 - **Raga:** Hamsadhwani
 - **Tala:** Adi Tala (4+2+2)
@@ -302,40 +394,113 @@ N  P  G  R  | S  R  | G  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2), then Ṡ(3).
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Hamsadhwani phrasing on .S – .P – S – P.
 
 ```text
-SRSR  RGRG  GPGP  NPNP  | PGRS  RS  | RS  S,  ||
-Ṡ  N  P  G  | R  S  | Ṡ  N  ||
-N  P  G  R  | S  R  | G  S  ||
+SRGP NṠNP SRGP NṠNP | NṠNP NṠNP | NṠNP NṠNP ||
+S R G P | G R | G S ||
 ```
 
 ---
 
-## HA-L8-03. Hamsadhwani fast phrase sprint
+## HA-L8-02. Hamsadhwani second-speed phrase 2
 
 - **Raga:** Hamsadhwani
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2), then Ṡ(3).
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Hamsadhwani phrasing on .S – .P – S – P.
 
 ```text
-S  R  G  P  | N  Ṡ  | Ṡ  N  ||
-SRGP  ṠNPG  PGRS  RS,S  | SRGP  RS,S  | S,S,  S,S,  ||
-Ṡ  N  P  G  | R  S  | Ṡ  N  ||
-N  P  G  R  | S  R  | G  S  ||
+ĠṘṠN PG RS ĠṘṠN | PG RS | RS RS ||
+S R G P | G R | G S ||
 ```
 
 ---
 
-## KA-L8-99. Kadanakutuhalam level 8 phrase study
+## HA-L8-03. Hamsadhwani second-speed phrase 3
+
+- **Raga:** Hamsadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2), then Ṡ(3).
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Hamsadhwani phrasing on .S – .P – S – P.
+
+```text
+RGPN ṠNPG RGPN ṠNPG | ṠNPG ṠNPG | ṠNPG ṠNPG ||
+S R G P | G R | G S ||
+```
+
+---
+
+## HA-L8-04. Hamsadhwani second-speed phrase 4
+
+- **Raga:** Hamsadhwani
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Varja M and D. From open P(0) leap to N3(2), then Ṡ(3).
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Hamsadhwani phrasing on .S – .P – S – P.
+
+```text
+NPGR SRGP NPGR SRGP | SRGP SRGP | SRGP SRGP ||
+S R G P | G R | G S ||
+```
+
+---
+
+## KA-L8-01. Kadanakutuhalam second-speed phrase 1
+
+- **Raga:** Kadanakutuhalam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent S R M D N G P Ṡ. Descent Ṡ N D P M G R S. Do not play M–N or R–G.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Kadanakutuhalam phrasing on .S – .P – S – P.
+
+```text
+SRMD NG PṠ SRMD | NG PṠ | PṠ PṠ ||
+Ṡ N D P | M G | R S ||
+```
+
+---
+
+## KA-L8-02. Kadanakutuhalam second-speed phrase 2
+
+- **Raga:** Kadanakutuhalam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent S R M D N G P Ṡ. Descent Ṡ N D P M G R S. Do not play M–N or R–G.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Kadanakutuhalam phrasing on .S – .P – S – P.
+
+```text
+ṠNDP MG RS ṠNDP | MG RS | RS RS ||
+Ṡ N D P | M G | R S ||
+```
+
+---
+
+## KA-L8-04. Kadanakutuhalam second-speed vakra ascent
 
 - **Raga:** Kadanakutuhalam
 - **Tala:** Adi Tala (4+2+2)
@@ -343,18 +508,37 @@ N  P  G  R  | S  R  | G  S  ||
 - **Focus:** Both
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent S R M D N G P Ṡ. Descent Ṡ N D P M G R S. Do not play M–N or R–G.
-- **Bow Direction:** Separate bows.
-- **Bow Region:** Middle half.
-- **Articulation:** Use only this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Kadanakutuhalam phrasing on .S – .P – S – P.
 
 ```text
-S  R  M  D  | N  G  | P  S  ||
-S  R  M  D  | N  G  | P  S  ||
+SRMD NGPṠ ṠNDP MGRS | SRMD NGPṠ | ṠNDP MGRS ||
+N G P Ṡ | N D | P S ||
 ```
 
 ---
 
-## KE-L8-03. Kedaram fast phrase sprint
+## KE-L8-02. Kedaram second-speed phrase 2
+
+- **Raga:** Kedaram
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** No D. Ascent S M G M P N Ṡ. Descent Ṡ N P M G R S. R only on the way down.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Kedaram phrasing on .S – .P – S – P.
+
+```text
+ṠNPM GR SM ṠNPM | GR SM | SM SM ||
+S M G M | P M | R S ||
+```
+
+---
+
+## KE-L8-02-b. Kedaram second-speed M G M
 
 - **Raga:** Kedaram
 - **Tala:** Adi Tala (4+2+2)
@@ -362,41 +546,37 @@ S  R  M  D  | N  G  | P  S  ||
 - **Focus:** Both
 - **Speed Drill:** Yes
 - **Strings & Fingers:** No D. Ascent S M G M P N Ṡ. Descent Ṡ N P M G R S. R only on the way down.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Kedaram phrasing on .S – .P – S – P.
 
 ```text
-S  M  G  M  | P  N  | Ṡ  S  ||
-S  M  G  M  | P  M  | G  S  ||
-S  M  G  M  | P  N  | P  S  ||
-S  M  G  M  | P  N  | P  S  ||
+SMGM PMGM SMGM PNṠN | PM GR | SM RS ||
+S M G M | P M | R S ||
 ```
 
 ---
 
-## ML-L8-01. Malahari tri-kala ladder
+## KE-L8-03. Kedaram second-speed descent
 
-- **Raga:** Malahari
+- **Raga:** Kedaram
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
 - **Focus:** Both
 - **Speed Drill:** Yes
-- **Strings & Fingers:** Ascent S(0) R1(1) M1(3, skip G) P(0) D1(1) Ṡ(3). Descent adds G3 from above only.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Strings & Fingers:** No D. Ascent S M G M P N Ṡ. Descent Ṡ N P M G R S. R only on the way down.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Kedaram phrasing on .S – .P – S – P.
 
 ```text
-R  S  R  M  | P  D  | Ṡ  D  ||
-P  M  G  R  | S  R  | M  P  ||
-D  P  M  G  | R  S  | S  S  ||
-D  P  M  G  | R  S  | S  S  ||
+ṠNPM GRSM ṠNPM GRSM | MG MP | MG RS ||
+S M G M | P M | R S ||
 ```
 
 ---
 
-## ML-L8-02. Malahari fast neighbour bursts
+## ML-L8-03. Malahari second-speed phrase 3
 
 - **Raga:** Malahari
 - **Tala:** Adi Tala (4+2+2)
@@ -404,19 +584,18 @@ D  P  M  G  | R  S  | S  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent S(0) R1(1) M1(3, skip G) P(0) D1(1) Ṡ(3). Descent adds G3 from above only.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Malahari phrasing on .S – .P – S – P.
 
 ```text
-P  M  G  R  | S  R  | M  P  ||
-D  P  M  G  | R  S  | S  S  ||
-D  P  M  G  | R  S  | S  S  ||
+RM PD ṠD PM | RM PD | ṠD PM ||
+S R M P | M G | R S ||
 ```
 
 ---
 
-## ML-L8-03. Malahari fast phrase sprint
+## ML-L8-03-b. Malahari second-speed descent
 
 - **Raga:** Malahari
 - **Tala:** Adi Tala (4+2+2)
@@ -424,15 +603,32 @@ D  P  M  G  | R  S  | S  S  ||
 - **Focus:** Both
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Ascent S(0) R1(1) M1(3, skip G) P(0) D1(1) Ṡ(3). Descent adds G3 from above only.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Malahari phrasing on .S – .P – S – P.
 
 ```text
-D  P  M  G  | R  S  | S  S  ||
-S  R  M  P  | D  P  | M  G  ||
-R  S  R  M  | P  D  | Ṡ  D  ||
-D  P  M  G  | R  S  | S  S  ||
+ṠDPD PMGR ṠDPD PMGR | MG RS | RM PD ||
+S R M P | M G | R S ||
+```
+
+---
+
+## ML-L8-04. Malahari second-speed phrase 4
+
+- **Raga:** Malahari
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Ascent S(0) R1(1) M1(3, skip G) P(0) D1(1) Ṡ(3). Descent adds G3 from above only.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Malahari phrasing on .S – .P – S – P.
+
+```text
+MG RS RM PD | MG RS | RM PD ||
+S R M P | M G | R S ||
 ```
 
 ---
@@ -480,28 +676,7 @@ PPMM  GGRR  MMGG  RRSS  | SSRR  GGMM  | RRSS  S,S,  ||
 
 ---
 
-## MM-L8-01. Mayamalavagowla tri-kala ladder
-
-- **Raga:** Mayamalavagowla
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** Yes
-- **Strings & Fingers:** Sa string S(0) R1(1 close to nut) G3(2 wide) M1(3). Pa string P(0) D1(1) N3(2) Ṡ(3).
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
-
-```text
-S  R  G  M  | P  D  | N  Ṡ  ||
-Ṡ  N  D  P  | M  G  | R  S  ||
-SR  GM  PN  DP  | MS  SR  | RS  S,  ||
-M  G  R  S  | S  R  | G  S  ||
-```
-
----
-
-## MM-L8-02. Mayamalavagowla fast neighbour bursts
+## MM-L8-01. Mayamalavagowla second-speed phrase 1
 
 - **Raga:** Mayamalavagowla
 - **Tala:** Adi Tala (4+2+2)
@@ -509,35 +684,70 @@ M  G  R  S  | S  R  | G  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Sa string S(0) R1(1 close to nut) G3(2 wide) M1(3). Pa string P(0) D1(1) N3(2) Ṡ(3).
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Mayamalavagowla phrasing on .S – .P – S – P.
 
 ```text
-SRSR  RGRG  GPGP  NDND  | DPRS  RS  | RS  S,  ||
-Ṡ  N  D  P  | M  G  | R  S  ||
-M  G  R  S  | S  R  | G  S  ||
+SRGM PMGR SRGM PMGR | PMGR PMGR | PMGR PMGR ||
+S R G M | G R | G S ||
 ```
 
 ---
 
-## MM-L8-03. Mayamalavagowla fast phrase sprint
+## MM-L8-02. Mayamalavagowla second-speed phrase 2
 
 - **Raga:** Mayamalavagowla
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Sa string S(0) R1(1 close to nut) G3(2 wide) M1(3). Pa string P(0) D1(1) N3(2) Ṡ(3).
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Mayamalavagowla phrasing on .S – .P – S – P.
 
 ```text
-S  R  G  M  | P  D  | N  Ṡ  ||
-SRGM  ṠNDP  PMGR  RS,S  | SRGM  RS,S  | S,S,  S,S,  ||
-Ṡ  N  D  P  | M  G  | R  S  ||
-M  G  R  S  | S  R  | G  S  ||
+PDNṠ ṠNDP PDNṠ ṠNDP | ṠNDP ṠNDP | ṠNDP ṠNDP ||
+S R G M | G R | G S ||
+```
+
+---
+
+## MM-L8-03. Mayamalavagowla second-speed phrase 3
+
+- **Raga:** Mayamalavagowla
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Sa string S(0) R1(1 close to nut) G3(2 wide) M1(3). Pa string P(0) D1(1) N3(2) Ṡ(3).
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Mayamalavagowla phrasing on .S – .P – S – P.
+
+```text
+MGRS RGMP MGRS RGMP | RGMP RGMP | RGMP RGMP ||
+S R G M | G R | G S ||
+```
+
+---
+
+## MM-L8-04. Mayamalavagowla second-speed phrase 4
+
+- **Raga:** Mayamalavagowla
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Sa string S(0) R1(1 close to nut) G3(2 wide) M1(3). Pa string P(0) D1(1) N3(2) Ṡ(3).
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Mayamalavagowla phrasing on .S – .P – S – P.
+
+```text
+DNṠṘ ṠNDP DNṠṘ ṠNDP | ṠNDP ṠNDP | ṠNDP ṠNDP ||
+S R G M | G R | G S ||
 ```
 
 ---
@@ -562,28 +772,7 @@ GPDṠ  ṘṠDP  GPDṠ  DPGR  | SRGP  DPGR  | S.DSR  GPDṠ  ||
 
 ---
 
-## MO-L8-01. Mohanam tri-kala ladder
-
-- **Raga:** Mohanam
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** Yes
-- **Strings & Fingers:** Varja M and N. S(0) R2(1) G3(2) then open P(0); D2(1); Ṡ(3).
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
-
-```text
-S  R  G  P  | D  Ṡ  | Ṡ  D  ||
-Ṡ  D  P  G  | R  S  | Ṡ  D  ||
-SR  GP  PD  PG  | RS  SR  | RS  S,  ||
-D  P  G  R  | S  R  | G  S  ||
-```
-
----
-
-## MO-L8-02. Mohanam fast neighbour bursts
+## MO-L8-01. Mohanam second-speed phrase 1
 
 - **Raga:** Mohanam
 - **Tala:** Adi Tala (4+2+2)
@@ -591,61 +780,75 @@ D  P  G  R  | S  R  | G  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Varja M and N. S(0) R2(1) G3(2) then open P(0); D2(1); Ṡ(3).
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Mohanam phrasing on .S – .P – S – P.
 
 ```text
-SRSR  RGRG  GPGP  DPDP  | PGRS  RS  | RS  S,  ||
-Ṡ  D  P  G  | R  S  | Ṡ  D  ||
-D  P  G  R  | S  R  | G  S  ||
+SRGP DṠDP SRGP DṠDP | DṠDP DṠDP | DṠDP DṠDP ||
+S R G P | G R | G S ||
 ```
 
 ---
 
-## MO-L8-03. Mohanam fast phrase sprint
+## MO-L8-02. Mohanam second-speed phrase 2
 
 - **Raga:** Mohanam
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Varja M and N. S(0) R2(1) G3(2) then open P(0); D2(1); Ṡ(3).
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Mohanam phrasing on .S – .P – S – P.
 
 ```text
-S  R  G  P  | D  Ṡ  | Ṡ  D  ||
-SRGP  ṠDPG  PGRS  RS,S  | SRGP  RS,S  | S,S,  S,S,  ||
-Ṡ  D  P  G  | R  S  | Ṡ  D  ||
-D  P  G  R  | S  R  | G  S  ||
+ĠṘṠD PG RS ĠṘṠD | PG RS | RS RS ||
+S R G P | G R | G S ||
 ```
 
 ---
 
-## NA-L8-01. Nalinakanti tri-kala ladder
+## MO-L8-03. Mohanam second-speed phrase 3
 
-- **Raga:** Nalinakanti
+- **Raga:** Mohanam
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
-- **Strings & Fingers:** No D. Ascent S G R M P N Ṡ. Descent Ṡ N P M G R S.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Strings & Fingers:** Varja M and N. S(0) R2(1) G3(2) then open P(0); D2(1); Ṡ(3).
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Mohanam phrasing on .S – .P – S – P.
 
 ```text
-S  G  R  M  | P  N  | P  S  ||
-S  G  R  M  | G  R  | S  S  ||
-S  G  R  M  | P  N  | Ṡ  S  ||
-S  G  R  M  | P  N  | Ṡ  S  ||
+RGPD ṠDPG RGPD ṠDPG | ṠDPG ṠDPG | ṠDPG ṠDPG ||
+S R G P | G R | G S ||
 ```
 
 ---
 
-## NA-L8-02. Nalinakanti fast neighbour bursts
+## MO-L8-04. Mohanam second-speed phrase 4
+
+- **Raga:** Mohanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Varja M and N. S(0) R2(1) G3(2) then open P(0); D2(1); Ṡ(3).
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Mohanam phrasing on .S – .P – S – P.
+
+```text
+DPGR SRGP DPGR SRGP | SRGP SRGP | SRGP SRGP ||
+S R G P | G R | G S ||
+```
+
+---
+
+## NA-L8-02. Nalinakanti second-speed phrase 2
 
 - **Raga:** Nalinakanti
 - **Tala:** Adi Tala (4+2+2)
@@ -653,19 +856,37 @@ S  G  R  M  | P  N  | Ṡ  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** No D. Ascent S G R M P N Ṡ. Descent Ṡ N P M G R S.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Nalinakanti phrasing on .S – .P – S – P.
 
 ```text
-S  G  R  M  | G  R  | S  S  ||
-S  G  R  M  | P  N  | Ṡ  S  ||
-S  G  R  M  | P  N  | Ṡ  S  ||
+ṠNPM GR SG ṠNPM | GR SG | SG SG ||
+P M G R | S G | R S ||
 ```
 
 ---
 
-## NA-L8-03. Nalinakanti fast phrase sprint
+## NA-L8-03. Nalinakanti second-speed phrase 3
+
+- **Raga:** Nalinakanti
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** No D. Ascent S G R M P N Ṡ. Descent Ṡ N P M G R S.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Nalinakanti phrasing on .S – .P – S – P.
+
+```text
+GRMP NP MG GRMP | NP MG | MG MG ||
+P M G R | S G | R S ||
+```
+
+---
+
+## NA-L8-04. Nalinakanti second-speed phrase
 
 - **Raga:** Nalinakanti
 - **Tala:** Adi Tala (4+2+2)
@@ -673,41 +894,18 @@ S  G  R  M  | P  N  | Ṡ  S  ||
 - **Focus:** Both
 - **Speed Drill:** Yes
 - **Strings & Fingers:** No D. Ascent S G R M P N Ṡ. Descent Ṡ N P M G R S.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Nalinakanti phrasing on .S – .P – S – P.
 
 ```text
-S  G  R  M  | P  N  | Ṡ  S  ||
-S  G  R  M  | P  M  | G  S  ||
-S  G  R  M  | P  N  | P  S  ||
-S  G  R  M  | P  N  | P  S  ||
+SGRM PNṠN ṠNPM GRSG | RMPN ṠNPM | GRSG RMPS ||
+P M G R | S G | R S ||
 ```
 
 ---
 
-## NI-L8-01. Niroshta tri-kala ladder
-
-- **Raga:** Niroshta
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** Yes
-- **Strings & Fingers:** Varja M and P. After G3 leap to D2 on the Pa string, then N3 and Ṡ.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
-
-```text
-S  R  G  D  | N  S  | R  S  ||
-Ṡ  N  D  G  | R  S  | R  S  ||
-S  R  G  N  | D  G  | R  S  ||
-N  D  G  R  | S  R  | G  S  ||
-```
-
----
-
-## NI-L8-02. Niroshta fast neighbour bursts
+## NI-L8-02. Niroshta second-speed phrase 2
 
 - **Raga:** Niroshta
 - **Tala:** Adi Tala (4+2+2)
@@ -715,35 +913,51 @@ N  D  G  R  | S  R  | G  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Varja M and P. After G3 leap to D2 on the Pa string, then N3 and Ṡ.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Niroshta phrasing on .S – .P – S – P.
 
 ```text
-Ṡ  N  D  G  | R  S  | R  S  ||
-S  R  G  N  | D  G  | R  S  ||
-N  D  G  R  | S  R  | G  S  ||
+ṠNDG RS RG ṠNDG | RS RG | RG RG ||
+S R G D | G R | G S ||
 ```
 
 ---
 
-## NI-L8-03. Niroshta fast phrase sprint
+## NI-L8-03. Niroshta second-speed phrase 3
 
 - **Raga:** Niroshta
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Varja M and P. After G3 leap to D2 on the Pa string, then N3 and Ṡ.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Niroshta phrasing on .S – .P – S – P.
 
 ```text
-S  R  G  N  | D  G  | R  S  ||
-S  R  G  D  | N  D  | G  S  ||
-S  R  G  D  | N  S  | R  S  ||
-N  D  G  R  | S  R  | G  S  ||
+RGDN ṠNDG RGDN ṠNDG | ṠNDG ṠNDG | ṠNDG ṠNDG ||
+S R G D | G R | G S ||
+```
+
+---
+
+## NI-L8-04. Niroshta second-speed phrase 4
+
+- **Raga:** Niroshta
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Varja M and P. After G3 leap to D2 on the Pa string, then N3 and Ṡ.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Niroshta phrasing on .S – .P – S – P.
+
+```text
+NDGR SR GD NDGR | SR GD | GD GD ||
+S R G D | G R | G S ||
 ```
 
 ---
@@ -789,28 +1003,7 @@ SRGM  PDPM  GMGR  SRGM  | PDNṠ  NDPD  | PMGR  S,S,  ||
 
 ---
 
-## SB-L8-01. Shankarabharanam tri-kala ladder
-
-- **Raga:** Shankarabharanam
-- **Tala:** Adi Tala (4+2+2)
-- **Kala:** 1st-3rd
-- **Focus:** Both
-- **Speed Drill:** Yes
-- **Strings & Fingers:** Sa string S(0) R2(1) G3(2) M1(3); Pa string P(0) D2(1) N3(2) Ṡ(3 on the Madhya Pa string). There is no open Ṡ string.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
-
-```text
-S  R  G  M  | P  D  | N  Ṡ  ||
-Ṡ  N  D  P  | M  G  | R  S  ||
-SR  GM  PN  DP  | MS  SR  | RS  S,  ||
-M  G  R  S  | P  M  | G  S  ||
-```
-
----
-
-## SB-L8-02. Shankarabharanam fast neighbour bursts
+## SB-L8-01. Shankarabharanam second-speed phrase 1
 
 - **Raga:** Shankarabharanam
 - **Tala:** Adi Tala (4+2+2)
@@ -818,61 +1011,75 @@ M  G  R  S  | P  M  | G  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Sa string S(0) R2(1) G3(2) M1(3); Pa string P(0) D2(1) N3(2) Ṡ(3 on the Madhya Pa string). There is no open Ṡ string.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Shankarabharanam phrasing on .S – .P – S – P.
 
 ```text
-SRSR  RGRG  GPGP  NDND  | DPRS  RS  | RS  S,  ||
-Ṡ  N  D  P  | M  G  | R  S  ||
-M  G  R  S  | P  M  | G  S  ||
+SRGM PDNṠ SRGM PDNṠ | PDNṠ PDNṠ | PDNṠ PDNṠ ||
+S R G M | G R | G S ||
 ```
 
 ---
 
-## SB-L8-03. Shankarabharanam fast phrase sprint
+## SB-L8-02. Shankarabharanam second-speed phrase 2
 
 - **Raga:** Shankarabharanam
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Sa string S(0) R2(1) G3(2) M1(3); Pa string P(0) D2(1) N3(2) Ṡ(3 on the Madhya Pa string). There is no open Ṡ string.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Shankarabharanam phrasing on .S – .P – S – P.
 
 ```text
-S  R  G  M  | P  D  | N  Ṡ  ||
-SRGM  ṠNDP  PMGR  RS,S  | SRGM  RS,S  | S,S,  S,S,  ||
-Ṡ  N  D  P  | M  G  | R  S  ||
-M  G  R  S  | P  M  | G  S  ||
+ṠNDP MGRS ṠNDP MGRS | MGRS MGRS | MGRS MGRS ||
+S R G M | G R | G S ||
 ```
 
 ---
 
-## SS-L8-01. Shuddha Saveri tri-kala ladder
+## SB-L8-03. Shankarabharanam second-speed phrase 3
 
-- **Raga:** Shuddha Saveri
+- **Raga:** Shankarabharanam
 - **Tala:** Adi Tala (4+2+2)
 - **Kala:** 1st-3rd
-- **Focus:** Both
+- **Focus:** Fingering
 - **Speed Drill:** Yes
-- **Strings & Fingers:** Varja G and N. S R2 M1 P D2 Ṡ.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Strings & Fingers:** Sa string S(0) R2(1) G3(2) M1(3); Pa string P(0) D2(1) N3(2) Ṡ(3 on the Madhya Pa string). There is no open Ṡ string.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Shankarabharanam phrasing on .S – .P – S – P.
 
 ```text
-S  R  M  P  | D  Ṡ  | Ṡ  D  ||
-Ṡ  D  P  M  | R  S  | Ṡ  D  ||
-SR  MP  PD  PM  | RS  SR  | RS  S,  ||
-D  P  M  R  | S  R  | M  S  ||
+RGMP DNṠṘ RGMP DNṠṘ | DNṠṘ DNṠṘ | DNṠṘ DNṠṘ ||
+S R G M | G R | G S ||
 ```
 
 ---
 
-## SS-L8-02. Shuddha Saveri fast neighbour bursts
+## SB-L8-04. Shankarabharanam second-speed phrase 4
+
+- **Raga:** Shankarabharanam
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Sa string S(0) R2(1) G3(2) M1(3); Pa string P(0) D2(1) N3(2) Ṡ(3 on the Madhya Pa string). There is no open Ṡ string.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Shankarabharanam phrasing on .S – .P – S – P.
+
+```text
+ĠṘṠN DP MG ĠṘṠN | DP MG | MG MG ||
+S R G M | G R | G S ||
+```
+
+---
+
+## SS-L8-01. Shuddha Saveri second-speed phrase 1
 
 - **Raga:** Shuddha Saveri
 - **Tala:** Adi Tala (4+2+2)
@@ -880,14 +1087,70 @@ D  P  M  R  | S  R  | M  S  ||
 - **Focus:** Fingering
 - **Speed Drill:** Yes
 - **Strings & Fingers:** Varja G and N. S R2 M1 P D2 Ṡ.
-- **Bow Direction:** Separate ⊓ / ∨ unless a slur is marked.
-- **Bow Region:** Middle half.
-- **Articulation:** Stay inside this raga's phrases.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Shuddha Saveri phrasing on .S – .P – S – P.
 
 ```text
-SRSR  RMRM  MPMP  DPDP  | PMRS  RS  | RS  S,  ||
-Ṡ  D  P  M  | R  S  | Ṡ  D  ||
-D  P  M  R  | S  R  | M  S  ||
+SRMP DṠDP SRMP DṠDP | DṠDP DṠDP | DṠDP DṠDP ||
+S R M P | M R | M S ||
+```
+
+---
+
+## SS-L8-02. Shuddha Saveri second-speed phrase 2
+
+- **Raga:** Shuddha Saveri
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Varja G and N. S R2 M1 P D2 Ṡ.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Shuddha Saveri phrasing on .S – .P – S – P.
+
+```text
+ṠDPM RS RM ṠDPM | RS RM | RM RM ||
+S R M P | M R | M S ||
+```
+
+---
+
+## SS-L8-03. Shuddha Saveri second-speed phrase 3
+
+- **Raga:** Shuddha Saveri
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Varja G and N. S R2 M1 P D2 Ṡ.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Shuddha Saveri phrasing on .S – .P – S – P.
+
+```text
+RMPD ṠDPM RMPD ṠDPM | ṠDPM ṠDPM | ṠDPM ṠDPM ||
+S R M P | M R | M S ||
+```
+
+---
+
+## SS-L8-04. Shuddha Saveri second-speed phrase 4
+
+- **Raga:** Shuddha Saveri
+- **Tala:** Adi Tala (4+2+2)
+- **Kala:** 1st-3rd
+- **Focus:** Fingering
+- **Speed Drill:** Yes
+- **Strings & Fingers:** Varja G and N. S R2 M1 P D2 Ṡ.
+- **Bow Direction:** Separate strokes unless a slur is marked. Return to the lower half for a new phrase.
+- **Bow Region:** Middle half for ordinary notes; longer bow on karvai.
+- **Articulation:** Shuddha Saveri phrasing on .S – .P – S – P.
+
+```text
+DPMR SR MP DPMR | SR MP | MP MP ||
+S R M P | M R | M S ||
 ```
 
 ---

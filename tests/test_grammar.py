@@ -2,7 +2,15 @@ import json
 import unittest
 from pathlib import Path
 
-from helpers.grammar import check_exercise, check_exercises, duplicate_notation_issues, padding_issues
+from helpers.grammar import (
+    check_exercise,
+    check_exercises,
+    duplicate_notation_issues,
+    level_content_issues,
+    octave_continuity_issues,
+    padding_issues,
+    repetition_issues,
+)
 from helpers.markdown_exporter import load_curriculum
 from helpers.swara_generator import CarnaticSwaraGenerator, RAGA_REGISTRY, Tala
 
@@ -174,7 +182,41 @@ class CurriculumGrammarTests(unittest.TestCase):
         for ex in generated:
             pad.extend(padding_issues(ex))
         self.assertEqual(pad, [])
-        self.assertEqual(duplicate_notation_issues(generated), [])
+        self.assertEqual(duplicate_notation_issues(self.curriculum["exercises"]), [])
+
+    def test_new_exercises_keep_octave_continuity(self) -> None:
+        issues = []
+        for ex in self.curriculum["exercises"]:
+            if str(ex["id"]).startswith("L"):
+                continue
+            issues.extend(octave_continuity_issues(ex))
+        self.assertEqual(issues, [])
+
+    def test_new_exercises_match_their_level_and_avoid_mechanical_repetition(self) -> None:
+        issues = []
+        for ex in self.curriculum["exercises"]:
+            issues.extend(level_content_issues(ex))
+            if not str(ex["id"]).startswith("L"):
+                issues.extend(repetition_issues(ex))
+        self.assertEqual(issues, [])
+
+    def test_each_raga_has_at_least_three_exercises_per_level(self) -> None:
+        for raga_id in COVERED_RAGAS | {"malahari"}:
+            for level in REQUIRED_LEVELS:
+                count = sum(
+                    1
+                    for ex in self.curriculum["exercises"]
+                    if ex["ragaId"] == raga_id and ex["levelNum"] == level
+                )
+                self.assertGreaterEqual(count, 3, msg=f"{raga_id} level {level} has {count}")
+
+    def test_traditional_alankarams_are_not_duplicated(self) -> None:
+        mm = [ex for ex in self.curriculum["exercises"] if ex["ragaId"] == "mayamalavagowla" and ex["levelNum"] == 5]
+        titles = " ".join(ex["title"] for ex in mm)
+        self.assertEqual(sum(1 for ex in mm if "Eka" in ex["title"]), 1)
+        self.assertEqual(sum(1 for ex in mm if "Rupaka" in ex["title"]), 1)
+        self.assertIn("L5-01", {ex["id"] for ex in mm})
+        self.assertNotIn("standard eka", titles.lower())
 
     def test_alankarams_are_ordered_from_simple_to_complex(self) -> None:
         for raga_id in COVERED_RAGAS | {"malahari"}:

@@ -288,6 +288,113 @@ def check_exercise(
     return errors
 
 
+def octave_continuity_issues(exercise: dict) -> List[str]:
+    """Reject a written octave that turns a step into a leap of an octave or more.
+
+    Checked inside each line. A new line may restart on Sa.
+    Same-letter octave leaps such as S to Ṡ are allowed.
+    """
+    issues: List[str] = []
+    ex_id = exercise.get("id") or "?"
+    for idx, line in enumerate(exercise.get("notation") or [], start=1):
+        notes: List[ParsedSwara] = []
+        for anga in split_angas(line):
+            for tok in anga.split():
+                notes.extend(note for note in tokenize_group(tok) if not note.is_karvai)
+        for prev, note in zip(notes, notes[1:]):
+            if prev.base == note.base or prev.oct != note.oct:
+                continue
+            delta = abs(note.pitch - prev.pitch)
+            if delta < 8:
+                continue
+            alt = min(abs((note.pitch + 12) - prev.pitch), abs((note.pitch - 12) - prev.pitch))
+            if alt <= 4:
+                issues.append(
+                    f"[OCTAVE] {ex_id} L{idx}: {prev.raw} -> {note.raw} jumps {delta} semitones; "
+                    f"the neighbouring octave is only {alt} away"
+                )
+    return issues
+
+
+def notation_key(exercise: dict) -> Tuple[str, ...]:
+    lines = []
+    for line in exercise.get("notation") or []:
+        tokens = []
+        for anga in split_angas(line):
+            tokens.extend(tok for tok in anga.split() if tok)
+        lines.append(" ".join(tokens))
+    return tuple(lines)
+
+
+def duplicate_notation_issues(exercises: Sequence[dict]) -> List[str]:
+    seen: Dict[Tuple[str, Tuple[str, ...]], str] = {}
+    issues: List[str] = []
+    for exercise in exercises:
+        key = (exercise.get("ragaId") or "", notation_key(exercise))
+        prev = seen.get(key)
+        if prev:
+            issues.append(f"[DUP] {exercise.get('id')} repeats notation of {prev}")
+        else:
+            seen[key] = exercise.get("id") or "?"
+    return issues
+
+
+def repetition_issues(exercise: dict) -> List[str]:
+    """Flag an exercise whose lines are mostly the same short cell."""
+    issues: List[str] = []
+    ex_id = exercise.get("id") or "?"
+    lines = list(notation_key(exercise))
+    if len(lines) >= 3 and len(set(lines)) == 1:
+        issues.append(f"[REPEAT] {ex_id}: every line is identical")
+    sounded = " ".join(lines).split()
+    if len(sounded) >= 24:
+        # A cell of 4-8 notes that fills most of the exercise.
+        for width in (4, 6, 8):
+            cells = [" ".join(sounded[i : i + width]) for i in range(0, len(sounded) - width + 1, width)]
+            if cells and cells.count(cells[0]) >= max(4, int(0.7 * len(cells))):
+                issues.append(f"[REPEAT] {ex_id}: the cell {cells[0]} is repeated through the exercise")
+                break
+    return issues
+
+
+def level_content_issues(exercise: dict) -> List[str]:
+    """Check that a generated exercise actually trains the skill named by its level."""
+    issues: List[str] = []
+    ex_id = str(exercise.get("id") or "?")
+    if ex_id.startswith("L"):
+        return issues
+    level = int(exercise.get("levelNum") or 0)
+    title = (exercise.get("title") or "").lower()
+    if "phrase study" in title or ex_id.endswith("-99"):
+        issues.append(f"[TITLE] {ex_id}: placeholder title")
+    stream = stream_from_notation(exercise.get("notation") or [])
+    notes = [note for note, _ in stream]
+    if level == 2:
+        doubled = sum(1 for a, b in zip(notes, notes[1:]) if a.raw == b.raw)
+        if doubled < 3:
+            issues.append(f"[LEVEL] {ex_id}: janta needs doubled notes")
+    if level == 3 and not any(note.oct != 0 for note in notes):
+        issues.append(f"[LEVEL] {ex_id}: sthayi needs mandra or tara notes")
+    if level == 4:
+        leaps = sum(1 for a, b in zip(notes, notes[1:]) if abs(a.pitch - b.pitch) >= 3)
+        if leaps < 2:
+            issues.append(f"[LEVEL] {ex_id}: dhatu needs skips")
+    if level == 7:
+        text = " ".join(exercise.get("notation") or [])
+        if "(" not in text and "," not in text:
+            issues.append(f"[LEVEL] {ex_id}: phrasing needs slurs or karvai")
+    if level == 8:
+        groups = 0
+        for line in exercise.get("notation") or []:
+            for anga in split_angas(line):
+                for tok in anga.split():
+                    if tok != "," and len([n for n in tokenize_group(tok) if not n.is_karvai]) >= 2:
+                        groups += 1
+        if groups < 2:
+            issues.append(f"[LEVEL] {ex_id}: speed drill needs more than one swara per beat")
+    return issues
+
+
 def padding_issues(exercise: dict) -> List[str]:
     """Flag filler lines that only repeat Sa or close with empty Sa padding."""
     issues: List[str] = []
@@ -303,23 +410,6 @@ def padding_issues(exercise: dict) -> List[str]:
             issues.append(f"[PAD] {ex_id} L{idx}: filler line of repeated Sa")
         if tokens[-4:] == ["S", ",", "S", ","] and len(set(sounded)) == 1:
             issues.append(f"[PAD] {ex_id} L{idx}: trailing Sa padding")
-    return issues
-
-
-def duplicate_notation_issues(exercises: Sequence[dict]) -> List[str]:
-    seen: Dict[Tuple[str, int, Tuple[str, ...]], str] = {}
-    issues: List[str] = []
-    for exercise in exercises:
-        key = (
-            exercise.get("ragaId") or "",
-            int(exercise.get("levelNum") or 0),
-            tuple(exercise.get("notation") or []),
-        )
-        prev = seen.get(key)
-        if prev:
-            issues.append(f"[DUP] {exercise.get('id')} repeats notation of {prev}")
-        else:
-            seen[key] = exercise.get("id") or "?"
     return issues
 
 

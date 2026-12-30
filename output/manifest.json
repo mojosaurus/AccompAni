@@ -10,7 +10,7 @@
       "carnatic_name": "Level 0",
       "description": "Open strings, first-position placement, and each raga's own finger frame.",
       "accent": "#2d89ef",
-      "exercise_count": 42,
+      "exercise_count": 62,
       "levelNum": 0,
       "files": {
         "all": "output/level_0.md"
@@ -23,7 +23,7 @@
       "carnatic_name": "Level 1",
       "description": "Stepwise and phrase-based scale work in the selected raga.",
       "accent": "#2d89ef",
-      "exercise_count": 97,
+      "exercise_count": 100,
       "levelNum": 1,
       "files": {
         "all": "output/level_1.md"
@@ -49,7 +49,7 @@
       "carnatic_name": "Level 3",
       "description": "Mandra and melsthayi work on the Sa–Pa–Sa–Pa violin.",
       "accent": "#2d89ef",
-      "exercise_count": 56,
+      "exercise_count": 62,
       "levelNum": 3,
       "files": {
         "all": "output/level_3.md"
@@ -62,7 +62,7 @@
       "carnatic_name": "Level 4",
       "description": "Skips, zigzags, and string-crossing pivots.",
       "accent": "#2d89ef",
-      "exercise_count": 57,
+      "exercise_count": 63,
       "levelNum": 4,
       "files": {
         "all": "output/level_4.md"
@@ -75,7 +75,7 @@
       "carnatic_name": "Level 5",
       "description": "Alankarams ordered from simplest to most complex, including sapta talas, yati, and elaborate multi-cycle patterns.",
       "accent": "#2d89ef",
-      "exercise_count": 118,
+      "exercise_count": 73,
       "levelNum": 5,
       "files": {
         "all": "output/level_5.md"
@@ -88,7 +88,7 @@
       "carnatic_name": "Level 7",
       "description": "Jaru, kampita, and characteristic raga sanchara.",
       "accent": "#2d89ef",
-      "exercise_count": 58,
+      "exercise_count": 54,
       "levelNum": 7,
       "files": {
         "all": "output/level_7.md"
@@ -101,7 +101,7 @@
       "carnatic_name": "Level 8",
       "description": "Tri-kala ladders and agility drills.",
       "accent": "#2d89ef",
-      "exercise_count": 43,
+      "exercise_count": 60,
       "levelNum": 8,
       "files": {
         "all": "output/level_8.md"

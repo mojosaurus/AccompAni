@@ -82,4 +82,4 @@ node tests/test_notation.mjs
 python3 main.py
 ```
 
-The tests check every curriculum exercise for allowed swaras, directional, vakra, and bhashanga rules (including across avartanam boundaries), tala counts, and endings on madhya Sa. They also confirm that each covered raga has exercises at every required level, and that mechanical supplementary output is omitted for vakra ragas.
+The tests check every curriculum exercise for allowed swaras, directional, vakra, and bhashanga rules (including across avartanam boundaries), tala counts, and endings on madhya Sa. They also confirm that each covered raga has exercises at every required level, that new exercises keep octave marks continuous, that notation is not duplicated within a raga, and that mechanical supplementary output is omitted for vakra ragas.
