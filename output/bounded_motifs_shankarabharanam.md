@@ -23,10 +23,10 @@ S  R  S  R  | R  G  | R  G  ||
 G  M  G  M  | M  P  | M  P  ||
 P  D  P  D  | D  N  | D  N  ||
 N  Ṡ  N  Ṡ  | N  Ṡ  | N  Ṡ  ||
-Ṡ  N  Ṡ  N  | N  D  | N  D  ||
-D  P  D  P  | P  M  | P  M  ||
-M  G  M  G  | G  R  | G  R  ||
-R  S  R  S  | R  S  | R  S  ||
+Ṡ  S  Ṡ  S  | S  N  | S  N  ||
+N  D  N  D  | D  P  | D  P  ||
+P  M  P  M  | M  G  | M  G  ||
+G  R  G  R  | G  R  | G  R  ||
 ```
 
 ---
@@ -47,9 +47,9 @@ R  S  R  S  | R  S  | R  S  ||
 S  R  G  R  | R  G  | M  G  ||
 G  M  P  M  | M  P  | D  P  ||
 P  D  N  D  | D  N  | Ṡ  N  ||
-Ṡ  N  D  N  | N  D  | P  D  ||
-D  P  M  P  | P  M  | G  M  ||
-M  G  R  G  | G  R  | S  R  ||
+Ṡ  S  N  S  | S  N  | D  N  ||
+N  D  P  D  | D  P  | M  P  ||
+P  M  G  M  | M  G  | R  G  ||
 ```
 
 ---
@@ -70,9 +70,9 @@ M  G  R  G  | G  R  | S  R  ||
 S  R  G  M  | R  G  | M  P  ||
 G  M  P  D  | M  P  | D  N  ||
 P  D  N  Ṡ  | P  D  | N  Ṡ  ||
-Ṡ  N  D  P  | N  D  | P  M  ||
-D  P  M  G  | P  M  | G  R  ||
-M  G  R  S  | M  G  | R  S  ||
+Ṡ  S  N  D  | S  N  | D  P  ||
+N  D  P  M  | D  P  | M  G  ||
+P  M  G  R  | P  M  | G  R  ||
 ```
 
 ---

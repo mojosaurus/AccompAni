@@ -20,7 +20,7 @@
 
 ```text
 S  R  M  P  | D  Ṡ  | ,  ,  ||
-Ṡ  D  P  M  | G  R  | S  S  ||
+Ṡ  S  D  P  | M  G  | R  S  ||
 ```
 
 ---

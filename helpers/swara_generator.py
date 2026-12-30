@@ -1,6 +1,8 @@
 from dataclasses import dataclass, field
 from itertools import product
+from pathlib import Path
 from typing import Dict, List, Optional, Sequence, Tuple
+import json
 import unicodedata
 
 from .grammar import check_exercise
@@ -17,15 +19,32 @@ class Raga:
     swara_ratios: Dict[str, float]
     allowed_swaras: Tuple[str, ...]
     forbid_in_ascent: Tuple[str, ...] = ()
+    forbid_in_descent: Tuple[str, ...] = ()
+    illegal_moves: Tuple[Tuple[str, str], ...] = ()
+    vakra_prayogas: Optional[dict] = None
+    bhashanga_swaras: Tuple[str, ...] = ()
+    anya_swara_prayogas: Optional[object] = None
+    attested_transitions: Tuple[str, ...] = ()
+    allow_mechanical_supplementary: bool = True
     enabled: bool = True
 
     def as_grammar_dict(self) -> dict:
-        return {
+        payload = {
             "id": self.key,
             "name": self.name,
             "allowedSwaras": list(self.allowed_swaras),
             "forbidInAscent": list(self.forbid_in_ascent),
+            "forbidInDescent": list(self.forbid_in_descent),
+            "illegalMoves": [list(pair) for pair in self.illegal_moves],
+            "bhashangaSwaras": list(self.bhashanga_swaras),
         }
+        if self.vakra_prayogas:
+            payload["vakraPrayogas"] = self.vakra_prayogas
+        if self.anya_swara_prayogas:
+            payload["anyaSwaraPrayogas"] = self.anya_swara_prayogas
+        if self.attested_transitions:
+            payload["attestedTransitions"] = list(self.attested_transitions)
+        return payload
 
 
 # Just-intonation frequency ratios relative to Shadjam (S = 1.0)
@@ -143,6 +162,50 @@ RAGA_REGISTRY: Dict[str, Raga] = {
         enabled=True,
     ),
 }
+
+
+def _letters_from_scale(scale: str) -> Tuple[str, ...]:
+    tokens = []
+    for raw in scale.replace("Ṡ", "S").split():
+        token = "".join(ch for ch in raw if ch in {"S", "R", "G", "M", "P", "D", "N"})
+        if token == "N" and ("N2" in raw or "N₂" in raw):
+            token = "N2"
+        if token and token not in tokens:
+            tokens.append(token)
+    return tuple(tokens)
+
+
+def _registry_from_curriculum() -> Dict[str, Raga]:
+    path = Path(__file__).resolve().parent.parent / "data" / "curriculum.json"
+    if not path.exists():
+        return dict(RAGA_REGISTRY)
+    data = json.loads(path.read_text(encoding="utf-8"))
+    registry: Dict[str, Raga] = {}
+    for raga in data.get("ragas") or []:
+        ratios = dict(raga.get("swaraRatios") or {})
+        ratios.setdefault("Ṡ", 2.0)
+        registry[raga["id"]] = Raga(
+            key=raga["id"],
+            name=raga["name"],
+            melakarta_info=raga.get("classification") or "",
+            arohanam=_letters_from_scale(raga.get("arohanam") or "S"),
+            avarohanam=_letters_from_scale(raga.get("avarohanam") or "S"),
+            swara_ratios=ratios,
+            allowed_swaras=tuple(raga.get("allowedSwaras") or []),
+            forbid_in_ascent=tuple(raga.get("forbidInAscent") or []),
+            forbid_in_descent=tuple(raga.get("forbidInDescent") or []),
+            illegal_moves=tuple(tuple(pair) for pair in (raga.get("illegalMoves") or [])),
+            vakra_prayogas=raga.get("vakraPrayogas"),
+            bhashanga_swaras=tuple(raga.get("bhashangaSwaras") or []),
+            anya_swara_prayogas=raga.get("anyaSwaraPrayogas"),
+            attested_transitions=tuple(raga.get("attestedTransitions") or []),
+            allow_mechanical_supplementary=bool(raga.get("allowMechanicalSupplementary", True)),
+            enabled=True,
+        )
+    return registry or dict(RAGA_REGISTRY)
+
+
+RAGA_REGISTRY = _registry_from_curriculum()
 
 
 @dataclass
@@ -733,14 +796,27 @@ class CarnaticSwaraGenerator:
         return self._keep_grammatical([item])
 
     def generate_all_supplementary(self, tala: Tala) -> Dict[str, List[ExerciseItem]]:
+        empty = {
+            "bounded_motifs": [],
+            "cumulative_ceilings": [],
+            "bowing_and_kala": [],
+            "bounded_thirds": [],
+        }
+        if not self.raga.allow_mechanical_supplementary:
+            return empty
         motifs = self.generate_bounded_motifs(tala)
         thirds = self.generate_bounded_thirds(tala)
         directional = self.generate_directional_drills(tala)
         if not motifs:
             motifs = directional
-        return {
+        generated = {
             "bounded_motifs": motifs,
             "cumulative_ceilings": self.generate_cumulative_ceilings(tala),
             "bowing_and_kala": self.generate_bowing_and_kala(tala),
             "bounded_thirds": thirds or directional,
         }
+        # Drop any generated line that fails the raga's full grammar, including vakra rules.
+        cleaned: Dict[str, List[ExerciseItem]] = {}
+        for key, items in generated.items():
+            cleaned[key] = self._keep_grammatical(items)
+        return cleaned

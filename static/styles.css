@@ -1495,6 +1495,11 @@ select {
     }
 }
 
+.home-section-title {
+    margin: 1.25rem 0 0.75rem;
+    font-size: 1.05rem;
+}
+
 .home-actions {
     display: flex;
     flex-wrap: wrap;

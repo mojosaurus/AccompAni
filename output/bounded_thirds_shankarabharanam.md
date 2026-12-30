@@ -22,9 +22,9 @@
 S  R  S  G  | R  G  | R  M  ||
 G  M  G  P  | M  P  | M  D  ||
 P  D  P  N  | D  N  | D  Ṡ  ||
-Ṡ  N  Ṡ  D  | N  D  | N  P  ||
-D  P  D  M  | P  M  | P  G  ||
-M  G  M  R  | G  R  | G  S  ||
+Ṡ  S  Ṡ  N  | S  N  | S  D  ||
+N  D  N  P  | D  P  | D  M  ||
+P  M  P  G  | M  G  | M  R  ||
 ```
 
 ---
@@ -45,9 +45,9 @@ M  G  M  R  | G  R  | G  S  ||
 S  R  G  S  | R  G  | M  R  ||
 G  M  P  G  | M  P  | D  M  ||
 P  D  N  P  | D  N  | Ṡ  D  ||
-Ṡ  N  D  Ṡ  | N  D  | P  N  ||
-D  P  M  D  | P  M  | G  P  ||
-M  G  R  M  | G  R  | S  G  ||
+Ṡ  S  N  Ṡ  | S  N  | D  S  ||
+N  D  P  N  | D  P  | M  D  ||
+P  M  G  P  | M  G  | R  M  ||
 ```
 
 ---
@@ -68,9 +68,9 @@ M  G  R  M  | G  R  | S  G  ||
 S  G  R  S  | R  M  | G  R  ||
 G  P  M  G  | M  D  | P  M  ||
 P  N  D  P  | D  Ṡ  | N  D  ||
-Ṡ  D  N  Ṡ  | N  P  | D  N  ||
-D  M  P  D  | P  G  | M  P  ||
-M  R  G  M  | G  S  | R  G  ||
+Ṡ  N  S  Ṡ  | S  D  | N  S  ||
+N  P  D  N  | D  M  | P  D  ||
+P  G  M  P  | M  R  | G  M  ||
 ```
 
 ---
@@ -91,9 +91,9 @@ M  R  G  M  | G  S  | R  G  ||
 S  G  R  G  | R  M  | G  M  ||
 G  P  M  P  | M  D  | P  D  ||
 P  N  D  N  | D  Ṡ  | N  Ṡ  ||
-Ṡ  D  N  D  | N  P  | D  P  ||
-D  M  P  M  | P  G  | M  G  ||
-M  R  G  R  | G  S  | R  S  ||
+Ṡ  N  S  N  | S  D  | N  D  ||
+N  P  D  P  | D  M  | P  M  ||
+P  G  M  G  | M  R  | G  R  ||
 ```
 
 ---
@@ -114,9 +114,9 @@ M  R  G  R  | G  S  | R  S  ||
 S  R  M  G  | R  G  | P  M  ||
 G  M  D  P  | M  P  | N  D  ||
 P  D  Ṡ  N  | P  D  | Ṡ  N  ||
-Ṡ  N  P  D  | N  D  | M  P  ||
-D  P  G  M  | P  M  | R  G  ||
-M  G  S  R  | M  G  | S  R  ||
+Ṡ  S  D  N  | S  N  | P  D  ||
+N  D  M  P  | D  P  | G  M  ||
+P  M  R  G  | P  M  | R  G  ||
 ```
 
 ---
@@ -137,9 +137,9 @@ M  G  S  R  | M  G  | S  R  ||
 S  G  M  G  | R  M  | P  M  ||
 G  P  D  P  | M  D  | N  D  ||
 P  N  Ṡ  N  | P  N  | Ṡ  N  ||
-Ṡ  D  P  D  | N  P  | M  P  ||
-D  M  G  M  | P  G  | R  G  ||
-M  R  S  R  | M  R  | S  R  ||
+Ṡ  N  D  N  | S  D  | P  D  ||
+N  P  M  P  | D  M  | G  M  ||
+P  G  R  G  | P  G  | R  G  ||
 ```
 
 ---
@@ -159,8 +159,8 @@ M  R  S  R  | M  R  | S  R  ||
 ```text
 S  R  G  P  | R  G  | M  D  ||
 G  M  P  N  | M  P  | D  Ṡ  ||
-Ṡ  N  D  M  | N  D  | P  G  ||
-D  P  M  R  | P  M  | G  S  ||
+Ṡ  S  N  P  | S  N  | D  M  ||
+N  D  P  G  | D  P  | M  R  ||
 ```
 
 ---
@@ -180,8 +180,8 @@ D  P  M  R  | P  M  | G  S  ||
 ```text
 S  R  M  P  | R  G  | P  D  ||
 G  M  D  N  | M  P  | N  Ṡ  ||
-Ṡ  N  P  M  | N  D  | M  G  ||
-D  P  G  R  | P  M  | R  S  ||
+Ṡ  S  D  P  | S  N  | P  M  ||
+N  D  M  G  | D  P  | G  R  ||
 ```
 
 ---
@@ -201,8 +201,8 @@ D  P  G  R  | P  M  | R  S  ||
 ```text
 S  G  M  P  | R  M  | P  D  ||
 G  P  D  N  | M  D  | N  Ṡ  ||
-Ṡ  D  P  M  | N  P  | M  G  ||
-D  M  G  R  | P  G  | R  S  ||
+Ṡ  N  D  P  | S  D  | P  M  ||
+N  P  M  G  | D  M  | G  R  ||
 ```
 
 ---
@@ -223,9 +223,9 @@ D  M  G  R  | P  G  | R  S  ||
 S  G  S  R  | R  M  | R  G  ||
 G  P  G  M  | M  D  | M  P  ||
 P  N  P  D  | D  Ṡ  | D  N  ||
-Ṡ  D  Ṡ  N  | N  P  | N  D  ||
-D  M  D  P  | P  G  | P  M  ||
-M  R  M  G  | G  S  | G  R  ||
+Ṡ  N  Ṡ  S  | S  D  | S  N  ||
+N  P  N  D  | D  M  | D  P  ||
+P  G  P  M  | M  R  | M  G  ||
 ```
 
 ---
@@ -246,9 +246,9 @@ M  R  M  G  | G  S  | G  R  ||
 S  R  M  R  | R  G  | P  G  ||
 G  M  D  M  | M  P  | N  P  ||
 P  D  Ṡ  D  | P  D  | Ṡ  D  ||
-Ṡ  N  P  N  | N  D  | M  D  ||
-D  P  G  P  | P  M  | R  M  ||
-M  G  S  G  | M  G  | S  G  ||
+Ṡ  S  D  S  | S  N  | P  N  ||
+N  D  M  D  | D  P  | G  P  ||
+P  M  R  M  | P  M  | R  M  ||
 ```
 
 ---
@@ -269,9 +269,9 @@ M  G  S  G  | M  G  | S  G  ||
 S  G  R  M  | R  M  | G  P  ||
 G  P  M  D  | M  D  | P  N  ||
 P  N  D  Ṡ  | P  N  | D  Ṡ  ||
-Ṡ  D  N  P  | N  P  | D  M  ||
-D  M  P  G  | P  G  | M  R  ||
-M  R  G  S  | M  R  | G  S  ||
+Ṡ  N  S  D  | S  D  | N  P  ||
+N  P  D  M  | D  M  | P  G  ||
+P  G  M  R  | P  G  | M  R  ||
 ```
 
 ---
@@ -292,9 +292,9 @@ M  R  G  S  | M  R  | G  S  ||
 S  G  M  R  | R  M  | P  G  ||
 G  P  D  M  | M  D  | N  P  ||
 P  N  Ṡ  D  | P  N  | Ṡ  D  ||
-Ṡ  D  P  N  | N  P  | M  D  ||
-D  M  G  P  | P  G  | R  M  ||
-M  R  S  G  | M  R  | S  G  ||
+Ṡ  N  D  S  | S  D  | P  N  ||
+N  P  M  D  | D  M  | G  P  ||
+P  G  R  M  | P  G  | R  M  ||
 ```
 
 ---
@@ -314,8 +314,8 @@ M  R  S  G  | M  R  | S  G  ||
 ```text
 S  G  P  M  | R  M  | D  P  ||
 G  P  N  D  | M  D  | Ṡ  N  ||
-Ṡ  D  M  P  | N  P  | G  M  ||
-D  M  R  G  | P  G  | S  R  ||
+Ṡ  N  P  D  | S  D  | M  P  ||
+N  P  G  M  | D  M  | R  G  ||
 ```
 
 ---
@@ -335,8 +335,8 @@ D  M  R  G  | P  G  | S  R  ||
 ```text
 S  R  M  D  | R  G  | P  N  ||
 G  M  D  Ṡ  | G  M  | D  Ṡ  ||
-Ṡ  N  P  G  | N  D  | M  R  ||
-D  P  G  S  | D  P  | G  S  ||
+Ṡ  S  D  M  | S  N  | P  G  ||
+N  D  M  R  | N  D  | M  R  ||
 ```
 
 ---
@@ -356,8 +356,8 @@ D  P  G  S  | D  P  | G  S  ||
 ```text
 S  G  M  D  | R  M  | P  N  ||
 G  P  D  Ṡ  | G  P  | D  Ṡ  ||
-Ṡ  D  P  G  | N  P  | M  R  ||
-D  M  G  S  | D  M  | G  S  ||
+Ṡ  N  D  M  | S  D  | P  G  ||
+N  P  M  R  | N  P  | M  R  ||
 ```
 
 ---
@@ -377,8 +377,8 @@ D  M  G  S  | D  M  | G  S  ||
 ```text
 S  G  P  D  | R  M  | D  N  ||
 G  P  N  Ṡ  | G  P  | N  Ṡ  ||
-Ṡ  D  M  G  | N  P  | G  R  ||
-D  M  R  S  | D  M  | R  S  ||
+Ṡ  N  P  M  | S  D  | M  G  ||
+N  P  G  R  | N  P  | G  R  ||
 ```
 
 ---
@@ -399,9 +399,9 @@ D  M  R  S  | D  M  | R  S  ||
 S  G  S  G  | R  M  | R  M  ||
 G  P  G  P  | M  D  | M  D  ||
 P  N  P  N  | D  Ṡ  | D  Ṡ  ||
-Ṡ  D  Ṡ  D  | N  P  | N  P  ||
-D  M  D  M  | P  G  | P  G  ||
-M  R  M  R  | G  S  | G  S  ||
+Ṡ  N  Ṡ  N  | S  D  | S  D  ||
+N  P  N  P  | D  M  | D  M  ||
+P  G  P  G  | M  R  | M  R  ||
 ```
 
 ---
@@ -421,8 +421,8 @@ M  R  M  R  | G  S  | G  S  ||
 ```text
 S  G  P  G  | R  M  | D  M  ||
 G  P  N  P  | M  D  | Ṡ  D  ||
-Ṡ  D  M  D  | N  P  | G  P  ||
-D  M  R  M  | P  G  | S  G  ||
+Ṡ  N  P  N  | S  D  | M  D  ||
+N  P  G  P  | D  M  | R  M  ||
 ```
 
 ---
@@ -441,7 +441,7 @@ D  M  R  M  | P  G  | S  G  ||
 
 ```text
 S  G  P  N  | R  M  | D  Ṡ  ||
-Ṡ  D  M  R  | N  P  | G  S  ||
+Ṡ  N  P  G  | S  D  | M  R  ||
 ```
 
 ---
