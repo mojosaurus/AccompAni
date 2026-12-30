@@ -7,7 +7,7 @@
     <meta name="apple-mobile-web-app-capable" content="yes" />
     <meta name="mobile-web-app-capable" content="yes" />
     <title>Project AccompAni — Carnatic Violin Practice Companion</title>
-    <link rel="stylesheet" href="static/styles.css?v=16" />
+    <link rel="stylesheet" href="static/styles.css?v=17" />
     <script>
         (function () {
             var path = window.location.pathname || "/";
@@ -93,6 +93,10 @@
                         </select>
                     </label>
                 </div>
+                <div id="catalogMasterBar" class="catalog-master-bar hidden">
+                    <button type="button" class="btn-secondary" id="openMasterListBtn">Open master list</button>
+                    <p id="catalogMasterHint" class="catalog-master-hint">See every exercise in this level on one page, then play them in order.</p>
+                </div>
                 <p id="catalogCount" class="catalog-count"></p>
                 <div id="catalogList" class="catalog-list"></div>
             </div>
@@ -146,10 +150,16 @@
                 <div class="sidebar-scroll-body">
                     <!-- Mobile Quick Bar (Shown only on <= 767px) -->
                     <div class="mobile-quick-bar">
-                        <button id="mobilePlayBtn" type="button" class="btn-primary mobile-play-btn">▶ Play</button>
-                        <button id="toggleControlsBtn" type="button" class="btn-secondary" aria-expanded="false">
-                            ⚙ Info &amp; Controls
-                        </button>
+                        <div class="mobile-quick-row">
+                            <button id="mobilePlayBtn" type="button" class="btn-primary mobile-play-btn">▶ Play</button>
+                            <button id="toggleControlsBtn" type="button" class="btn-secondary" aria-expanded="false">
+                                ⚙ Info &amp; Controls
+                            </button>
+                        </div>
+                        <label class="auto-advance-toggle" id="mobileAutoAdvanceWrap">
+                            <input id="mobileAutoAdvanceCheckbox" type="checkbox" />
+                            <span>Auto-advance to next exercise</span>
+                        </label>
                     </div>
 
                     <!-- Exercise Explainer & Live Beat Counters (Moved to Right Panel) -->
@@ -168,6 +178,10 @@
                             <div id="exGuidance" class="explainer-guidance"></div>
                         </div>
                         <div class="explainer-status">
+                            <div class="status-pill master-only hidden" id="exerciseProgressPill">
+                                <span class="status-label">Exercise</span>
+                                <strong id="exerciseProgress">1 / 1</strong>
+                            </div>
                             <div class="status-pill">
                                 <span class="status-label">Avartanam</span>
                                 <strong id="lineProgress">Line 1 / 2</strong>
@@ -212,24 +226,19 @@
                             </div>
                         </div>
 
-                        <!-- Order & Repeat Row -->
-                        <div class="control-split-row">
-                            <div class="control-group">
-                                <span>Order</span>
-                                <div class="segmented" id="orderGroup" role="group" aria-label="Playback order">
-                                    <button type="button" class="seg-btn active" data-order="serial">Serial</button>
-                                    <button type="button" class="seg-btn" data-order="random">Random</button>
-                                </div>
-                            </div>
-
-                            <div class="control-group">
-                                <span>Repeat</span>
-                                <div class="segmented" id="repeatGroup" role="group" aria-label="Repeat mode">
-                                    <button type="button" class="seg-btn active" data-repeat="loop">Loop</button>
-                                    <button type="button" class="seg-btn" data-repeat="auto">Auto</button>
-                                </div>
+                        <!-- Order -->
+                        <div class="control-group" id="orderControlGroup">
+                            <span>Order</span>
+                            <div class="segmented" id="orderGroup" role="group" aria-label="Playback order">
+                                <button type="button" class="seg-btn active" data-order="serial">Serial</button>
+                                <button type="button" class="seg-btn" data-order="random">Random</button>
                             </div>
                         </div>
+
+                        <label class="auto-advance-toggle" id="autoAdvanceWrap">
+                            <input id="autoAdvanceCheckbox" type="checkbox" />
+                            <span>Auto-advance to next exercise</span>
+                        </label>
 
                         <!-- Swaras Audio & Volume Control -->
                         <div class="swara-audio-card">
@@ -313,8 +322,8 @@
         </div>
     </div>
 
-    <script src="static/notation.js?v=16"></script>
-    <script src="static/app.js?v=16"></script>
+    <script src="static/notation.js?v=17"></script>
+    <script src="static/app.js?v=17"></script>
 </body>
 
 </html>

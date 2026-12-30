@@ -106,7 +106,10 @@
         isCountingDown: false,
         speedSec: 1.0,
         orderMode: "serial",
-        repeatMode: "loop",
+        autoAdvance: false,
+        playalongMode: "single",
+        masterLevelNum: null,
+        randomPlayedIds: [],
 
         // Swara Audio State
         audioEnabled: true,
@@ -152,6 +155,9 @@
     const levelGrid = document.getElementById("levelGrid");
     const catalogList = document.getElementById("catalogList");
     const catalogCount = document.getElementById("catalogCount");
+    const catalogMasterBar = document.getElementById("catalogMasterBar");
+    const openMasterListBtn = document.getElementById("openMasterListBtn");
+    const catalogMasterHint = document.getElementById("catalogMasterHint");
     const filterLevel = document.getElementById("filterLevel");
     const filterRaga = document.getElementById("filterRaga");
     const filterFocus = document.getElementById("filterFocus");
@@ -172,7 +178,8 @@
     const nextBtn = document.getElementById("nextBtn");
     const speedGroup = document.getElementById("speedGroup");
     const orderGroup = document.getElementById("orderGroup");
-    const repeatGroup = document.getElementById("repeatGroup");
+    const autoAdvanceCheckbox = document.getElementById("autoAdvanceCheckbox");
+    const mobileAutoAdvanceCheckbox = document.getElementById("mobileAutoAdvanceCheckbox");
     const audioToggleBtn = document.getElementById("audioToggleBtn");
     const swaraVolSlider = document.getElementById("swaraVolSlider");
     const swaraVolValue = document.getElementById("swaraVolValue");
@@ -192,6 +199,9 @@
     const exDescription = document.getElementById("exDescription");
     const lineProgress = document.getElementById("lineProgress");
     const beatProgress = document.getElementById("beatProgress");
+    const exerciseProgress = document.getElementById("exerciseProgress");
+    const exerciseProgressPill = document.getElementById("exerciseProgressPill");
+    const playalongView = document.getElementById("view-playalong");
     const stageContainer = document.getElementById("stageContainer");
     const notationTrack = document.getElementById("notationTrack");
 
@@ -220,6 +230,11 @@
             state.previousView = state.currentView;
         }
 
+        if (viewName !== "playalong" && playalongSidebar) {
+            playalongSidebar.classList.remove("controls-open");
+            if (toggleControlsBtn) toggleControlsBtn.setAttribute("aria-expanded", "false");
+        }
+
         if (appHeader) {
             if (viewName === "playalong" && playalongSidebar) {
                 playalongSidebar.prepend(appHeader);
@@ -245,6 +260,7 @@
         });
 
         state.currentView = viewName;
+        if (playalongView) playalongView.classList.toggle("master-mode", viewName === "playalong" && state.playalongMode === "master");
         if (aboutNavBtn) aboutNavBtn.classList.toggle("active", viewName === "about");
         if (backBtn) backBtn.classList.toggle("hidden", viewName === "home" && !state.homeRagaId);
         renderBreadcrumbs();
@@ -285,7 +301,11 @@
             items.push({ label: "Raga Reference", view: null });
         } else if (state.currentView === "playalong") {
             items.push({ label: "Catalog", view: "catalog" });
-            if (state.selectedModule) items.push({ label: state.selectedModule.title, view: null });
+            if (state.playalongMode === "master" && state.selectedModule) {
+                items.push({ label: state.selectedModule.title + " Master List", view: null });
+            } else if (state.selectedModule) {
+                items.push({ label: state.selectedModule.title, view: null });
+            }
         }
 
         breadcrumbNav.innerHTML = "";
@@ -337,7 +357,7 @@
         };
     }
 
-    function appendHomeTile(tileClass, tag, title, desc, footer, onClick) {
+    function appendHomeTile(tileClass, tag, title, desc, footer, onClick, masterCount, onMaster) {
         const tile = document.createElement("button");
         tile.type = "button";
         tile.className = "metro-tile " + tileClass;
@@ -347,7 +367,20 @@
             '<div class="tile-body"><h2>' + title + "</h2><p class=\"tile-desc\">" + desc +
             "</p></div><div class=\"tile-footer\">" + footer + "</div>";
         tile.addEventListener("click", onClick);
-        levelGrid.appendChild(tile);
+        if (!onMaster) {
+            levelGrid.appendChild(tile);
+            return;
+        }
+        const wrap = document.createElement("div");
+        wrap.className = "level-tile-wrap";
+        const masterBtn = document.createElement("button");
+        masterBtn.type = "button";
+        masterBtn.className = "tile-master-btn " + tileClass;
+        masterBtn.textContent = "Master list · Play all " + masterCount + " exercises";
+        masterBtn.addEventListener("click", onMaster);
+        wrap.appendChild(tile);
+        wrap.appendChild(masterBtn);
+        levelGrid.appendChild(wrap);
     }
 
     function renderLevelTiles() {
@@ -395,6 +428,12 @@
                         if (filterRaga) filterRaga.value = "";
                         renderCatalog();
                         navigateTo("catalog");
+                    },
+                    count,
+                    () => {
+                        state.filters.raga = "";
+                        if (filterRaga) filterRaga.value = "";
+                        launchLevelMasterList(9);
                     }
                 );
             }
@@ -428,6 +467,14 @@
                     if (filterRaga) filterRaga.value = state.filters.raga;
                     renderCatalog();
                     navigateTo("catalog");
+                },
+                count,
+                () => {
+                    state.filters.level = String(levelNum);
+                    state.filters.raga = state.homeRagaId;
+                    if (filterLevel) filterLevel.value = state.filters.level;
+                    if (filterRaga) filterRaga.value = state.filters.raga;
+                    launchLevelMasterList(levelNum);
                 }
             );
         });
@@ -456,9 +503,51 @@
         });
     }
 
+    function currentRagaFilter() {
+        return state.filters.raga || "";
+    }
+
+    function levelTitle(levelNum) {
+        const ragaId = currentRagaFilter();
+        if (ragaId && Number(levelNum) !== 9) {
+            return levelMetaForRaga(ragaId, Number(levelNum)).title;
+        }
+        const tile = LEVEL_TILES.find((level) => Number(level.levelNum) === Number(levelNum));
+        return tile ? tile.title : ("Level " + levelNum);
+    }
+
+    function exercisesForLevel(levelNum) {
+        const ragaId = currentRagaFilter();
+        return state.catalogExercises.filter((ex) => {
+            if (Number(ex.levelNum) !== Number(levelNum)) return false;
+            if (ragaId && ex.ragaId !== ragaId) return false;
+            return true;
+        });
+    }
+
+    function openLevelCatalog(levelNum) {
+        state.filters.level = String(levelNum);
+        if (state.homeRagaId && Number(levelNum) !== 9) state.filters.raga = state.homeRagaId;
+        if (filterLevel) filterLevel.value = state.filters.level;
+        if (filterRaga) filterRaga.value = state.filters.raga;
+        renderCatalog();
+        navigateTo("catalog");
+    }
+
     function renderCatalog() {
         if (!catalogList) return;
         const rows = filteredCatalog();
+        const levelSelected = state.filters.level !== "";
+        if (catalogMasterBar) catalogMasterBar.classList.toggle("hidden", !levelSelected);
+        if (catalogMasterHint && levelSelected) {
+            const levelCount = exercisesForLevel(state.filters.level).length;
+            const raga = currentRagaFilter() ? ragaById(currentRagaFilter()) : null;
+            catalogMasterHint.textContent =
+                "Open one page with the notation of all " + levelCount + " exercises in " +
+                (Number(state.filters.level) === 9 ? "Supplementary Practice" : levelTitle(state.filters.level)) +
+                (raga ? " for " + raga.name : "") +
+                ", then play them in order.";
+        }
         if (catalogCount) catalogCount.textContent = rows.length + " exercise" + (rows.length === 1 ? "" : "s");
         catalogList.innerHTML = "";
         rows.forEach((ex) => {
@@ -1165,6 +1254,7 @@
         return {
             id: ex.id,
             title: ex.title,
+            levelNum: ex.levelNum,
             ragaId: ex.ragaId,
             motifSwaras: ex.motifSwaras || ex.focus,
             carnaticTerm: ex.carnaticTerm || ("Level " + ex.levelNum),
@@ -1183,26 +1273,60 @@
         };
     }
 
+    function fillExerciseSelect() {
+        if (!exerciseSelect) return;
+        exerciseSelect.innerHTML = "";
+        state.exercises.forEach((ex, idx) => {
+            const opt = document.createElement("option");
+            opt.value = String(idx);
+            opt.textContent = ex.title;
+            exerciseSelect.appendChild(opt);
+        });
+    }
+
+    function resetRandomPlayed() {
+        state.randomPlayedIds = [];
+    }
+
     function launchCatalogPlayalong(exerciseList, startId) {
         stopAll();
+        state.playalongMode = "single";
+        state.masterLevelNum = null;
+        resetRandomPlayed();
         const playable = exerciseList.map(catalogExerciseToPlayable);
         state.exercises = playable;
         const startIdx = Math.max(0, playable.findIndex((ex) => ex.id === startId));
         const first = playable[startIdx] || playable[0];
         state.selectedRagam = first ? first.ragaId : "mayamalavagowla";
         state.selectedModule = { title: first ? first.title : "Exercise" };
-
-        if (exerciseSelect) {
-            exerciseSelect.innerHTML = "";
-            state.exercises.forEach((ex, idx) => {
-                const opt = document.createElement("option");
-                opt.value = String(idx);
-                opt.textContent = ex.title;
-                exerciseSelect.appendChild(opt);
-            });
-        }
-
+        fillExerciseSelect();
         navigateTo("playalong");
+        selectExercise(startIdx, false);
+    }
+
+    function launchLevelMasterList(levelNum, startId) {
+        const list = exercisesForLevel(levelNum);
+        if (!list.length) return;
+        stopAll();
+        state.playalongMode = "master";
+        state.masterLevelNum = Number(levelNum);
+        resetRandomPlayed();
+        state.filters.level = String(levelNum);
+        if (state.homeRagaId && Number(levelNum) !== 9 && !state.filters.raga) {
+            state.filters.raga = state.homeRagaId;
+        }
+        if (filterLevel) filterLevel.value = state.filters.level;
+        if (filterRaga) filterRaga.value = state.filters.raga;
+        const playable = list.map(catalogExerciseToPlayable);
+        state.exercises = playable;
+        const startIdx = startId ? Math.max(0, playable.findIndex((ex) => ex.id === startId)) : 0;
+        const first = playable[startIdx] || playable[0];
+        state.selectedRagam = first ? first.ragaId : "mayamalavagowla";
+        state.selectedModule = { title: levelTitle(levelNum), levelNum: Number(levelNum) };
+        fillExerciseSelect();
+        renderCatalog();
+        navigateTo("playalong");
+        renderMasterNotationStage();
         selectExercise(startIdx, false);
     }
 
@@ -1218,16 +1342,7 @@
     // ==========================================================================
     // 5. PLAYALONG RENDERING & SVG SLUR ARC ENGINE
     // ==========================================================================
-    function loadExerciseIntoView(index, noteActive, scrollIntoView) {
-        if (state.exercises.length === 0) return;
-        const bounded = ((index % state.exercises.length) + state.exercises.length) % state.exercises.length;
-        state.currentExerciseIdx = bounded;
-        state.lineIdx = 0;
-        state.beatIdx = 0;
-        state.lastSustainedFreq = null;
-        if (exerciseSelect) exerciseSelect.value = String(bounded);
-
-        const ex = state.exercises[bounded];
+    function updateExerciseChrome(ex) {
         state.selectedRagam = ex.ragaId || state.selectedRagam;
         if (exTitle) exTitle.textContent = ex.title;
         if (exMotifBadge) exMotifBadge.textContent = (ex.focus || "Both") + (ex.isSpeed ? " · Speed drill" : "");
@@ -1250,8 +1365,29 @@
                 "<p><strong>Bow Region:</strong> " + (g.bowRegion || "") + "</p>" +
                 "<p><strong>Articulation:</strong> " + (g.articulation || "") + "</p>";
         }
+        if (exerciseProgress) {
+            exerciseProgress.textContent = (state.currentExerciseIdx + 1) + " / " + state.exercises.length;
+        }
+        if (exerciseProgressPill) {
+            exerciseProgressPill.classList.toggle("hidden", state.playalongMode !== "master");
+        }
+    }
 
-        renderNotationStage(ex);
+    function loadExerciseIntoView(index, noteActive, scrollIntoView) {
+        if (state.exercises.length === 0) return;
+        const bounded = ((index % state.exercises.length) + state.exercises.length) % state.exercises.length;
+        state.currentExerciseIdx = bounded;
+        state.lineIdx = 0;
+        state.beatIdx = 0;
+        state.lastSustainedFreq = null;
+        if (exerciseSelect) exerciseSelect.value = String(bounded);
+
+        const ex = state.exercises[bounded];
+        updateExerciseChrome(ex);
+
+        if (state.playalongMode !== "master") {
+            renderNotationStage(ex);
+        }
         updateHighlight(scrollIntoView, noteActive);
     }
 
@@ -1262,93 +1398,150 @@
         }
     }
 
+    function jumpToNote(exIdx, lIdx, noteObj, av) {
+        unlockAudioSync();
+        if (state.gapTimerId !== null) {
+            clearTimeout(state.gapTimerId);
+            state.gapTimerId = null;
+        }
+        if (state.scrollRafId !== null) {
+            cancelAnimationFrame(state.scrollRafId);
+            state.scrollRafId = null;
+        }
+        stopActiveVoice();
+        if (exIdx !== state.currentExerciseIdx) {
+            state.currentExerciseIdx = exIdx;
+            state.lastSustainedFreq = null;
+            if (exerciseSelect) exerciseSelect.value = String(exIdx);
+            updateExerciseChrome(state.exercises[exIdx]);
+        }
+        state.lineIdx = lIdx;
+        state.beatIdx = noteObj.flatIndex;
+        updateHighlight(true, true);
+        playSwaraAndBeat(av, lIdx, noteObj, noteObj.flatIndex, state.speedSec);
+        state.playbackElapsedMs = 0;
+        if (state.isPlaying) {
+            beginImmediatePlayback();
+        }
+    }
+
+    function appendAvartanamRow(container, av, lIdx, exIdx) {
+        const rowEl = document.createElement("div");
+        rowEl.className = "avartanam-row" + (av.flatNotes.length > 12 ? " dense-line" : "");
+        rowEl.dataset.line = String(lIdx);
+        rowEl.dataset.exIdx = String(exIdx);
+
+        const metaEl = document.createElement("div");
+        metaEl.className = "row-meta";
+        const lineNumStr = String(av.lineNumber).padStart(2, "0");
+        const dirClass = av.direction === "Asc" ? "dir-asc" : "dir-desc";
+        metaEl.innerHTML =
+            '<span class="row-num">#' + lineNumStr + "</span>" +
+            '<span class="dir-tag ' + dirClass + '">' + av.direction + "</span>";
+
+        const cellsEl = document.createElement("div");
+        cellsEl.className = "notation-cells";
+
+        av.angas.forEach((angaNotes, aIdx) => {
+            const angaSpan = document.createElement("span");
+            angaSpan.className = "anga-group";
+
+            let beatWrap = null;
+            let lastAkshara = -1;
+            angaNotes.forEach((noteObj) => {
+                if (noteObj.aksharaIndex !== lastAkshara) {
+                    beatWrap = document.createElement("span");
+                    beatWrap.className = "beat-group" + ((noteObj.subdivisions || 1) > 1 ? " compact-beat" : "");
+                    angaSpan.appendChild(beatWrap);
+                    lastAkshara = noteObj.aksharaIndex;
+                }
+                const noteSpan = document.createElement("span");
+                noteSpan.className = "swara-token";
+                noteSpan.textContent = noteObj.swara;
+                noteSpan.dataset.flatIdx = String(noteObj.flatIndex);
+                noteSpan.dataset.exIdx = String(exIdx);
+
+                noteSpan.addEventListener("click", () => {
+                    jumpToNote(exIdx, lIdx, noteObj, av);
+                });
+
+                beatWrap.appendChild(noteSpan);
+            });
+
+            cellsEl.appendChild(angaSpan);
+
+            const barSpan = document.createElement("span");
+            barSpan.className = "bar-sep";
+            barSpan.textContent = aIdx < av.angas.length - 1 ? "|" : av.closingBar;
+            cellsEl.appendChild(barSpan);
+        });
+
+        rowEl.appendChild(metaEl);
+        rowEl.appendChild(cellsEl);
+        container.appendChild(rowEl);
+    }
+
     function renderNotationStage(exercise) {
         if (!notationTrack) return;
         notationTrack.innerHTML = "";
-
         exercise.avartanams.forEach((av, lIdx) => {
-            const rowEl = document.createElement("div");
-            rowEl.className = "avartanam-row" + (av.flatNotes.length > 12 ? " dense-line" : "");
-            rowEl.dataset.line = String(lIdx);
-
-            const metaEl = document.createElement("div");
-            metaEl.className = "row-meta";
-            const lineNumStr = String(av.lineNumber).padStart(2, "0");
-            const dirClass = av.direction === "Asc" ? "dir-asc" : "dir-desc";
-            metaEl.innerHTML =
-                '<span class="row-num">#' + lineNumStr + "</span>" +
-                '<span class="dir-tag ' + dirClass + '">' + av.direction + "</span>";
-
-            const cellsEl = document.createElement("div");
-            cellsEl.className = "notation-cells";
-
-            av.angas.forEach((angaNotes, aIdx) => {
-                const angaSpan = document.createElement("span");
-                angaSpan.className = "anga-group";
-
-                let beatWrap = null;
-                let lastAkshara = -1;
-                angaNotes.forEach((noteObj) => {
-                    if (noteObj.aksharaIndex !== lastAkshara) {
-                        beatWrap = document.createElement("span");
-                        beatWrap.className = "beat-group" + ((noteObj.subdivisions || 1) > 1 ? " compact-beat" : "");
-                        angaSpan.appendChild(beatWrap);
-                        lastAkshara = noteObj.aksharaIndex;
-                    }
-                    const noteSpan = document.createElement("span");
-                    noteSpan.className = "swara-token";
-                    noteSpan.textContent = noteObj.swara;
-                    noteSpan.dataset.flatIdx = String(noteObj.flatIndex);
-
-                    noteSpan.addEventListener("click", () => {
-                        unlockAudioSync();
-                        if (state.gapTimerId !== null) {
-                            clearTimeout(state.gapTimerId);
-                            state.gapTimerId = null;
-                        }
-                        if (state.scrollRafId !== null) {
-                            cancelAnimationFrame(state.scrollRafId);
-                            state.scrollRafId = null;
-                        }
-                        stopActiveVoice();
-                        state.lineIdx = lIdx;
-                        state.beatIdx = noteObj.flatIndex;
-                        updateHighlight(true, true);
-                        playSwaraAndBeat(av, lIdx, noteObj, noteObj.flatIndex, state.speedSec);
-                        state.playbackElapsedMs = 0;
-                        if (state.isPlaying) {
-                            beginImmediatePlayback();
-                        }
-                    });
-
-                    beatWrap.appendChild(noteSpan);
-                });
-
-                cellsEl.appendChild(angaSpan);
-
-                const barSpan = document.createElement("span");
-                barSpan.className = "bar-sep";
-                barSpan.textContent = aIdx < av.angas.length - 1 ? "|" : av.closingBar;
-                cellsEl.appendChild(barSpan);
-            });
-
-            rowEl.appendChild(metaEl);
-            rowEl.appendChild(cellsEl);
-            notationTrack.appendChild(rowEl);
+            appendAvartanamRow(notationTrack, av, lIdx, state.currentExerciseIdx);
         });
+        requestAnimationFrame(drawAllBowingOverlays);
+    }
 
+    function renderMasterNotationStage() {
+        if (!notationTrack) return;
+        notationTrack.innerHTML = "";
+        state.exercises.forEach((exercise, exIdx) => {
+            const section = document.createElement("section");
+            section.className = "master-exercise";
+            section.dataset.exIdx = String(exIdx);
+
+            const titleBtn = document.createElement("button");
+            titleBtn.type = "button";
+            titleBtn.className = "master-exercise-title";
+            const raga = RAGA_CONFIG[exercise.ragaId] ? RAGA_CONFIG[exercise.ragaId].name : exercise.ragaId;
+            titleBtn.innerHTML =
+                exercise.title +
+                '<span class="master-exercise-meta">' + raga + " · " + (exercise.tala || "") +
+                (exercise.kala ? " · " + exercise.kala + " speed" : "") + "</span>";
+            titleBtn.addEventListener("click", () => {
+                unlockAudioSync();
+                const wasPlaying = state.isPlaying || state.isCountingDown;
+                stopAll();
+                resetRandomPlayed();
+                selectExercise(exIdx, false);
+                if (wasPlaying) startWithCountdown();
+            });
+            section.appendChild(titleBtn);
+
+            exercise.avartanams.forEach((av, lIdx) => {
+                appendAvartanamRow(section, av, lIdx, exIdx);
+            });
+            section.querySelectorAll(".avartanam-row").forEach((rowEl) => {
+                rowEl.classList.add("needs-overlay-refresh");
+            });
+            notationTrack.appendChild(section);
+        });
         requestAnimationFrame(drawAllBowingOverlays);
     }
 
     function drawAllBowingOverlays() {
-        const ex = state.exercises[state.currentExerciseIdx];
-        if (!ex || !notationTrack) return;
+        if (!notationTrack || state.exercises.length === 0) return;
 
         const isMobile = window.innerWidth <= 767;
         const rows = notationTrack.querySelectorAll(".avartanam-row");
 
-        rows.forEach((rowEl, lIdx) => {
-            const av = ex.avartanams[lIdx];
+        rows.forEach((rowEl) => {
+            const exIdx = Number(rowEl.dataset.exIdx);
+            const lIdx = Number(rowEl.dataset.line);
+            if (state.playalongMode === "master" && exIdx !== state.currentExerciseIdx && !rowEl.classList.contains("needs-overlay-refresh")) {
+                return;
+            }
+            rowEl.classList.remove("needs-overlay-refresh");
+            const ex = state.exercises[exIdx] || state.exercises[state.currentExerciseIdx];
+            const av = ex && ex.avartanams[lIdx];
             if (!av) return;
 
             const cellsContainer = rowEl.querySelector(".notation-cells");
@@ -1418,16 +1611,25 @@
         });
     }
 
+    function refreshAllBowingOverlays() {
+        if (notationTrack) {
+            notationTrack.querySelectorAll(".avartanam-row").forEach((rowEl) => {
+                rowEl.classList.add("needs-overlay-refresh");
+            });
+        }
+        drawAllBowingOverlays();
+    }
+
     window.addEventListener("resize", () => {
         if (state.currentView === "playalong") {
-            drawAllBowingOverlays();
+            refreshAllBowingOverlays();
         }
     });
 
     if (typeof ResizeObserver !== "undefined" && notationTrack) {
         const ro = new ResizeObserver(() => {
             if (state.currentView === "playalong") {
-                drawAllBowingOverlays();
+                refreshAllBowingOverlays();
             }
         });
         ro.observe(notationTrack);
@@ -1449,13 +1651,27 @@
                 ? "Beat " + shownBeat + " / " + totalBeats
                 : "Pause (1 s)";
         }
+        if (exerciseProgress) {
+            exerciseProgress.textContent = (state.currentExerciseIdx + 1) + " / " + state.exercises.length;
+        }
+
+        if (state.playalongMode === "master") {
+            notationTrack.querySelectorAll(".master-exercise").forEach((section) => {
+                section.classList.toggle("active-exercise", Number(section.dataset.exIdx) === state.currentExerciseIdx);
+            });
+        }
 
         let lineChanged = false;
         const rows = notationTrack.querySelectorAll(".avartanam-row");
-        rows.forEach((row, idx) => {
+        rows.forEach((row) => {
+            const rowExIdx = Number(row.dataset.exIdx);
+            const rowLineIdx = Number(row.dataset.line);
             const wasActive = row.classList.contains("active-line");
-            const isLineActive = idx === state.lineIdx;
-            if (wasActive !== isLineActive) lineChanged = true;
+            const isLineActive = rowExIdx === state.currentExerciseIdx && rowLineIdx === state.lineIdx;
+            if (wasActive !== isLineActive) {
+                lineChanged = true;
+                if (wasActive) row.classList.add("needs-overlay-refresh");
+            }
 
             row.classList.toggle("active-line", isLineActive);
 
@@ -1465,13 +1681,10 @@
             });
 
             if (isLineActive && scrollIntoView) {
-                if (idx === 0 && stageContainer) {
+                if (state.playalongMode !== "master" && rowLineIdx === 0 && stageContainer) {
                     stageContainer.scrollTop = 0;
                 } else {
-                    row.scrollIntoView({
-                        behavior: state.speedSec >= 0.5 ? "smooth" : "auto",
-                        block: "center",
-                    });
+                    scrollStageToElement(row, "center");
                 }
             }
         });
@@ -1482,8 +1695,38 @@
         }
     }
 
+    function scrollStageToElement(el, block) {
+        if (!stageContainer || !el) return;
+        const stageRect = stageContainer.getBoundingClientRect();
+        const elRect = el.getBoundingClientRect();
+        const current = stageContainer.scrollTop;
+        let next = current + (elRect.top - stageRect.top);
+        if (block === "center") {
+            next -= (stageContainer.clientHeight / 2) - (elRect.height / 2);
+        }
+        stageContainer.scrollTo({
+            top: Math.max(0, next),
+            behavior: state.speedSec >= 0.5 ? "smooth" : "auto",
+        });
+    }
+
+    function scrollTargetForGap() {
+        if (state.playalongMode === "master" && notationTrack) {
+            const section = notationTrack.querySelector('.master-exercise[data-ex-idx="' + state.currentExerciseIdx + '"]');
+            if (section) return section;
+        }
+        return stageContainer;
+    }
+
     function scrollToTopThenPauseOneSecond(onReadyToPlay) {
         if (!stageContainer) {
+            scheduleOneSecondGap(performance.now(), onReadyToPlay);
+            return;
+        }
+
+        const gapTarget = scrollTargetForGap();
+        if (state.playalongMode === "master" && gapTarget && gapTarget !== stageContainer) {
+            scrollStageToElement(gapTarget, "start");
             scheduleOneSecondGap(performance.now(), onReadyToPlay);
             return;
         }
@@ -1535,9 +1778,66 @@
         return (state.currentExerciseIdx + 1) % total;
     }
 
+    function getAutoAdvanceNextIndex() {
+        const total = state.exercises.length;
+        if (total <= 1) return null;
+
+        if (state.playalongMode === "master") {
+            return (state.currentExerciseIdx + 1) % total;
+        }
+
+        if (state.orderMode === "random") {
+            const current = state.exercises[state.currentExerciseIdx];
+            if (current && state.randomPlayedIds.indexOf(current.id) === -1) {
+                state.randomPlayedIds.push(current.id);
+            }
+            const remaining = [];
+            state.exercises.forEach((ex, idx) => {
+                if (state.randomPlayedIds.indexOf(ex.id) === -1) remaining.push(idx);
+            });
+            if (!remaining.length) return null;
+            return remaining[Math.floor(Math.random() * remaining.length)];
+        }
+
+        if (state.currentExerciseIdx >= total - 1) return null;
+        return state.currentExerciseIdx + 1;
+    }
+
+    function finishCurrentExercise() {
+        stopActiveVoice();
+
+        const shouldAdvance = state.playalongMode === "master" || state.autoAdvance;
+        if (!shouldAdvance) {
+            state.lineIdx = 0;
+            state.beatIdx = 0;
+            updateHighlight(false, false);
+            scrollToTopThenPauseOneSecond(() => {
+                beginImmediatePlayback();
+            });
+            return;
+        }
+
+        const nextExIdx = getAutoAdvanceNextIndex();
+        if (nextExIdx === null) {
+            stopAll();
+            state.lineIdx = 0;
+            state.beatIdx = 0;
+            updateHighlight(true, false);
+            return;
+        }
+
+        loadExerciseIntoView(nextExIdx, false, false);
+        scrollToTopThenPauseOneSecond(() => {
+            beginImmediatePlayback();
+        });
+    }
+
     function startWithCountdown() {
         if (state.exercises.length === 0) return;
         stopAll();
+        if (state.randomPlayedIds.length >= state.exercises.length) {
+            resetRandomPlayed();
+        }
         unlockAudioSync();
 
         if (state.tamburaEnabled && !state.tamburaRunning) {
@@ -1553,7 +1853,9 @@
         if (countdownOverlay) countdownOverlay.classList.remove("hidden");
         if (countdownNumber) countdownNumber.textContent = String(remaining);
         if (countdownSub) {
+            const current = state.exercises[state.currentExerciseIdx];
             countdownSub.textContent =
+                (current ? current.title + " · " : "") +
                 "Starting at Line " + (state.lineIdx + 1) + ", Beat " + (state.beatIdx + 1) + " (Pace: " + state.speedSec + " s)";
         }
         syncPlayButtons("\u23F8 Cancel (" + remaining + "s)", "counting");
@@ -1663,21 +1965,7 @@
                 return;
             }
 
-            stopActiveVoice();
-            if (state.repeatMode === "loop") {
-                state.lineIdx = 0;
-                state.beatIdx = 0;
-                updateHighlight(false, false);
-                scrollToTopThenPauseOneSecond(() => {
-                    beginImmediatePlayback();
-                });
-            } else {
-                const nextExIdx = getNextExerciseIndex();
-                loadExerciseIntoView(nextExIdx, false, false);
-                scrollToTopThenPauseOneSecond(() => {
-                    beginImmediatePlayback();
-                });
-            }
+            finishCurrentExercise();
         }, delayMs);
     }
 
@@ -1735,6 +2023,12 @@
     }
 
     if (openCatalogBtn) openCatalogBtn.addEventListener("click", () => { renderCatalog(); navigateTo("catalog"); });
+    if (openMasterListBtn) {
+        openMasterListBtn.addEventListener("click", () => {
+            if (state.filters.level === "") return;
+            launchLevelMasterList(state.filters.level);
+        });
+    }
     if (openMethodBtn) openMethodBtn.addEventListener("click", () => navigateTo("method"));
     if (openRagaBtn) openRagaBtn.addEventListener("click", () => navigateTo("ragas"));
 
@@ -1874,6 +2168,7 @@
             unlockAudioSync();
             const wasPlaying = state.isPlaying;
             stopAll();
+            resetRandomPlayed();
             selectExercise(Number(e.target.value), false);
             if (wasPlaying) startWithCountdown();
         });
@@ -1884,6 +2179,7 @@
             unlockAudioSync();
             const wasPlaying = state.isPlaying;
             stopAll();
+            resetRandomPlayed();
             selectExercise(state.currentExerciseIdx - 1, false);
             if (wasPlaying) startWithCountdown();
         });
@@ -1894,10 +2190,11 @@
             unlockAudioSync();
             const wasPlaying = state.isPlaying;
             const targetIdx =
-                state.orderMode === "random"
+                state.playalongMode !== "master" && state.orderMode === "random"
                     ? getNextExerciseIndex()
                     : state.currentExerciseIdx + 1;
             stopAll();
+            resetRandomPlayed();
             selectExercise(targetIdx, false);
             if (wasPlaying) startWithCountdown();
         });
@@ -1931,18 +2228,31 @@
             orderGroup.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
             btn.classList.add("active");
             state.orderMode = btn.dataset.order;
+            resetRandomPlayed();
         });
     }
 
-    if (repeatGroup) {
-        repeatGroup.addEventListener("click", (e) => {
-            const btn = e.target.closest(".seg-btn");
-            if (!btn) return;
-            repeatGroup.querySelectorAll(".seg-btn").forEach((b) => b.classList.remove("active"));
-            btn.classList.add("active");
-            state.repeatMode = btn.dataset.repeat;
+    function syncAutoAdvanceUI() {
+        if (autoAdvanceCheckbox) autoAdvanceCheckbox.checked = state.autoAdvance;
+        if (mobileAutoAdvanceCheckbox) mobileAutoAdvanceCheckbox.checked = state.autoAdvance;
+    }
+
+    function setAutoAdvance(enabled) {
+        state.autoAdvance = Boolean(enabled);
+        syncAutoAdvanceUI();
+    }
+
+    if (autoAdvanceCheckbox) {
+        autoAdvanceCheckbox.addEventListener("change", (e) => {
+            setAutoAdvance(e.target.checked);
         });
     }
+    if (mobileAutoAdvanceCheckbox) {
+        mobileAutoAdvanceCheckbox.addEventListener("change", (e) => {
+            setAutoAdvance(e.target.checked);
+        });
+    }
+    syncAutoAdvanceUI();
 
     function handlePlayPauseToggle() {
         unlockAudioSync();
