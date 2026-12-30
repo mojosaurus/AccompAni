@@ -21,8 +21,8 @@
 ```text
 S  R  S  G  | R  G  | R  P  ||
 G  P  G  D  | P  D  | P  Ṡ  ||
-Ṡ  D  Ṡ  P  | D  P  | D  G  ||
-P  G  P  R  | G  R  | G  S  ||
+Ṡ  S  Ṡ  D  | S  D  | S  P  ||
+D  P  D  G  | P  G  | P  R  ||
 ```
 
 ---
@@ -42,8 +42,8 @@ P  G  P  R  | G  R  | G  S  ||
 ```text
 S  R  G  S  | R  G  | P  R  ||
 G  P  D  G  | P  D  | Ṡ  P  ||
-Ṡ  D  P  Ṡ  | D  P  | G  D  ||
-P  G  R  P  | G  R  | S  G  ||
+Ṡ  S  D  Ṡ  | S  D  | P  S  ||
+D  P  G  D  | P  G  | R  P  ||
 ```
 
 ---
@@ -63,8 +63,8 @@ P  G  R  P  | G  R  | S  G  ||
 ```text
 S  G  R  S  | R  P  | G  R  ||
 G  D  P  G  | P  Ṡ  | D  P  ||
-Ṡ  P  D  Ṡ  | D  G  | P  D  ||
-P  R  G  P  | G  S  | R  G  ||
+Ṡ  D  S  Ṡ  | S  P  | D  S  ||
+D  G  P  D  | P  R  | G  P  ||
 ```
 
 ---
@@ -84,8 +84,8 @@ P  R  G  P  | G  S  | R  G  ||
 ```text
 S  G  R  G  | R  P  | G  P  ||
 G  D  P  D  | P  Ṡ  | D  Ṡ  ||
-Ṡ  P  D  P  | D  G  | P  G  ||
-P  R  G  R  | G  S  | R  S  ||
+Ṡ  D  S  D  | S  P  | D  P  ||
+D  G  P  G  | P  R  | G  R  ||
 ```
 
 ---
@@ -105,8 +105,8 @@ P  R  G  R  | G  S  | R  S  ||
 ```text
 S  R  P  G  | R  G  | D  P  ||
 G  P  Ṡ  D  | G  P  | Ṡ  D  ||
-Ṡ  D  G  P  | D  P  | R  G  ||
-P  G  S  R  | P  G  | S  R  ||
+Ṡ  S  P  D  | S  D  | G  P  ||
+D  P  R  G  | D  P  | R  G  ||
 ```
 
 ---
@@ -126,8 +126,8 @@ P  G  S  R  | P  G  | S  R  ||
 ```text
 S  G  P  G  | R  P  | D  P  ||
 G  D  Ṡ  D  | G  D  | Ṡ  D  ||
-Ṡ  P  G  P  | D  G  | R  G  ||
-P  R  S  R  | P  R  | S  R  ||
+Ṡ  D  P  D  | S  P  | G  P  ||
+D  G  R  G  | D  G  | R  G  ||
 ```
 
 ---
@@ -146,7 +146,7 @@ P  R  S  R  | P  R  | S  R  ||
 
 ```text
 S  R  G  D  | R  G  | P  Ṡ  ||
-Ṡ  D  P  R  | D  P  | G  S  ||
+Ṡ  S  D  G  | S  D  | P  R  ||
 ```
 
 ---
@@ -165,7 +165,7 @@ S  R  G  D  | R  G  | P  Ṡ  ||
 
 ```text
 S  R  P  D  | R  G  | D  Ṡ  ||
-Ṡ  D  G  R  | D  P  | R  S  ||
+Ṡ  S  P  G  | S  D  | G  R  ||
 ```
 
 ---
@@ -184,7 +184,7 @@ S  R  P  D  | R  G  | D  Ṡ  ||
 
 ```text
 S  G  P  D  | R  P  | D  Ṡ  ||
-Ṡ  P  G  R  | D  G  | R  S  ||
+Ṡ  D  P  G  | S  P  | G  R  ||
 ```
 
 ---
@@ -204,8 +204,8 @@ S  G  P  D  | R  P  | D  Ṡ  ||
 ```text
 S  G  S  R  | R  P  | R  G  ||
 G  D  G  P  | P  Ṡ  | P  D  ||
-Ṡ  P  Ṡ  D  | D  G  | D  P  ||
-P  R  P  G  | G  S  | G  R  ||
+Ṡ  D  Ṡ  S  | S  P  | S  D  ||
+D  G  D  P  | P  R  | P  G  ||
 ```
 
 ---
@@ -225,8 +225,8 @@ P  R  P  G  | G  S  | G  R  ||
 ```text
 S  R  P  R  | R  G  | D  G  ||
 G  P  Ṡ  P  | G  P  | Ṡ  P  ||
-Ṡ  D  G  D  | D  P  | R  P  ||
-P  G  S  G  | P  G  | S  G  ||
+Ṡ  S  P  S  | S  D  | G  D  ||
+D  P  R  P  | D  P  | R  P  ||
 ```
 
 ---
@@ -246,8 +246,8 @@ P  G  S  G  | P  G  | S  G  ||
 ```text
 S  G  R  P  | R  P  | G  D  ||
 G  D  P  Ṡ  | G  D  | P  Ṡ  ||
-Ṡ  P  D  G  | D  G  | P  R  ||
-P  R  G  S  | P  R  | G  S  ||
+Ṡ  D  S  P  | S  P  | D  G  ||
+D  G  P  R  | D  G  | P  R  ||
 ```
 
 ---
@@ -267,8 +267,8 @@ P  R  G  S  | P  R  | G  S  ||
 ```text
 S  G  P  R  | R  P  | D  G  ||
 G  D  Ṡ  P  | G  D  | Ṡ  P  ||
-Ṡ  P  G  D  | D  G  | R  P  ||
-P  R  S  G  | P  R  | S  G  ||
+Ṡ  D  P  S  | S  P  | G  D  ||
+D  G  R  P  | D  G  | R  P  ||
 ```
 
 ---
@@ -287,7 +287,7 @@ P  R  S  G  | P  R  | S  G  ||
 
 ```text
 S  G  D  P  | R  P  | Ṡ  D  ||
-Ṡ  P  R  G  | D  G  | S  R  ||
+Ṡ  D  G  P  | S  P  | R  G  ||
 ```
 
 ---
@@ -306,7 +306,7 @@ S  G  D  P  | R  P  | Ṡ  D  ||
 
 ```text
 S  R  P  Ṡ  | S  R  | P  Ṡ  ||
-Ṡ  D  G  S  | Ṡ  D  | G  S  ||
+Ṡ  S  P  R  | Ṡ  S  | P  R  ||
 ```
 
 ---
@@ -325,7 +325,7 @@ S  R  P  Ṡ  | S  R  | P  Ṡ  ||
 
 ```text
 S  G  P  Ṡ  | S  G  | P  Ṡ  ||
-Ṡ  P  G  S  | Ṡ  P  | G  S  ||
+Ṡ  D  P  R  | Ṡ  D  | P  R  ||
 ```
 
 ---
@@ -344,7 +344,7 @@ S  G  P  Ṡ  | S  G  | P  Ṡ  ||
 
 ```text
 S  G  D  Ṡ  | S  G  | D  Ṡ  ||
-Ṡ  P  R  S  | Ṡ  P  | R  S  ||
+Ṡ  D  G  R  | Ṡ  D  | G  R  ||
 ```
 
 ---
@@ -364,8 +364,8 @@ S  G  D  Ṡ  | S  G  | D  Ṡ  ||
 ```text
 S  G  S  G  | R  P  | R  P  ||
 G  D  G  D  | P  Ṡ  | P  Ṡ  ||
-Ṡ  P  Ṡ  P  | D  G  | D  G  ||
-P  R  P  R  | G  S  | G  S  ||
+Ṡ  D  Ṡ  D  | S  P  | S  P  ||
+D  G  D  G  | P  R  | P  R  ||
 ```
 
 ---
@@ -384,7 +384,7 @@ P  R  P  R  | G  S  | G  S  ||
 
 ```text
 S  G  D  G  | R  P  | Ṡ  P  ||
-Ṡ  P  R  P  | D  G  | S  G  ||
+Ṡ  D  G  D  | S  P  | R  P  ||
 ```
 
 ---

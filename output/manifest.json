@@ -6,11 +6,11 @@
     {
       "id": "level_0",
       "number": "00",
-      "title": "Open Strings & Bow Basics",
+      "title": "Finger Placement & Bow Basics",
       "carnatic_name": "Level 0",
-      "description": "Karvai, string crossing, and first-position placement.",
+      "description": "Open strings, first-position placement, and each raga's own finger frame.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 18,
       "levelNum": 0,
       "files": {
         "all": "output/level_0.md"
@@ -19,11 +19,11 @@
     {
       "id": "level_1",
       "number": "01",
-      "title": "Sarali Varisai",
+      "title": "Sarali-style Varisai",
       "carnatic_name": "Level 1",
-      "description": "The 14 standard Sarali Varisai in Mayamalavagowla.",
+      "description": "Stepwise and phrase-based scale work in the selected raga.",
       "accent": "#2d89ef",
-      "exercise_count": 14,
+      "exercise_count": 75,
       "levelNum": 1,
       "files": {
         "all": "output/level_1.md"
@@ -34,9 +34,9 @@
       "number": "02",
       "title": "Janta Varisai",
       "carnatic_name": "Level 2",
-      "description": "Doubled-note sphuritam drills, including the extended karvai set.",
+      "description": "Doubled-note drills adapted to each raga's grammar.",
       "accent": "#2d89ef",
-      "exercise_count": 12,
+      "exercise_count": 58,
       "levelNum": 2,
       "files": {
         "all": "output/level_2.md"
@@ -49,7 +49,7 @@
       "carnatic_name": "Level 3",
       "description": "Mandra and melsthayi work on the Sa–Pa–Sa–Pa violin.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 32,
       "levelNum": 3,
       "files": {
         "all": "output/level_3.md"
@@ -62,7 +62,7 @@
       "carnatic_name": "Level 4",
       "description": "Skips, zigzags, and string-crossing pivots.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 32,
       "levelNum": 4,
       "files": {
         "all": "output/level_4.md"
@@ -71,27 +71,14 @@
     {
       "id": "level_5",
       "number": "05",
-      "title": "Sapta Tala Alankarams",
+      "title": "Alankarams",
       "carnatic_name": "Level 5",
-      "description": "Eka, Rupaka, Triputa, and Matya alankarams.",
+      "description": "Eka, Rupaka, Triputa, and Matya patterns in the raga's own swaras.",
       "accent": "#2d89ef",
-      "exercise_count": 4,
+      "exercise_count": 35,
       "levelNum": 5,
       "files": {
         "all": "output/level_5.md"
-      }
-    },
-    {
-      "id": "level_6",
-      "number": "06",
-      "title": "Janya Ragas",
-      "carnatic_name": "Level 6",
-      "description": "Grammar-strict Mohanam, Hamsadhwani, Malahari, and Bilahari.",
-      "accent": "#2d89ef",
-      "exercise_count": 12,
-      "levelNum": 6,
-      "files": {
-        "all": "output/level_6.md"
       }
     },
     {
@@ -99,9 +86,9 @@
       "number": "07",
       "title": "Gamaka & Phrasing",
       "carnatic_name": "Level 7",
-      "description": "Jaru, kampita, and slurred sanchara.",
+      "description": "Jaru, kampita, and characteristic raga sanchara.",
       "accent": "#2d89ef",
-      "exercise_count": 3,
+      "exercise_count": 33,
       "levelNum": 7,
       "files": {
         "all": "output/level_7.md"
@@ -114,7 +101,7 @@
       "carnatic_name": "Level 8",
       "description": "Tri-kala ladders and agility drills.",
       "accent": "#2d89ef",
-      "exercise_count": 5,
+      "exercise_count": 32,
       "levelNum": 8,
       "files": {
         "all": "output/level_8.md"
@@ -127,7 +114,7 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing stepwise motifs, kept as extra practice and labeled supplementary.",
       "accent": "#da532c",
-      "exercise_count": 14,
+      "exercise_count": 20,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/bounded_motifs_mayamalavagowla.md",
@@ -135,7 +122,11 @@
         "mohanam": "output/bounded_motifs_mohanam.md",
         "hamsadhwani": "output/bounded_motifs_hamsadhwani.md",
         "malahari": "output/bounded_motifs_malahari.md",
-        "bilahari": "output/bounded_motifs_bilahari.md"
+        "bilahari": "output/bounded_motifs_bilahari.md",
+        "arabhi": "output/bounded_motifs_arabhi.md",
+        "shuddhasaveri": "output/bounded_motifs_shuddhasaveri.md",
+        "garudadhwani": "output/bounded_motifs_garudadhwani.md",
+        "niroshta": "output/bounded_motifs_niroshta.md"
       }
     },
     {
@@ -145,7 +136,7 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing ceiling drills, regenerated with arohanam/avarohanam and kept as extra practice.",
       "accent": "#da532c",
-      "exercise_count": 32,
+      "exercise_count": 45,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/cumulative_ceilings_mayamalavagowla.md",
@@ -153,7 +144,11 @@
         "mohanam": "output/cumulative_ceilings_mohanam.md",
         "hamsadhwani": "output/cumulative_ceilings_hamsadhwani.md",
         "malahari": "output/cumulative_ceilings_malahari.md",
-        "bilahari": "output/cumulative_ceilings_bilahari.md"
+        "bilahari": "output/cumulative_ceilings_bilahari.md",
+        "arabhi": "output/cumulative_ceilings_arabhi.md",
+        "shuddhasaveri": "output/cumulative_ceilings_shuddhasaveri.md",
+        "garudadhwani": "output/cumulative_ceilings_garudadhwani.md",
+        "niroshta": "output/cumulative_ceilings_niroshta.md"
       }
     },
     {
@@ -163,7 +158,7 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing bowing and 2nd-speed drills, with compact 2nd-speed groups so playback stays in tala.",
       "accent": "#da532c",
-      "exercise_count": 26,
+      "exercise_count": 29,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/bowing_and_kala_mayamalavagowla.md",
@@ -171,7 +166,11 @@
         "mohanam": "output/bowing_and_kala_mohanam.md",
         "hamsadhwani": "output/bowing_and_kala_hamsadhwani.md",
         "malahari": "output/bowing_and_kala_malahari.md",
-        "bilahari": "output/bowing_and_kala_bilahari.md"
+        "bilahari": "output/bowing_and_kala_bilahari.md",
+        "arabhi": "output/bowing_and_kala_arabhi.md",
+        "shuddhasaveri": "output/bowing_and_kala_shuddhasaveri.md",
+        "garudadhwani": "output/bowing_and_kala_garudadhwani.md",
+        "niroshta": "output/bowing_and_kala_niroshta.md"
       }
     },
     {
@@ -181,7 +180,7 @@
       "carnatic_name": "Supplementary Practice",
       "description": "Existing leap-2 motifs, kept as extra practice rather than mixed into Sarali.",
       "accent": "#da532c",
-      "exercise_count": 82,
+      "exercise_count": 120,
       "levelNum": 9,
       "files": {
         "mayamalavagowla": "output/bounded_thirds_mayamalavagowla.md",
@@ -189,7 +188,11 @@
         "mohanam": "output/bounded_thirds_mohanam.md",
         "hamsadhwani": "output/bounded_thirds_hamsadhwani.md",
         "malahari": "output/bounded_thirds_malahari.md",
-        "bilahari": "output/bounded_thirds_bilahari.md"
+        "bilahari": "output/bounded_thirds_bilahari.md",
+        "arabhi": "output/bounded_thirds_arabhi.md",
+        "shuddhasaveri": "output/bounded_thirds_shuddhasaveri.md",
+        "garudadhwani": "output/bounded_thirds_garudadhwani.md",
+        "niroshta": "output/bounded_thirds_niroshta.md"
       }
     }
   ],

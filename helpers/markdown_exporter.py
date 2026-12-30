@@ -9,14 +9,13 @@ ROOT_DIR = Path(__file__).resolve().parent.parent
 CURRICULUM_PATH = ROOT_DIR / "data" / "curriculum.json"
 
 LEVEL_META = {
-    0: ("Open Strings & Bow Basics", "Karvai, string crossing, and first-position placement."),
-    1: ("Sarali Varisai", "The 14 standard Sarali Varisai in Mayamalavagowla."),
-    2: ("Janta Varisai", "Doubled-note sphuritam drills, including the extended karvai set."),
+    0: ("Finger Placement & Bow Basics", "Open strings, first-position placement, and each raga's own finger frame."),
+    1: ("Sarali-style Varisai", "Stepwise and phrase-based scale work in the selected raga."),
+    2: ("Janta Varisai", "Doubled-note drills adapted to each raga's grammar."),
     3: ("Sthayi Extensions", "Mandra and melsthayi work on the Sa–Pa–Sa–Pa violin."),
     4: ("Dhatu Varisai", "Skips, zigzags, and string-crossing pivots."),
-    5: ("Sapta Tala Alankarams", "Eka, Rupaka, Triputa, and Matya alankarams."),
-    6: ("Janya Ragas", "Grammar-strict Mohanam, Hamsadhwani, Malahari, and Bilahari."),
-    7: ("Gamaka & Phrasing", "Jaru, kampita, and slurred sanchara."),
+    5: ("Alankarams", "Eka, Rupaka, Triputa, and Matya patterns in the raga's own swaras."),
+    7: ("Gamaka & Phrasing", "Jaru, kampita, and characteristic raga sanchara."),
     8: ("Speed Building", "Tri-kala ladders and agility drills."),
 }
 
@@ -154,7 +153,7 @@ def export_all_markdown_books(
         module_exercises: List[dict] = []
         files = {}
         for raga_key, raga in RAGA_REGISTRY.items():
-            if not raga.enabled:
+            if not raga.enabled or not raga.allow_mechanical_supplementary:
                 continue
             gen = CarnaticSwaraGenerator(raga)
             items = gen.generate_all_supplementary(tala)[module_id]
@@ -186,6 +185,7 @@ def export_all_markdown_books(
         "tuningNote": curriculum.get("tuningNote"),
         "raga_default": "mayamalavagowla",
         "ragas": curriculum["ragas"],
+        "omittedRagas": curriculum.get("omittedRagas", []),
         "speedBuildingMethod": curriculum.get("speedBuildingMethod", []),
         "modules": modules,
         "exercises": catalog_exercises,
@@ -205,10 +205,15 @@ def export_all_markdown_books(
     manifest_path.write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     exported["manifest"] = manifest_path
 
-    # Remove obsolete single-raga books from the first release if they are regenerated under new names.
-    for stale in ("bounded_motifs.md", "cumulative_ceilings.md", "bowing_and_kala.md", "bounded_thirds.md"):
+    # Remove obsolete single-raga books and the folded janya level.
+    for stale in ("bounded_motifs.md", "cumulative_ceilings.md", "bowing_and_kala.md", "bounded_thirds.md", "level_6.md"):
         stale_path = output_dir / stale
         if stale_path.exists():
+            stale_path.unlink()
+    for stale_path in output_dir.glob("*_*.md"):
+        raga_key = stale_path.stem.split("_")[-1]
+        raga = RAGA_REGISTRY.get(raga_key)
+        if raga and not raga.allow_mechanical_supplementary:
             stale_path.unlink()
 
     return exported

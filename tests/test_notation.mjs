@@ -29,6 +29,8 @@ const ratios = { S: 1, R: 9 / 8, G: 5 / 4, M: 4 / 3, P: 3 / 2, D: 5 / 3, N: 15 /
 assert.equal(N.frequencyForSwara({ base: "S", oct: -1, swara: ".S" }, ratios, 440), 220);
 assert.equal(N.frequencyForSwara({ base: "S", oct: 1, swara: "Ṡ" }, ratios, 440), 880);
 assert.equal(N.frequencyForSwara({ base: "N2", oct: 0, swara: "N₂" }, ratios, 300), 540);
+assert.equal(N.frequencyForSwara({ base: "D", oct: 0, swara: "D" }, ratios, 300), 500);
+assert.equal(N.frequencyForSwara({ base: "N", oct: -1, swara: ".N" }, ratios, 440), 412.5);
 
 const rupaka = N.parseNotationLine("S  R  | S  R  G  M  ||", 0, 1);
 assert.equal(rupaka.beats, 6);

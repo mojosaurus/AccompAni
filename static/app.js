@@ -14,14 +14,13 @@
         "data:audio/wav;base64,UklGRuwAAABXQVZFZm10IBAAAAABAAEAIlYAAESsAAACABAAZGF0YcgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==";
 
     const LEVEL_TILES = [
-        { levelNum: 0, title: "Open Strings & Bow Basics", desc: "Karvai, four-string crossing, and first-position placement.", tileClass: "tile-teal" },
-        { levelNum: 1, title: "Sarali Varisai", desc: "The 14 standard Sarali Varisai in Mayamalavagowla.", tileClass: "tile-cobalt" },
-        { levelNum: 2, title: "Janta Varisai", desc: "Doubled-note sphuritam drills, including karvai variants.", tileClass: "tile-emerald" },
+        { levelNum: 0, title: "Finger Placement & Bow Basics", desc: "Open strings, first-position placement, and each raga's finger frame.", tileClass: "tile-teal" },
+        { levelNum: 1, title: "Sarali-style Varisai", desc: "Scale and phrase work in the selected raga, including the full Mayamalavagowla and Shankarabharanam Sarali sets.", tileClass: "tile-cobalt" },
+        { levelNum: 2, title: "Janta Varisai", desc: "Doubled-note drills adapted to each raga's grammar.", tileClass: "tile-emerald" },
         { levelNum: 3, title: "Sthayi Extensions", desc: "Mandra and melsthayi work on Sa–Pa–Sa–Pa.", tileClass: "tile-purple" },
         { levelNum: 4, title: "Dhatu Varisai", desc: "Skips, zigzags, and string-crossing pivots.", tileClass: "tile-orange" },
-        { levelNum: 5, title: "Sapta Tala Alankarams", desc: "Eka, Rupaka, Triputa, and Matya alankarams.", tileClass: "tile-teal" },
-        { levelNum: 6, title: "Janya Ragas", desc: "Mohanam, Hamsadhwani, Malahari, and Bilahari.", tileClass: "tile-cobalt" },
-        { levelNum: 7, title: "Gamaka & Phrasing", desc: "Jaru, kampita, and slurred sanchara.", tileClass: "tile-emerald" },
+        { levelNum: 5, title: "Alankarams", desc: "Eka, Rupaka, Triputa, and Matya patterns in each raga.", tileClass: "tile-teal" },
+        { levelNum: 7, title: "Gamaka & Phrasing", desc: "Jaru, kampita, and characteristic raga sanchara.", tileClass: "tile-emerald" },
         { levelNum: 8, title: "Speed Building", desc: "Tri-kala ladders and agility drills.", tileClass: "tile-purple" },
         { levelNum: 9, title: "Supplementary Practice", desc: "Earlier generated motifs, ceilings, bowing, and skip drills.", tileClass: "tile-orange", tag: "SUPPLEMENTARY" },
     ];
@@ -71,6 +70,23 @@
             ratios: { S: 1.0, R: 9 / 8, G: 5 / 4, M: 4 / 3, P: 3 / 2, D: 5 / 3, N: 15 / 8, N2: 9 / 5 },
         },
     };
+
+    function ragaRecord(ragaId) {
+        const ragas = (state.catalog && state.catalog.ragas) || [];
+        return ragas.find((r) => r.id === ragaId) || null;
+    }
+
+    function ratiosForRaga(ragaId) {
+        const record = ragaRecord(ragaId);
+        if (record && record.swaraRatios) return record.swaraRatios;
+        return (RAGA_CONFIG[ragaId] || RAGA_CONFIG.mayamalavagowla).ratios;
+    }
+
+    function ragaDisplayName(ragaId) {
+        const record = ragaRecord(ragaId);
+        if (record && record.name) return record.name;
+        return RAGA_CONFIG[ragaId] ? RAGA_CONFIG[ragaId].name : ragaId;
+    }
 
     const COUNTDOWN_SECONDS = 5;
     const LOOP_RESET_GAP_MS = 1000;
@@ -332,7 +348,7 @@
     }
 
     function filteredCatalog() {
-        return state.catalogExercises.filter((ex) => {
+        const rows = state.catalogExercises.filter((ex) => {
             if (state.filters.level !== "" && String(ex.levelNum) !== String(state.filters.level)) return false;
             if (state.filters.raga && ex.ragaId !== state.filters.raga) return false;
             if (state.filters.focus && ex.focus !== state.filters.focus) return false;
@@ -340,6 +356,10 @@
             if (state.filters.speed === "regular" && ex.isSpeed) return false;
             return true;
         });
+        if (state.filters.raga) {
+            rows.sort((a, b) => (a.levelNum - b.levelNum) || ((a.order || 0) - (b.order || 0)));
+        }
+        return rows;
     }
 
     function renderCatalog() {
@@ -351,7 +371,7 @@
             const btn = document.createElement("button");
             btn.type = "button";
             btn.className = "catalog-item";
-            const raga = RAGA_CONFIG[ex.ragaId] ? RAGA_CONFIG[ex.ragaId].name : ex.ragaId;
+            const raga = ragaDisplayName(ex.ragaId);
             btn.innerHTML =
                 "<strong>" + ex.title + "</strong>" +
                 '<span class="catalog-meta">' + (ex.supplementary ? "Supplementary" : ("Level " + ex.levelNum)) + " · " + raga + " · " + ex.focus +
@@ -371,12 +391,54 @@
     function renderRagas() {
         if (!ragaGrid) return;
         const ragas = (state.catalog && state.catalog.ragas) || [];
-        ragaGrid.innerHTML = ragas.map((r) =>
-            '<article class="raga-card"><h2>' + r.name + "</h2><p>" + r.classification +
-            "</p><p><strong>Arohanam:</strong> " + r.arohanam +
-            "</p><p><strong>Avarohanam:</strong> " + r.avarohanam +
-            "</p><p>" + r.violinFingeringSummary + "</p></article>"
-        ).join("");
+        ragaGrid.innerHTML = ragas.map((r) => {
+            const skipped = (r.skippedDrillTypes || []).map((item) =>
+                "<li>Level " + item.levelNum + ": " + item.drill + " — " + item.reason + "</li>"
+            ).join("");
+            const sources = (r.sources || []).map((src) => "<li>" + src + "</li>").join("");
+            return '<article class="raga-card"><h2>' + r.name + "</h2><p>" + r.classification +
+                "</p><p><strong>Arohanam:</strong> " + r.arohanam +
+                "</p><p><strong>Avarohanam:</strong> " + r.avarohanam +
+                "</p><p>" + r.violinFingeringSummary + "</p>" +
+                (r.traditionNote ? "<p>" + r.traditionNote + "</p>" : "") +
+                (skipped ? "<p><strong>Skipped drill types:</strong></p><ul>" + skipped + "</ul>" : "") +
+                (sources ? "<p><strong>Sources:</strong></p><ul>" + sources + "</ul>" : "") +
+                '<p><button type="button" class="btn-secondary raga-open-btn" data-raga="' + r.id + '">Open ' + r.name + " progression</button></p></article>";
+        }).join("");
+        ragaGrid.querySelectorAll(".raga-open-btn").forEach((btn) => {
+            btn.addEventListener("click", () => openRagaProgression(btn.getAttribute("data-raga")));
+        });
+        const omitted = (state.catalog && state.catalog.omittedRagas) || [];
+        if (omitted.length) {
+            ragaGrid.innerHTML += omitted.map((item) =>
+                '<article class="raga-card"><h2>' + item.name + " (not included)</h2><p>" + item.reason + "</p></article>"
+            ).join("");
+        }
+    }
+
+    function openRagaProgression(ragaId) {
+        state.filters.raga = ragaId || "";
+        state.filters.level = "";
+        if (filterRaga) filterRaga.value = state.filters.raga;
+        if (filterLevel) filterLevel.value = "";
+        renderCatalog();
+        navigateTo("catalog");
+    }
+
+    function renderHomeRagas() {
+        const grid = document.getElementById("homeRagaGrid");
+        if (!grid) return;
+        const ragas = (state.catalog && state.catalog.ragas) || [];
+        grid.innerHTML = ragas.map((r) => {
+            const count = state.catalogExercises.filter((ex) => ex.ragaId === r.id && !ex.supplementary).length;
+            return '<button type="button" class="metro-tile tile-cobalt raga-home-tile" data-raga="' + r.id + '">' +
+                '<div class="tile-top"><span class="tile-tag">RAGA</span><span class="tile-arrow">→</span></div>' +
+                '<div class="tile-body"><h2>' + r.name + "</h2><p class=\"tile-desc\">" + r.arohanam + "</p></div>" +
+                '<div class="tile-footer">' + count + " Exercises →</div></button>";
+        }).join("");
+        grid.querySelectorAll(".raga-home-tile").forEach((btn) => {
+            btn.addEventListener("click", () => openRagaProgression(btn.getAttribute("data-raga")));
+        });
     }
 
     async function initApp() {
@@ -393,6 +455,7 @@
         }
         fillFilterOptions();
         renderLevelTiles();
+        renderHomeRagas();
         renderCatalog();
         renderMethod();
         renderRagas();
@@ -871,7 +934,7 @@
         if (!ctx) return;
 
         const now = ctx.currentTime;
-        const ratios = (RAGA_CONFIG[state.selectedRagam] || RAGA_CONFIG.mayamalavagowla).ratios;
+        const ratios = ratiosForRaga(state.selectedRagam);
         const normalized = noteObj.swara.normalize("NFC");
         const strokeGroup = avartanam.strokeGroups[noteObj.strokeId];
         const noteDurationSec = beatDurationSec / Math.max(1, noteObj.subdivisions || 1);
@@ -1114,7 +1177,7 @@
         if (exMotifBadge) exMotifBadge.textContent = (ex.focus || "Both") + (ex.isSpeed ? " · Speed drill" : "");
         if (exPatternBadge) exPatternBadge.textContent = (ex.tala || "") + (ex.kala ? " · " + ex.kala : "");
         if (exDescription) {
-            const raga = RAGA_CONFIG[ex.ragaId] ? RAGA_CONFIG[ex.ragaId].name : ex.ragaId;
+            const raga = ragaDisplayName(ex.ragaId);
             exDescription.textContent = raga + (ex.supplementary ? " · Supplementary practice" : "");
         }
         if (exGuidance) {

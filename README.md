@@ -21,32 +21,48 @@ There is no open Tara Sa string. `Ṡ` is the 3rd finger on the Madhya Pa string
 
 ## Graded Curriculum
 
-The app ships a 62-exercise curriculum in nine levels of increasing complexity:
+Pick a raga on the home screen to see that raga’s full progression. The standalone *Janya Ragas* level has been folded into each raga’s own levels.
 
-0. Open strings and bow basics
-1. Sarali Varisai
-2. Janta Varisai
+Levels:
+
+0. Finger placement and bow basics
+1. Sarali-style varisai
+2. Janta varisai
 3. Mandra and melsthayi extensions
-4. Dhatu Varisai
-5. Sapta Tala Alankarams
-6. Grammar-strict janya ragas (Mohanam, Hamsadhwani, Malahari, Bilahari)
-7. Early gamaka and phrasing
+4. Dhatu varisai
+5. Alankarams
+7. Gamaka and phrasing
 8. Speed building
 
-Each exercise shows its focus (**Bowing**, **Fingering**, or **Both**), whether it is a speed drill, and its fingering, bowing, and articulation guidance. The catalog can be filtered by level, raga, focus, and speed drill. The speed-building method is included in the app.
+Mayamalavagowla keeps its original 42 exercises. Malahari keeps its original three exercises, now placed in the matching skill levels. Shankarabharanam has the full standard Sarali and Janta sets. Each other covered raga has a graded set at every level above, adapted to that raga rather than copied from Mayamalavagowla.
 
-The six ragas are Mayamalavagowla, Shankarabharanam, Mohanam, Hamsadhwani, Malahari, and Bilahari. Playback uses each raga’s own swarasthanas, including Bilahari’s bhashanga `N₂`, plus mandra and tara octaves, karvai sustains, the different talas, slurs, and 2nd/3rd/4th-speed groups.
+Covered ragas: Mayamalavagowla, Malahari, Shankarabharanam, Mohanam, Hamsadhwani, Bilahari, Arabhi, Devagandhari, Kedaram (taught for the request name *Kedar*), Begada, Atana, Shuddha Saveri, Kadanakutuhalam, Nalinakanti, Garudadhwani, and Niroshta.
+
+Kannada is omitted: Darbar and the Wikipedia janya list disagree on its arohana and avarohana.
+
+Where traditions differ, the app records the chosen version on the raga card:
+
+- Mohanam is taught with R2 G3 D2; parentage is variously given as Harikambhoji, Kalyani, or Shankarabharanam.
+- Shuddha Saveri is filed under Shankarabharanam, noting that the same varja scale can be derived from other melas.
+- Begada follows the 29th-mela N3 outline `S G R G M P D P Ṡ / Ṡ N D P M G R S`. Darbar’s Harikambhoji / N2 version is noted and not mixed in.
+- Atana follows Wikipedia’s `S R M P N Ṡ / Ṡ N D P M P G R S`. Anya G2 and N2 are omitted because a beginner-safe prayoga set could not be pinned tightly enough.
+- Devagandhari uses the bhashanga descent `Ṡ N3 D2 N2 D2 P`.
+- Kedaram is the Carnatic raga, not Hindustani Kedar.
+
+Vakra and phrase-driven ragas skip drill types that cannot be done grammatically. Those skips are listed on the raga card. Playback uses each raga’s own swarasthanas, including Bilahari and Devagandhari `N₂`.
+
+Each exercise shows its focus (**Bowing**, **Fingering**, or **Both**), whether it is a speed drill, and its fingering, bowing, and articulation guidance.
 
 ## Supplementary Practice
 
-The earlier generated modules remain available as **supplementary practice**:
+The earlier generated modules remain available as **supplementary practice** for ragas whose grammar can support mechanical generation:
 
-- Stepwise motifs (formerly labeled Alankara Varisai; true Sapta Tala Alankarams are Level 5)
+- Stepwise motifs
 - Cumulative sthayi extensions
-- Bowing and kala drills, with compact 2nd-speed groups such as `SR GM PD NṠ`
+- Bowing and kala drills
 - Single-skip motifs
 
-These supplementary sets are generated for every raga the generator can run. Ascending lines follow arohanam; descending lines follow avarohanam. Generated phrases are checked so they do not introduce foreign swaras, illegal ascent notes, or broken tala counts.
+Mechanical supplementary drills are **not** generated for Devagandhari, Kedaram, Begada, Atana, Kadanakutuhalam, or Nalinakanti, because a shifted scale window would break vakra or phrase rules.
 
 ## Playalong Features
 
@@ -57,10 +73,11 @@ These supplementary sets are generated for every raga the generator can run. Asc
 ## Local Generation, Tests & Development
 
 ```bash
-uv run main.py --generate-only
+python3 -m helpers.curriculum_builder
+python3 main.py --generate-only
 python3 -m unittest discover -s tests -v
 node tests/test_notation.mjs
-uv run main.py
+python3 main.py
 ```
 
-The tests check every curriculum exercise for allowed swaras, directional and bhashanga rules (including across avartanam boundaries), tala counts, and endings on madhya Sa. They also regenerate supplementary output for all six ragas and confirm that compact 2nd-speed groups occupy one akshara per pair.
+The tests check every curriculum exercise for allowed swaras, directional, vakra, and bhashanga rules (including across avartanam boundaries), tala counts, and endings on madhya Sa. They also confirm that each covered raga has exercises at every required level, and that mechanical supplementary output is omitted for vakra ragas.

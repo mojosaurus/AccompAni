@@ -20,7 +20,7 @@
 
 ```text
 S  R  P  Ṡ  | S  R  | P  Ṡ  ||
-Ṡ  D  M  R  | D  P  | G  S  ||
+Ṡ  S  P  G  | S  D  | M  R  ||
 ```
 
 ---
@@ -39,7 +39,7 @@ S  R  P  Ṡ  | S  R  | P  Ṡ  ||
 
 ```text
 S  M  P  Ṡ  | S  M  | P  Ṡ  ||
-Ṡ  P  M  R  | D  M  | G  S  ||
+Ṡ  D  P  G  | S  P  | M  R  ||
 ```
 
 ---
@@ -58,7 +58,7 @@ S  M  P  Ṡ  | S  M  | P  Ṡ  ||
 
 ```text
 S  M  D  Ṡ  | S  M  | D  Ṡ  ||
-Ṡ  P  G  R  | D  M  | R  S  ||
+Ṡ  D  M  G  | S  P  | G  R  ||
 ```
 
 ---

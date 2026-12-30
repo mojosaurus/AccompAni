@@ -10,6 +10,15 @@ SWARA_PITCH = {"S": 0, "R": 2, "G": 4, "M": 5, "P": 7, "D": 9, "N2": 10, "N": 11
 TARA = {"Ṡ": "S", "Ṙ": "R", "Ġ": "G", "Ṁ": "M", "Ṗ": "P", "Ḋ": "D", "Ṅ": "N"}
 ANYA_PRAYOGAS = {
     "bilahari": {"N2": [["P", "D", "N2", "D", "P"], ["P", "D", "N2", "P", "D", "P"]]},
+    "devagandhari": {
+        "N2": [
+            ["S", "N", "D", "N2", "D", "P"],
+            ["N", "D", "N2", "D", "P"],
+            ["D", "N2", "D", "P"],
+            ["P", "D", "N2", "D", "P"],
+            ["Ṡ", "N", "D", "N2", "D", "P"],
+        ]
+    },
 }
 
 TALA_ANGAS = {
@@ -99,6 +108,24 @@ def stream_from_notation(notation: Sequence[str]) -> List[Tuple[ParsedSwara, int
     return stream
 
 
+def _pattern_covers(bases: Sequence[str], index: int, patterns: Sequence[Sequence[str]], swara: str) -> bool:
+    for pat in patterns:
+        positions = [i for i, token in enumerate(pat) if token == swara]
+        for pos in positions:
+            start = index - pos
+            if start >= 0 and start + len(pat) <= len(bases) and list(bases[start : start + len(pat)]) == list(pat):
+                return True
+        doubled: List[str] = []
+        for token in pat:
+            doubled.extend([token, token] if token == swara else [token])
+        doubled_positions = [i for i, token in enumerate(doubled) if token == swara]
+        for pos in doubled_positions:
+            start = index - pos
+            if start >= 0 and start + len(doubled) <= len(bases) and list(bases[start : start + len(doubled)]) == doubled:
+                return True
+    return False
+
+
 def check_exercise(
     exercise: dict,
     raga: dict,
@@ -116,7 +143,11 @@ def check_exercise(
     stream = stream_from_notation(notation)
     allowed = set(raga.get("allowedSwaras") or raga.get("allowed_swaras") or [])
     forbid = list(raga.get("forbidInAscent") or raga.get("forbid_in_ascent") or [])
+    forbid_desc = list(raga.get("forbidInDescent") or raga.get("forbid_in_descent") or [])
     raga_id = raga.get("id") or raga.get("key") or ""
+    illegal_moves = [tuple(pair) for pair in (raga.get("illegalMoves") or [])]
+    vakra_prayogas = raga.get("vakraPrayogas") or {}
+    range_limit = raga.get("rangeLimit") or {}
 
     for idx, line in enumerate(notation, start=1):
         got = beats_in_line(line)
@@ -136,10 +167,17 @@ def check_exercise(
                             f"[TALA] {ex_id} L{idx} anga {anga_idx}: expected {expected}, got {count}"
                         )
 
+    max_pitch = range_limit.get("maxPitch")
+    min_pitch = range_limit.get("minPitch")
     for note, line_no in stream:
         if note.base not in allowed:
             errors.append(f"[SWARA] {ex_id} L{line_no}: {note.raw} not in {raga.get('name')}")
+        if max_pitch is not None and note.pitch > int(max_pitch):
+            errors.append(f"[RANGE] {ex_id} L{line_no}: {note.raw} exceeds raga range")
+        if min_pitch is not None and note.pitch < int(min_pitch):
+            errors.append(f"[RANGE] {ex_id} L{line_no}: {note.raw} is below raga range")
 
+    bases = [note.base for note, _ in stream]
     for k in range(1, len(stream)):
         prev, prev_line = stream[k - 1]
         note, line_no = stream[k]
@@ -149,26 +187,55 @@ def check_exercise(
             errors.append(f"[DIR] {ex_id} {where}: {prev.raw} -> {note.raw} ascends into {note.raw}")
         if prev.base in forbid and note.pitch > prev.pitch:
             errors.append(f"[DIR] {ex_id} {where}: {prev.raw} -> {note.raw} ascends out of {prev.raw}")
+        if note.base in forbid_desc and note.pitch < prev.pitch:
+            errors.append(f"[DIR] {ex_id} {where}: {prev.raw} -> {note.raw} descends into {note.raw}")
+        if prev.base in forbid_desc and note.pitch < prev.pitch:
+            errors.append(f"[DIR] {ex_id} {where}: {prev.raw} -> {note.raw} descends out of {prev.raw}")
         if prev.base == "N2" and note.pitch > prev.pitch:
             errors.append(f"[BHASHANGA] {ex_id} {where}: ascending from N₂")
+        if (prev.base, note.base) in illegal_moves:
+            errors.append(f"[VAKRA] {ex_id} {where}: illegal move {prev.raw} -> {note.raw}")
 
-    rules = ANYA_PRAYOGAS.get(raga_id) or {}
-    bases = [note.base for note, _ in stream]
+    rules = dict(ANYA_PRAYOGAS.get(raga_id) or {})
+    extra_anya = raga.get("anyaSwaraPrayogas") or raga.get("anya_swara_prayogas")
+    if extra_anya and isinstance(extra_anya, dict):
+        rules.update(extra_anya)
+    elif extra_anya and isinstance(extra_anya, list) and raga.get("bhashangaSwaras"):
+        # Curriculum stores prayoga strings such as "P D N2 D P".
+        grouped: Dict[str, List[List[str]]] = {}
+        for phrase in extra_anya:
+            tokens = str(phrase).replace("N₂", "N2").split()
+            for swara in raga.get("bhashangaSwaras") or []:
+                if swara in tokens:
+                    grouped.setdefault(swara, []).append(tokens)
+        for swara, pats in grouped.items():
+            rules.setdefault(swara, [])
+            for pat in pats:
+                if pat not in rules[swara]:
+                    rules[swara].append(pat)
+
     for k, (note, line_no) in enumerate(stream):
         pats = rules.get(note.base)
-        if not pats:
-            continue
-        ok = False
-        for pat in pats:
-            start = k - pat.index(note.base)
-            if start >= 0 and start + len(pat) <= len(bases) and bases[start : start + len(pat)] == pat:
-                ok = True
-                break
-        if not ok:
-            joined = " / ".join(" ".join(p) for p in pats)
-            errors.append(
-                f"[BHASHANGA] {ex_id} L{line_no}: {note.raw} is not inside an attested prayoga ({joined})"
-            )
+        if pats:
+            ok = False
+            for pat in pats:
+                start = k - pat.index(note.base)
+                if start >= 0 and start + len(pat) <= len(bases) and bases[start : start + len(pat)] == pat:
+                    ok = True
+                    break
+            if not ok:
+                joined = " / ".join(" ".join(p) for p in pats)
+                errors.append(
+                    f"[BHASHANGA] {ex_id} L{line_no}: {note.raw} is not inside an attested prayoga ({joined})"
+                )
+        vakra_pats = vakra_prayogas.get(note.base)
+        if vakra_pats:
+            parsed = [p.split() if isinstance(p, str) else list(p) for p in vakra_pats]
+            if not _pattern_covers(bases, k, parsed, note.base):
+                joined = " / ".join(" ".join(p) for p in parsed)
+                errors.append(
+                    f"[VAKRA] {ex_id} L{line_no}: {note.raw} is not inside an attested vakra prayoga ({joined})"
+                )
 
     if require_madhya_sa_ending:
         if not stream:

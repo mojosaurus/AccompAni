@@ -96,7 +96,7 @@ N  P  G  R  | S  S  | S  S  ||
 
 ```text
 S  R  G  P  | N  Ṡ  | ,  ,  ||
-Ṡ  N  P  G  | R  S  | S  S  ||
+Ṡ  S  N  P  | G  R  | S  S  ||
 ```
 
 ---

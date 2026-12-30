@@ -20,7 +20,7 @@
 
 ```text
 S  R  G  P  | D  Ṡ  | ,  ,  ||
-Ṡ  D  P  G  | R  S  | ,  ,  ||
+Ṡ  S  D  P  | G  R  | ,  ,  ||
 ```
 
 ---
@@ -39,7 +39,7 @@ S  R  G  P  | D  Ṡ  | ,  ,  ||
 
 ```text
 S  R  G  P  | D  Ṡ  | ,  ,  ||
-Ṡ  D  P  G  | R  S  | ,  ,  ||
+Ṡ  S  D  P  | G  R  | ,  ,  ||
 ```
 
 ---
@@ -57,8 +57,8 @@ S  R  G  P  | D  Ṡ  | ,  ,  ||
 - **Articulation:** Compact groups with no internal space so 2nd speed occupies one akshara per pair.
 
 ```text
-SR  GP  DṠ  ṠD  | PG  RS  | ,  ,  ||
-SR  GP  DṠ  ṠD  | PG  RS  | ,  ,  ||
+SR  GP  DṠ  ṠS  | DP  GR  | ,  ,  ||
+SR  GP  DṠ  ṠS  | DP  GR  | ,  ,  ||
 ```
 
 ---
