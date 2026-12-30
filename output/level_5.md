@@ -1555,8 +1555,6 @@ P  M  G  P  M  P  M  | G  | R  ,  ||
 M  G  R  M  G  M  G  | R  | S  ,  ||
 G  R  S  G  R  G  R  | S  | N  ,  ||
 N  D  P  M  G  R  S  | N  | D  ,  ||
-N  D  P  M  G  R  S  | N  | D  S  ||
-N  D  P  M  G  R  S  | N  | D  S  ||
 ```
 
 ---
@@ -2549,8 +2547,6 @@ P  M  G  P  M  P  M  | G  | R  ,  ||
 M  G  R  M  G  M  G  | R  | S  ,  ||
 G  R  S  G  R  G  R  | S  | N  ,  ||
 N  D  P  M  G  R  S  | N  | D  ,  ||
-N  D  P  M  G  R  S  | N  | D  S  ||
-N  D  P  M  G  R  S  | N  | D  S  ||
 ```
 
 ---
